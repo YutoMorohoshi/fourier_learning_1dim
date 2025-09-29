@@ -1,0 +1,2976 @@
+sample: 0
+t: 0.000, n_step: 1, fidelity: 1.000e+00, elapsed_time: 1.147[s]
+
+t: 0.000, n_step: 2, fidelity: 1.000e+00, elapsed_time: 0.662[s]
+
+t: 0.000, n_step: 3, fidelity: 1.000e+00, elapsed_time: 0.913[s]
+
+t: 0.000, n_step: 4, fidelity: 1.000e+00, elapsed_time: 0.933[s]
+
+t: 0.000, n_step: 5, fidelity: 1.000e+00, elapsed_time: 0.946[s]
+
+t: 0.000, n_step: 6, fidelity: 1.000e+00, elapsed_time: 0.673[s]
+
+t: 0.000, n_step: 7, fidelity: 1.000e+00, elapsed_time: 0.913[s]
+
+t: 0.000, n_step: 8, fidelity: 1.000e+00, elapsed_time: 0.929[s]
+
+t: 0.000, n_step: 9, fidelity: 1.000e+00, elapsed_time: 0.971[s]
+
+t: 0.000, n_step: 10, fidelity: 1.000e+00, elapsed_time: 0.922[s]
+
+t: 0.000, n_step: 11, fidelity: 1.000e+00, elapsed_time: 0.937[s]
+
+t: 0.000, n_step: 12, fidelity: 1.000e+00, elapsed_time: 0.709[s]
+
+t: 0.000, n_step: 13, fidelity: 1.000e+00, elapsed_time: 0.909[s]
+
+t: 0.000, n_step: 14, fidelity: 1.000e+00, elapsed_time: 0.927[s]
+
+t: 0.000, n_step: 15, fidelity: 1.000e+00, elapsed_time: 0.925[s]
+
+t: 0.000, n_step: 16, fidelity: 1.000e+00, elapsed_time: 0.934[s]
+
+t: 0.000, n_step: 17, fidelity: 1.000e+00, elapsed_time: 0.664[s]
+
+t: 0.000, n_step: 18, fidelity: 1.000e+00, elapsed_time: 0.914[s]
+
+t: 0.000, n_step: 19, fidelity: 1.000e+00, elapsed_time: 0.917[s]
+
+t: 0.000, n_step: 20, fidelity: 1.000e+00, elapsed_time: 0.923[s]
+
+t: 1.047, n_step: 1, fidelity: 9.718e-01, elapsed_time: 0.929[s]
+
+t: 1.047, n_step: 2, fidelity: 9.524e-01, elapsed_time: 0.939[s]
+
+t: 1.047, n_step: 3, fidelity: 9.314e-01, elapsed_time: 0.672[s]
+
+t: 1.047, n_step: 4, fidelity: 9.112e-01, elapsed_time: 0.917[s]
+
+t: 1.047, n_step: 5, fidelity: 8.907e-01, elapsed_time: 0.922[s]
+
+t: 1.047, n_step: 6, fidelity: 8.715e-01, elapsed_time: 0.944[s]
+
+t: 1.047, n_step: 7, fidelity: 8.519e-01, elapsed_time: 0.944[s]
+
+t: 1.047, n_step: 8, fidelity: 8.336e-01, elapsed_time: 0.676[s]
+
+t: 1.047, n_step: 9, fidelity: 8.150e-01, elapsed_time: 0.926[s]
+
+t: 1.047, n_step: 10, fidelity: 7.976e-01, elapsed_time: 0.939[s]
+
+t: 1.047, n_step: 11, fidelity: 7.803e-01, elapsed_time: 0.938[s]
+
+t: 1.047, n_step: 12, fidelity: 7.631e-01, elapsed_time: 0.958[s]
+
+t: 1.047, n_step: 13, fidelity: 7.466e-01, elapsed_time: 0.685[s]
+
+t: 1.047, n_step: 14, fidelity: 7.305e-01, elapsed_time: 0.935[s]
+
+t: 1.047, n_step: 15, fidelity: 7.152e-01, elapsed_time: 0.935[s]
+
+t: 1.047, n_step: 16, fidelity: 7.000e-01, elapsed_time: 0.957[s]
+
+t: 1.047, n_step: 17, fidelity: 6.851e-01, elapsed_time: 0.740[s]
+
+t: 1.047, n_step: 18, fidelity: 6.702e-01, elapsed_time: 0.948[s]
+
+t: 1.047, n_step: 19, fidelity: 6.561e-01, elapsed_time: 0.937[s]
+
+t: 1.047, n_step: 20, fidelity: 6.426e-01, elapsed_time: 0.958[s]
+
+t: 2.094, n_step: 1, fidelity: 9.702e-01, elapsed_time: 0.946[s]
+
+t: 2.094, n_step: 2, fidelity: 9.514e-01, elapsed_time: 0.959[s]
+
+t: 2.094, n_step: 3, fidelity: 9.328e-01, elapsed_time: 0.675[s]
+
+t: 2.094, n_step: 4, fidelity: 9.125e-01, elapsed_time: 0.979[s]
+
+t: 2.094, n_step: 5, fidelity: 8.935e-01, elapsed_time: 0.934[s]
+
+t: 2.094, n_step: 6, fidelity: 8.739e-01, elapsed_time: 0.946[s]
+
+t: 2.094, n_step: 7, fidelity: 8.561e-01, elapsed_time: 0.951[s]
+
+t: 2.094, n_step: 8, fidelity: 8.374e-01, elapsed_time: 0.987[s]
+
+t: 2.094, n_step: 9, fidelity: 8.191e-01, elapsed_time: 0.687[s]
+
+t: 2.094, n_step: 10, fidelity: 8.017e-01, elapsed_time: 0.930[s]
+
+t: 2.094, n_step: 11, fidelity: 7.847e-01, elapsed_time: 0.934[s]
+
+t: 2.094, n_step: 12, fidelity: 7.685e-01, elapsed_time: 0.963[s]
+
+t: 2.094, n_step: 13, fidelity: 7.523e-01, elapsed_time: 0.744[s]
+
+t: 2.094, n_step: 14, fidelity: 7.361e-01, elapsed_time: 0.978[s]
+
+t: 2.094, n_step: 15, fidelity: 7.211e-01, elapsed_time: 0.949[s]
+
+t: 2.094, n_step: 16, fidelity: 7.060e-01, elapsed_time: 0.950[s]
+
+t: 2.094, n_step: 17, fidelity: 6.909e-01, elapsed_time: 0.943[s]
+
+t: 2.094, n_step: 18, fidelity: 6.766e-01, elapsed_time: 0.955[s]
+
+t: 2.094, n_step: 19, fidelity: 6.626e-01, elapsed_time: 0.689[s]
+
+t: 2.094, n_step: 20, fidelity: 6.492e-01, elapsed_time: 0.965[s]
+
+t: 3.142, n_step: 1, fidelity: 9.360e-01, elapsed_time: 1.179[s]
+
+t: 3.142, n_step: 2, fidelity: 9.209e-01, elapsed_time: 0.666[s]
+
+t: 3.142, n_step: 3, fidelity: 9.328e-01, elapsed_time: 0.922[s]
+
+t: 3.142, n_step: 4, fidelity: 9.127e-01, elapsed_time: 0.932[s]
+
+t: 3.142, n_step: 5, fidelity: 8.931e-01, elapsed_time: 0.926[s]
+
+t: 3.142, n_step: 6, fidelity: 8.739e-01, elapsed_time: 0.979[s]
+
+t: 3.142, n_step: 7, fidelity: 8.555e-01, elapsed_time: 0.955[s]
+
+t: 3.142, n_step: 8, fidelity: 8.368e-01, elapsed_time: 0.716[s]
+
+t: 3.142, n_step: 9, fidelity: 8.189e-01, elapsed_time: 0.940[s]
+
+t: 3.142, n_step: 10, fidelity: 8.022e-01, elapsed_time: 0.919[s]
+
+t: 3.142, n_step: 11, fidelity: 7.843e-01, elapsed_time: 0.934[s]
+
+t: 3.142, n_step: 12, fidelity: 7.680e-01, elapsed_time: 0.940[s]
+
+t: 3.142, n_step: 13, fidelity: 7.514e-01, elapsed_time: 0.715[s]
+
+t: 3.142, n_step: 14, fidelity: 7.355e-01, elapsed_time: 0.914[s]
+
+t: 3.142, n_step: 15, fidelity: 7.200e-01, elapsed_time: 1.180[s]
+
+t: 3.142, n_step: 16, fidelity: 7.049e-01, elapsed_time: 0.677[s]
+
+t: 3.142, n_step: 17, fidelity: 6.902e-01, elapsed_time: 0.931[s]
+
+t: 3.142, n_step: 18, fidelity: 6.761e-01, elapsed_time: 0.926[s]
+
+t: 3.142, n_step: 19, fidelity: 6.617e-01, elapsed_time: 0.951[s]
+
+t: 3.142, n_step: 20, fidelity: 6.483e-01, elapsed_time: 0.985[s]
+
+t: 4.189, n_step: 1, fidelity: 9.484e-01, elapsed_time: 0.932[s]
+
+t: 4.189, n_step: 2, fidelity: 9.389e-01, elapsed_time: 0.913[s]
+
+t: 4.189, n_step: 3, fidelity: 8.965e-01, elapsed_time: 0.913[s]
+
+t: 4.189, n_step: 4, fidelity: 9.082e-01, elapsed_time: 0.938[s]
+
+t: 4.189, n_step: 5, fidelity: 8.912e-01, elapsed_time: 0.968[s]
+
+t: 4.189, n_step: 6, fidelity: 8.724e-01, elapsed_time: 0.735[s]
+
+t: 4.189, n_step: 7, fidelity: 8.533e-01, elapsed_time: 0.673[s]
+
+t: 4.189, n_step: 8, fidelity: 8.349e-01, elapsed_time: 0.923[s]
+
+t: 4.189, n_step: 9, fidelity: 8.173e-01, elapsed_time: 0.950[s]
+
+t: 4.189, n_step: 10, fidelity: 7.997e-01, elapsed_time: 0.989[s]
+
+t: 4.189, n_step: 11, fidelity: 7.825e-01, elapsed_time: 0.924[s]
+
+t: 4.189, n_step: 12, fidelity: 7.654e-01, elapsed_time: 0.939[s]
+
+t: 4.189, n_step: 13, fidelity: 7.494e-01, elapsed_time: 0.724[s]
+
+t: 4.189, n_step: 14, fidelity: 7.338e-01, elapsed_time: 0.918[s]
+
+t: 4.189, n_step: 15, fidelity: 7.175e-01, elapsed_time: 0.931[s]
+
+t: 4.189, n_step: 16, fidelity: 7.026e-01, elapsed_time: 0.938[s]
+
+t: 4.189, n_step: 17, fidelity: 6.878e-01, elapsed_time: 1.036[s]
+
+t: 4.189, n_step: 18, fidelity: 6.730e-01, elapsed_time: 0.700[s]
+
+t: 4.189, n_step: 19, fidelity: 6.591e-01, elapsed_time: 0.981[s]
+
+t: 4.189, n_step: 20, fidelity: 6.451e-01, elapsed_time: 0.926[s]
+
+t: 5.236, n_step: 1, fidelity: 8.563e-01, elapsed_time: 0.926[s]
+
+t: 5.236, n_step: 2, fidelity: 9.067e-01, elapsed_time: 0.941[s]
+
+t: 5.236, n_step: 3, fidelity: 8.658e-01, elapsed_time: 0.945[s]
+
+t: 5.236, n_step: 4, fidelity: 9.049e-01, elapsed_time: 0.948[s]
+
+t: 5.236, n_step: 5, fidelity: 8.898e-01, elapsed_time: 0.993[s]
+
+t: 5.236, n_step: 6, fidelity: 8.712e-01, elapsed_time: 0.996[s]
+
+t: 5.236, n_step: 7, fidelity: 8.524e-01, elapsed_time: 0.964[s]
+
+t: 5.236, n_step: 8, fidelity: 8.339e-01, elapsed_time: 0.724[s]
+
+t: 5.236, n_step: 9, fidelity: 8.163e-01, elapsed_time: 0.944[s]
+
+t: 5.236, n_step: 10, fidelity: 7.978e-01, elapsed_time: 0.952[s]
+
+t: 5.236, n_step: 11, fidelity: 7.806e-01, elapsed_time: 0.938[s]
+
+t: 5.236, n_step: 12, fidelity: 7.641e-01, elapsed_time: 0.948[s]
+
+t: 5.236, n_step: 13, fidelity: 7.476e-01, elapsed_time: 0.952[s]
+
+t: 5.236, n_step: 14, fidelity: 7.316e-01, elapsed_time: 0.732[s]
+
+t: 5.236, n_step: 15, fidelity: 7.156e-01, elapsed_time: 0.950[s]
+
+t: 5.236, n_step: 16, fidelity: 7.010e-01, elapsed_time: 0.949[s]
+
+t: 5.236, n_step: 17, fidelity: 6.857e-01, elapsed_time: 0.948[s]
+
+t: 5.236, n_step: 18, fidelity: 6.712e-01, elapsed_time: 0.956[s]
+
+t: 5.236, n_step: 19, fidelity: 6.570e-01, elapsed_time: 0.954[s]
+
+t: 5.236, n_step: 20, fidelity: 6.431e-01, elapsed_time: 0.751[s]
+
+t: 6.283, n_step: 1, fidelity: 8.192e-01, elapsed_time: 0.667[s]
+
+t: 6.283, n_step: 2, fidelity: 7.555e-01, elapsed_time: 0.922[s]
+
+t: 6.283, n_step: 3, fidelity: 9.257e-01, elapsed_time: 0.917[s]
+
+t: 6.283, n_step: 4, fidelity: 7.975e-01, elapsed_time: 1.190[s]
+
+t: 6.283, n_step: 5, fidelity: 8.845e-01, elapsed_time: 0.718[s]
+
+t: 6.283, n_step: 6, fidelity: 8.699e-01, elapsed_time: 0.934[s]
+
+t: 6.283, n_step: 7, fidelity: 8.520e-01, elapsed_time: 0.924[s]
+
+t: 6.283, n_step: 8, fidelity: 8.335e-01, elapsed_time: 1.204[s]
+
+t: 6.283, n_step: 9, fidelity: 8.160e-01, elapsed_time: 0.715[s]
+
+t: 6.283, n_step: 10, fidelity: 7.980e-01, elapsed_time: 0.946[s]
+
+t: 6.283, n_step: 11, fidelity: 7.808e-01, elapsed_time: 0.934[s]
+
+t: 6.283, n_step: 12, fidelity: 7.640e-01, elapsed_time: 0.956[s]
+
+t: 6.283, n_step: 13, fidelity: 7.479e-01, elapsed_time: 1.195[s]
+
+t: 6.283, n_step: 14, fidelity: 7.319e-01, elapsed_time: 0.730[s]
+
+t: 6.283, n_step: 15, fidelity: 7.163e-01, elapsed_time: 0.935[s]
+
+t: 6.283, n_step: 16, fidelity: 7.007e-01, elapsed_time: 0.952[s]
+
+t: 6.283, n_step: 17, fidelity: 6.861e-01, elapsed_time: 0.942[s]
+
+t: 6.283, n_step: 18, fidelity: 6.713e-01, elapsed_time: 0.958[s]
+
+t: 6.283, n_step: 19, fidelity: 6.572e-01, elapsed_time: 1.005[s]
+
+t: 6.283, n_step: 20, fidelity: 6.439e-01, elapsed_time: 0.751[s]
+
+t: 7.330, n_step: 1, fidelity: 8.281e-01, elapsed_time: 0.669[s]
+
+t: 7.330, n_step: 2, fidelity: 7.958e-01, elapsed_time: 0.928[s]
+
+t: 7.330, n_step: 3, fidelity: 8.899e-01, elapsed_time: 0.922[s]
+
+t: 7.330, n_step: 4, fidelity: 8.486e-01, elapsed_time: 0.941[s]
+
+t: 7.330, n_step: 5, fidelity: 8.239e-01, elapsed_time: 0.925[s]
+
+t: 7.330, n_step: 6, fidelity: 8.605e-01, elapsed_time: 0.948[s]
+
+t: 7.330, n_step: 7, fidelity: 8.485e-01, elapsed_time: 0.719[s]
+
+t: 7.330, n_step: 8, fidelity: 8.326e-01, elapsed_time: 0.935[s]
+
+t: 7.330, n_step: 9, fidelity: 8.148e-01, elapsed_time: 0.929[s]
+
+t: 7.330, n_step: 10, fidelity: 7.971e-01, elapsed_time: 0.943[s]
+
+t: 7.330, n_step: 11, fidelity: 7.804e-01, elapsed_time: 0.950[s]
+
+t: 7.330, n_step: 12, fidelity: 7.634e-01, elapsed_time: 0.728[s]
+
+t: 7.330, n_step: 13, fidelity: 7.470e-01, elapsed_time: 0.945[s]
+
+t: 7.330, n_step: 14, fidelity: 7.310e-01, elapsed_time: 0.955[s]
+
+t: 7.330, n_step: 15, fidelity: 7.154e-01, elapsed_time: 0.948[s]
+
+t: 7.330, n_step: 16, fidelity: 7.004e-01, elapsed_time: 0.965[s]
+
+t: 7.330, n_step: 17, fidelity: 6.855e-01, elapsed_time: 0.725[s]
+
+t: 7.330, n_step: 18, fidelity: 6.707e-01, elapsed_time: 0.949[s]
+
+t: 7.330, n_step: 19, fidelity: 6.565e-01, elapsed_time: 0.938[s]
+
+t: 7.330, n_step: 20, fidelity: 6.427e-01, elapsed_time: 1.216[s]
+
+t: 8.378, n_step: 1, fidelity: 6.662e-01, elapsed_time: 0.707[s]
+
+t: 8.378, n_step: 2, fidelity: 8.804e-01, elapsed_time: 0.927[s]
+
+t: 8.378, n_step: 3, fidelity: 7.886e-01, elapsed_time: 0.923[s]
+
+t: 8.378, n_step: 4, fidelity: 9.032e-01, elapsed_time: 1.194[s]
+
+t: 8.378, n_step: 5, fidelity: 7.211e-01, elapsed_time: 0.733[s]
+
+t: 8.378, n_step: 6, fidelity: 8.591e-01, elapsed_time: 0.926[s]
+
+t: 8.378, n_step: 7, fidelity: 8.488e-01, elapsed_time: 0.935[s]
+
+t: 8.378, n_step: 8, fidelity: 8.322e-01, elapsed_time: 1.190[s]
+
+t: 8.378, n_step: 9, fidelity: 8.146e-01, elapsed_time: 0.716[s]
+
+t: 8.378, n_step: 10, fidelity: 7.972e-01, elapsed_time: 0.939[s]
+
+t: 8.378, n_step: 11, fidelity: 7.799e-01, elapsed_time: 0.931[s]
+
+t: 8.378, n_step: 12, fidelity: 7.631e-01, elapsed_time: 0.943[s]
+
+t: 8.378, n_step: 13, fidelity: 7.466e-01, elapsed_time: 1.205[s]
+
+t: 8.378, n_step: 14, fidelity: 7.302e-01, elapsed_time: 0.724[s]
+
+t: 8.378, n_step: 15, fidelity: 7.145e-01, elapsed_time: 0.942[s]
+
+t: 8.378, n_step: 16, fidelity: 6.991e-01, elapsed_time: 0.969[s]
+
+t: 8.378, n_step: 17, fidelity: 6.845e-01, elapsed_time: 0.947[s]
+
+t: 8.378, n_step: 18, fidelity: 6.699e-01, elapsed_time: 0.965[s]
+
+t: 8.378, n_step: 19, fidelity: 6.553e-01, elapsed_time: 1.016[s]
+
+t: 8.378, n_step: 20, fidelity: 6.417e-01, elapsed_time: 0.765[s]
+
+t: 9.425, n_step: 1, fidelity: 7.639e-01, elapsed_time: 0.670[s]
+
+t: 9.425, n_step: 2, fidelity: 7.305e-01, elapsed_time: 0.930[s]
+
+t: 9.425, n_step: 3, fidelity: 5.307e-01, elapsed_time: 0.920[s]
+
+t: 9.425, n_step: 4, fidelity: 9.015e-01, elapsed_time: 0.933[s]
+
+t: 9.425, n_step: 5, fidelity: 8.645e-01, elapsed_time: 0.934[s]
+
+t: 9.425, n_step: 6, fidelity: 6.733e-01, elapsed_time: 0.954[s]
+
+t: 9.425, n_step: 7, fidelity: 8.292e-01, elapsed_time: 0.720[s]
+
+t: 9.425, n_step: 8, fidelity: 8.261e-01, elapsed_time: 0.934[s]
+
+t: 9.425, n_step: 9, fidelity: 8.115e-01, elapsed_time: 0.943[s]
+
+t: 9.425, n_step: 10, fidelity: 7.956e-01, elapsed_time: 0.949[s]
+
+t: 9.425, n_step: 11, fidelity: 7.786e-01, elapsed_time: 0.996[s]
+
+t: 9.425, n_step: 12, fidelity: 7.616e-01, elapsed_time: 0.733[s]
+
+t: 9.425, n_step: 13, fidelity: 7.456e-01, elapsed_time: 0.950[s]
+
+t: 9.425, n_step: 14, fidelity: 7.293e-01, elapsed_time: 1.216[s]
+
+t: 9.425, n_step: 15, fidelity: 7.137e-01, elapsed_time: 0.730[s]
+
+t: 9.425, n_step: 16, fidelity: 6.990e-01, elapsed_time: 0.947[s]
+
+t: 9.425, n_step: 17, fidelity: 6.834e-01, elapsed_time: 0.942[s]
+
+t: 9.425, n_step: 18, fidelity: 6.689e-01, elapsed_time: 0.969[s]
+
+t: 9.425, n_step: 19, fidelity: 6.549e-01, elapsed_time: 0.952[s]
+
+t: 9.425, n_step: 20, fidelity: 6.407e-01, elapsed_time: 1.015[s]
+
+t: 10.472, n_step: 1, fidelity: 6.959e-01, elapsed_time: 0.714[s]
+
+t: 10.472, n_step: 2, fidelity: 6.722e-01, elapsed_time: 0.928[s]
+
+t: 10.472, n_step: 3, fidelity: 5.684e-01, elapsed_time: 0.932[s]
+
+t: 10.472, n_step: 4, fidelity: 8.388e-01, elapsed_time: 0.949[s]
+
+t: 10.472, n_step: 5, fidelity: 8.762e-01, elapsed_time: 0.951[s]
+
+t: 10.472, n_step: 6, fidelity: 7.213e-01, elapsed_time: 0.935[s]
+
+t: 10.472, n_step: 7, fidelity: 7.718e-01, elapsed_time: 0.922[s]
+
+t: 10.472, n_step: 8, fidelity: 8.141e-01, elapsed_time: 0.943[s]
+
+t: 10.472, n_step: 9, fidelity: 8.076e-01, elapsed_time: 1.000[s]
+
+t: 10.472, n_step: 10, fidelity: 7.933e-01, elapsed_time: 1.007[s]
+
+t: 10.472, n_step: 11, fidelity: 7.776e-01, elapsed_time: 0.729[s]
+
+t: 10.472, n_step: 12, fidelity: 7.616e-01, elapsed_time: 0.947[s]
+
+t: 10.472, n_step: 13, fidelity: 7.454e-01, elapsed_time: 0.935[s]
+
+t: 10.472, n_step: 14, fidelity: 7.296e-01, elapsed_time: 0.954[s]
+
+t: 10.472, n_step: 15, fidelity: 7.144e-01, elapsed_time: 0.961[s]
+
+t: 10.472, n_step: 16, fidelity: 6.988e-01, elapsed_time: 1.001[s]
+
+t: 10.472, n_step: 17, fidelity: 6.839e-01, elapsed_time: 1.016[s]
+
+t: 10.472, n_step: 18, fidelity: 6.697e-01, elapsed_time: 1.029[s]
+
+t: 10.472, n_step: 19, fidelity: 6.551e-01, elapsed_time: 1.011[s]
+
+t: 10.472, n_step: 20, fidelity: 6.409e-01, elapsed_time: 1.034[s]
+
+t: 11.519, n_step: 1, fidelity: 6.257e-01, elapsed_time: 0.719[s]
+
+t: 11.519, n_step: 2, fidelity: 7.288e-01, elapsed_time: 0.934[s]
+
+t: 11.519, n_step: 3, fidelity: 7.515e-01, elapsed_time: 0.932[s]
+
+t: 11.519, n_step: 4, fidelity: 7.034e-01, elapsed_time: 0.925[s]
+
+t: 11.519, n_step: 5, fidelity: 8.834e-01, elapsed_time: 0.945[s]
+
+t: 11.519, n_step: 6, fidelity: 8.515e-01, elapsed_time: 0.945[s]
+
+t: 11.519, n_step: 7, fidelity: 5.708e-01, elapsed_time: 0.731[s]
+
+t: 11.519, n_step: 8, fidelity: 8.031e-01, elapsed_time: 0.956[s]
+
+t: 11.519, n_step: 9, fidelity: 8.067e-01, elapsed_time: 0.922[s]
+
+t: 11.519, n_step: 10, fidelity: 7.943e-01, elapsed_time: 0.950[s]
+
+t: 11.519, n_step: 11, fidelity: 7.780e-01, elapsed_time: 0.944[s]
+
+t: 11.519, n_step: 12, fidelity: 7.619e-01, elapsed_time: 1.019[s]
+
+t: 11.519, n_step: 13, fidelity: 7.459e-01, elapsed_time: 0.728[s]
+
+t: 11.519, n_step: 14, fidelity: 7.295e-01, elapsed_time: 0.947[s]
+
+t: 11.519, n_step: 15, fidelity: 7.139e-01, elapsed_time: 0.947[s]
+
+t: 11.519, n_step: 16, fidelity: 6.986e-01, elapsed_time: 0.952[s]
+
+t: 11.519, n_step: 17, fidelity: 6.840e-01, elapsed_time: 1.038[s]
+
+t: 11.519, n_step: 18, fidelity: 6.692e-01, elapsed_time: 0.956[s]
+
+t: 11.519, n_step: 19, fidelity: 6.553e-01, elapsed_time: 0.953[s]
+
+t: 11.519, n_step: 20, fidelity: 6.414e-01, elapsed_time: 0.963[s]
+
+t: 12.566, n_step: 1, fidelity: 8.140e-01, elapsed_time: 0.987[s]
+
+t: 12.566, n_step: 2, fidelity: 5.573e-01, elapsed_time: 1.004[s]
+
+t: 12.566, n_step: 3, fidelity: 8.126e-01, elapsed_time: 0.747[s]
+
+t: 12.566, n_step: 4, fidelity: 4.309e-01, elapsed_time: 0.682[s]
+
+t: 12.566, n_step: 5, fidelity: 8.637e-01, elapsed_time: 0.936[s]
+
+t: 12.566, n_step: 6, fidelity: 8.606e-01, elapsed_time: 0.934[s]
+
+t: 12.566, n_step: 7, fidelity: 7.757e-01, elapsed_time: 0.943[s]
+
+t: 12.566, n_step: 8, fidelity: 5.889e-01, elapsed_time: 0.996[s]
+
+t: 12.566, n_step: 9, fidelity: 7.662e-01, elapsed_time: 1.007[s]
+
+t: 12.566, n_step: 10, fidelity: 7.799e-01, elapsed_time: 0.725[s]
+
+t: 12.566, n_step: 11, fidelity: 7.720e-01, elapsed_time: 0.954[s]
+
+t: 12.566, n_step: 12, fidelity: 7.585e-01, elapsed_time: 0.953[s]
+
+t: 12.566, n_step: 13, fidelity: 7.437e-01, elapsed_time: 0.953[s]
+
+t: 12.566, n_step: 14, fidelity: 7.286e-01, elapsed_time: 1.016[s]
+
+t: 12.566, n_step: 15, fidelity: 7.133e-01, elapsed_time: 0.741[s]
+
+t: 12.566, n_step: 16, fidelity: 6.979e-01, elapsed_time: 0.963[s]
+
+t: 12.566, n_step: 17, fidelity: 6.839e-01, elapsed_time: 0.953[s]
+
+t: 12.566, n_step: 18, fidelity: 6.691e-01, elapsed_time: 1.256[s]
+
+t: 12.566, n_step: 19, fidelity: 6.552e-01, elapsed_time: 0.744[s]
+
+t: 12.566, n_step: 20, fidelity: 6.407e-01, elapsed_time: 0.958[s]
+
+t: 13.614, n_step: 1, fidelity: 5.657e-01, elapsed_time: 0.934[s]
+
+t: 13.614, n_step: 2, fidelity: 4.616e-01, elapsed_time: 0.943[s]
+
+t: 13.614, n_step: 3, fidelity: 8.100e-01, elapsed_time: 0.945[s]
+
+t: 13.614, n_step: 4, fidelity: 4.212e-01, elapsed_time: 1.007[s]
+
+t: 13.614, n_step: 5, fidelity: 7.688e-01, elapsed_time: 0.723[s]
+
+t: 13.614, n_step: 6, fidelity: 8.595e-01, elapsed_time: 0.948[s]
+
+t: 13.614, n_step: 7, fidelity: 8.147e-01, elapsed_time: 0.945[s]
+
+t: 13.614, n_step: 8, fidelity: 5.796e-01, elapsed_time: 0.956[s]
+
+t: 13.614, n_step: 9, fidelity: 7.257e-01, elapsed_time: 0.725[s]
+
+t: 13.614, n_step: 10, fidelity: 7.698e-01, elapsed_time: 0.975[s]
+
+t: 13.614, n_step: 11, fidelity: 7.681e-01, elapsed_time: 0.944[s]
+
+t: 13.614, n_step: 12, fidelity: 7.564e-01, elapsed_time: 0.950[s]
+
+t: 13.614, n_step: 13, fidelity: 7.422e-01, elapsed_time: 1.003[s]
+
+t: 13.614, n_step: 14, fidelity: 7.277e-01, elapsed_time: 1.020[s]
+
+t: 13.614, n_step: 15, fidelity: 7.124e-01, elapsed_time: 0.730[s]
+
+t: 13.614, n_step: 16, fidelity: 6.971e-01, elapsed_time: 0.968[s]
+
+t: 13.614, n_step: 17, fidelity: 6.827e-01, elapsed_time: 0.947[s]
+
+t: 13.614, n_step: 18, fidelity: 6.683e-01, elapsed_time: 0.955[s]
+
+t: 13.614, n_step: 19, fidelity: 6.538e-01, elapsed_time: 1.006[s]
+
+t: 13.614, n_step: 20, fidelity: 6.400e-01, elapsed_time: 1.020[s]
+
+t: 14.661, n_step: 1, fidelity: 6.194e-01, elapsed_time: 0.713[s]
+
+t: 14.661, n_step: 2, fidelity: 6.045e-01, elapsed_time: 0.941[s]
+
+t: 14.661, n_step: 3, fidelity: 4.870e-01, elapsed_time: 0.933[s]
+
+t: 14.661, n_step: 4, fidelity: 6.471e-01, elapsed_time: 0.935[s]
+
+t: 14.661, n_step: 5, fidelity: 6.223e-01, elapsed_time: 0.992[s]
+
+t: 14.661, n_step: 6, fidelity: 8.551e-01, elapsed_time: 1.017[s]
+
+t: 14.661, n_step: 7, fidelity: 8.417e-01, elapsed_time: 0.725[s]
+
+t: 14.661, n_step: 8, fidelity: 7.809e-01, elapsed_time: 0.961[s]
+
+t: 14.661, n_step: 9, fidelity: 4.499e-01, elapsed_time: 1.197[s]
+
+t: 14.661, n_step: 10, fidelity: 7.276e-01, elapsed_time: 0.724[s]
+
+t: 14.661, n_step: 11, fidelity: 7.578e-01, elapsed_time: 0.964[s]
+
+t: 14.661, n_step: 12, fidelity: 7.526e-01, elapsed_time: 0.970[s]
+
+t: 14.661, n_step: 13, fidelity: 7.402e-01, elapsed_time: 1.038[s]
+
+t: 14.661, n_step: 14, fidelity: 7.264e-01, elapsed_time: 1.319[s]
+
+t: 14.661, n_step: 15, fidelity: 7.114e-01, elapsed_time: 0.742[s]
+
+t: 14.661, n_step: 16, fidelity: 6.974e-01, elapsed_time: 0.952[s]
+
+t: 14.661, n_step: 17, fidelity: 6.826e-01, elapsed_time: 0.955[s]
+
+t: 14.661, n_step: 18, fidelity: 6.683e-01, elapsed_time: 0.958[s]
+
+t: 14.661, n_step: 19, fidelity: 6.538e-01, elapsed_time: 1.021[s]
+
+t: 14.661, n_step: 20, fidelity: 6.401e-01, elapsed_time: 1.032[s]
+
+t: 15.708, n_step: 1, fidelity: 6.469e-01, elapsed_time: 0.731[s]
+
+t: 15.708, n_step: 2, fidelity: 3.923e-01, elapsed_time: 0.941[s]
+
+t: 15.708, n_step: 3, fidelity: 5.971e-01, elapsed_time: 0.940[s]
+
+t: 15.708, n_step: 4, fidelity: 7.208e-01, elapsed_time: 0.992[s]
+
+t: 15.708, n_step: 5, fidelity: 4.320e-01, elapsed_time: 1.036[s]
+
+t: 15.708, n_step: 6, fidelity: 7.836e-01, elapsed_time: 0.938[s]
+
+t: 15.708, n_step: 7, fidelity: 8.315e-01, elapsed_time: 0.939[s]
+
+t: 15.708, n_step: 8, fidelity: 7.922e-01, elapsed_time: 0.946[s]
+
+t: 15.708, n_step: 9, fidelity: 6.620e-01, elapsed_time: 0.996[s]
+
+t: 15.708, n_step: 10, fidelity: 5.497e-01, elapsed_time: 1.013[s]
+
+t: 15.708, n_step: 11, fidelity: 7.022e-01, elapsed_time: 0.733[s]
+
+t: 15.708, n_step: 12, fidelity: 7.318e-01, elapsed_time: 0.970[s]
+
+t: 15.708, n_step: 13, fidelity: 7.306e-01, elapsed_time: 0.948[s]
+
+t: 15.708, n_step: 14, fidelity: 7.210e-01, elapsed_time: 0.955[s]
+
+t: 15.708, n_step: 15, fidelity: 7.085e-01, elapsed_time: 1.026[s]
+
+t: 15.708, n_step: 16, fidelity: 6.950e-01, elapsed_time: 0.965[s]
+
+t: 15.708, n_step: 17, fidelity: 6.808e-01, elapsed_time: 0.999[s]
+
+t: 15.708, n_step: 18, fidelity: 6.674e-01, elapsed_time: 1.012[s]
+
+t: 15.708, n_step: 19, fidelity: 6.535e-01, elapsed_time: 1.013[s]
+
+t: 15.708, n_step: 20, fidelity: 6.396e-01, elapsed_time: 1.021[s]
+
+t: 16.755, n_step: 1, fidelity: 3.321e-01, elapsed_time: 0.724[s]
+
+t: 16.755, n_step: 2, fidelity: 2.175e-01, elapsed_time: 0.953[s]
+
+t: 16.755, n_step: 3, fidelity: 5.504e-01, elapsed_time: 0.935[s]
+
+t: 16.755, n_step: 4, fidelity: 8.027e-01, elapsed_time: 0.942[s]
+
+t: 16.755, n_step: 5, fidelity: 3.572e-01, elapsed_time: 0.978[s]
+
+t: 16.755, n_step: 6, fidelity: 6.247e-01, elapsed_time: 0.992[s]
+
+t: 16.755, n_step: 7, fidelity: 8.204e-01, elapsed_time: 0.729[s]
+
+t: 16.755, n_step: 8, fidelity: 8.121e-01, elapsed_time: 0.951[s]
+
+t: 16.755, n_step: 9, fidelity: 7.376e-01, elapsed_time: 0.944[s]
+
+t: 16.755, n_step: 10, fidelity: 4.515e-01, elapsed_time: 1.208[s]
+
+t: 16.755, n_step: 11, fidelity: 6.678e-01, elapsed_time: 0.733[s]
+
+t: 16.755, n_step: 12, fidelity: 7.223e-01, elapsed_time: 0.951[s]
+
+t: 16.755, n_step: 13, fidelity: 7.270e-01, elapsed_time: 0.950[s]
+
+t: 16.755, n_step: 14, fidelity: 7.192e-01, elapsed_time: 0.995[s]
+
+t: 16.755, n_step: 15, fidelity: 7.076e-01, elapsed_time: 1.271[s]
+
+t: 16.755, n_step: 16, fidelity: 6.942e-01, elapsed_time: 0.775[s]
+
+t: 16.755, n_step: 17, fidelity: 6.804e-01, elapsed_time: 0.941[s]
+
+t: 16.755, n_step: 18, fidelity: 6.666e-01, elapsed_time: 1.014[s]
+
+t: 16.755, n_step: 19, fidelity: 6.526e-01, elapsed_time: 1.010[s]
+
+t: 16.755, n_step: 20, fidelity: 6.392e-01, elapsed_time: 1.019[s]
+
+t: 17.802, n_step: 1, fidelity: 5.132e-01, elapsed_time: 1.005[s]
+
+t: 17.802, n_step: 2, fidelity: 5.679e-01, elapsed_time: 0.737[s]
+
+t: 17.802, n_step: 3, fidelity: 5.747e-01, elapsed_time: 0.951[s]
+
+t: 17.802, n_step: 4, fidelity: 7.968e-01, elapsed_time: 0.935[s]
+
+t: 17.802, n_step: 5, fidelity: 5.664e-01, elapsed_time: 0.993[s]
+
+t: 17.802, n_step: 6, fidelity: 4.694e-01, elapsed_time: 1.014[s]
+
+t: 17.802, n_step: 7, fidelity: 8.019e-01, elapsed_time: 0.731[s]
+
+t: 17.802, n_step: 8, fidelity: 8.144e-01, elapsed_time: 0.955[s]
+
+t: 17.802, n_step: 9, fidelity: 7.807e-01, elapsed_time: 0.938[s]
+
+t: 17.802, n_step: 10, fidelity: 6.907e-01, elapsed_time: 0.996[s]
+
+t: 17.802, n_step: 11, fidelity: 3.891e-01, elapsed_time: 1.294[s]
+
+t: 17.802, n_step: 12, fidelity: 6.394e-01, elapsed_time: 0.745[s]
+
+t: 17.802, n_step: 13, fidelity: 7.009e-01, elapsed_time: 0.957[s]
+
+t: 17.802, n_step: 14, fidelity: 7.074e-01, elapsed_time: 0.950[s]
+
+t: 17.802, n_step: 15, fidelity: 7.012e-01, elapsed_time: 0.996[s]
+
+t: 17.802, n_step: 16, fidelity: 6.903e-01, elapsed_time: 1.268[s]
+
+t: 17.802, n_step: 17, fidelity: 6.776e-01, elapsed_time: 0.747[s]
+
+t: 17.802, n_step: 18, fidelity: 6.648e-01, elapsed_time: 0.954[s]
+
+t: 17.802, n_step: 19, fidelity: 6.508e-01, elapsed_time: 0.956[s]
+
+t: 17.802, n_step: 20, fidelity: 6.376e-01, elapsed_time: 1.029[s]
+
+t: 18.850, n_step: 1, fidelity: 3.092e-01, elapsed_time: 1.000[s]
+
+t: 18.850, n_step: 2, fidelity: 6.740e-01, elapsed_time: 1.003[s]
+
+t: 18.850, n_step: 3, fidelity: 5.251e-01, elapsed_time: 0.724[s]
+
+t: 18.850, n_step: 4, fidelity: 5.915e-01, elapsed_time: 0.949[s]
+
+t: 18.850, n_step: 5, fidelity: 5.848e-01, elapsed_time: 0.941[s]
+
+t: 18.850, n_step: 6, fidelity: 4.021e-01, elapsed_time: 1.253[s]
+
+t: 18.850, n_step: 7, fidelity: 6.842e-01, elapsed_time: 0.753[s]
+
+t: 18.850, n_step: 8, fidelity: 7.882e-01, elapsed_time: 0.942[s]
+
+t: 18.850, n_step: 9, fidelity: 7.810e-01, elapsed_time: 0.957[s]
+
+t: 18.850, n_step: 10, fidelity: 7.118e-01, elapsed_time: 1.252[s]
+
+t: 18.850, n_step: 11, fidelity: 5.436e-01, elapsed_time: 0.738[s]
+
+t: 18.850, n_step: 12, fidelity: 5.305e-01, elapsed_time: 0.986[s]
+
+t: 18.850, n_step: 13, fidelity: 6.456e-01, elapsed_time: 0.955[s]
+
+t: 18.850, n_step: 14, fidelity: 6.837e-01, elapsed_time: 1.037[s]
+
+t: 18.850, n_step: 15, fidelity: 6.883e-01, elapsed_time: 1.311[s]
+
+t: 18.850, n_step: 16, fidelity: 6.830e-01, elapsed_time: 0.728[s]
+
+t: 18.850, n_step: 17, fidelity: 6.727e-01, elapsed_time: 0.959[s]
+
+t: 18.850, n_step: 18, fidelity: 6.613e-01, elapsed_time: 0.955[s]
+
+t: 18.850, n_step: 19, fidelity: 6.492e-01, elapsed_time: 1.004[s]
+
+t: 18.850, n_step: 20, fidelity: 6.365e-01, elapsed_time: 1.024[s]
+
+t: 19.897, n_step: 1, fidelity: 2.175e-01, elapsed_time: 1.035[s]
+
+t: 19.897, n_step: 2, fidelity: 3.144e-01, elapsed_time: 0.933[s]
+
+t: 19.897, n_step: 3, fidelity: 3.831e-01, elapsed_time: 0.943[s]
+
+t: 19.897, n_step: 4, fidelity: 3.755e-01, elapsed_time: 0.990[s]
+
+t: 19.897, n_step: 5, fidelity: 6.753e-01, elapsed_time: 0.997[s]
+
+t: 19.897, n_step: 6, fidelity: 3.124e-01, elapsed_time: 0.748[s]
+
+t: 19.897, n_step: 7, fidelity: 4.700e-01, elapsed_time: 0.689[s]
+
+t: 19.897, n_step: 8, fidelity: 7.628e-01, elapsed_time: 0.992[s]
+
+t: 19.897, n_step: 9, fidelity: 7.859e-01, elapsed_time: 0.978[s]
+
+t: 19.897, n_step: 10, fidelity: 7.564e-01, elapsed_time: 1.253[s]
+
+t: 19.897, n_step: 11, fidelity: 6.489e-01, elapsed_time: 0.749[s]
+
+t: 19.897, n_step: 12, fidelity: 3.705e-01, elapsed_time: 0.951[s]
+
+t: 19.897, n_step: 13, fidelity: 5.882e-01, elapsed_time: 0.947[s]
+
+t: 19.897, n_step: 14, fidelity: 6.683e-01, elapsed_time: 1.007[s]
+
+t: 19.897, n_step: 15, fidelity: 6.843e-01, elapsed_time: 1.291[s]
+
+t: 19.897, n_step: 16, fidelity: 6.811e-01, elapsed_time: 0.760[s]
+
+t: 19.897, n_step: 17, fidelity: 6.723e-01, elapsed_time: 0.953[s]
+
+t: 19.897, n_step: 18, fidelity: 6.612e-01, elapsed_time: 1.011[s]
+
+t: 19.897, n_step: 19, fidelity: 6.485e-01, elapsed_time: 1.015[s]
+
+t: 19.897, n_step: 20, fidelity: 6.362e-01, elapsed_time: 1.074[s]
+
+sample: 1
+t: 0.000, n_step: 1, fidelity: 1.000e+00, elapsed_time: 1.116[s]
+
+t: 0.000, n_step: 2, fidelity: 1.000e+00, elapsed_time: 1.069[s]
+
+t: 0.000, n_step: 3, fidelity: 1.000e+00, elapsed_time: 1.163[s]
+
+t: 0.000, n_step: 4, fidelity: 1.000e+00, elapsed_time: 1.209[s]
+
+t: 0.000, n_step: 5, fidelity: 1.000e+00, elapsed_time: 0.807[s]
+
+t: 0.000, n_step: 6, fidelity: 1.000e+00, elapsed_time: 1.120[s]
+
+t: 0.000, n_step: 7, fidelity: 1.000e+00, elapsed_time: 1.171[s]
+
+t: 0.000, n_step: 8, fidelity: 1.000e+00, elapsed_time: 1.150[s]
+
+t: 0.000, n_step: 9, fidelity: 1.000e+00, elapsed_time: 1.164[s]
+
+t: 0.000, n_step: 10, fidelity: 1.000e+00, elapsed_time: 1.180[s]
+
+t: 0.000, n_step: 11, fidelity: 1.000e+00, elapsed_time: 0.823[s]
+
+t: 0.000, n_step: 12, fidelity: 1.000e+00, elapsed_time: 0.744[s]
+
+t: 0.000, n_step: 13, fidelity: 1.000e+00, elapsed_time: 1.234[s]
+
+t: 0.000, n_step: 14, fidelity: 1.000e+00, elapsed_time: 1.182[s]
+
+t: 0.000, n_step: 15, fidelity: 1.000e+00, elapsed_time: 1.178[s]
+
+t: 0.000, n_step: 16, fidelity: 1.000e+00, elapsed_time: 1.184[s]
+
+t: 0.000, n_step: 17, fidelity: 1.000e+00, elapsed_time: 1.248[s]
+
+t: 0.000, n_step: 18, fidelity: 1.000e+00, elapsed_time: 0.828[s]
+
+t: 0.000, n_step: 19, fidelity: 1.000e+00, elapsed_time: 1.205[s]
+
+t: 0.000, n_step: 20, fidelity: 1.000e+00, elapsed_time: 1.254[s]
+
+t: 1.047, n_step: 1, fidelity: 9.517e-01, elapsed_time: 1.359[s]
+
+t: 1.047, n_step: 2, fidelity: 9.527e-01, elapsed_time: 1.327[s]
+
+t: 1.047, n_step: 3, fidelity: 9.328e-01, elapsed_time: 0.916[s]
+
+t: 1.047, n_step: 4, fidelity: 9.115e-01, elapsed_time: 1.307[s]
+
+t: 1.047, n_step: 5, fidelity: 8.923e-01, elapsed_time: 1.283[s]
+
+t: 1.047, n_step: 6, fidelity: 8.719e-01, elapsed_time: 1.262[s]
+
+t: 1.047, n_step: 7, fidelity: 8.533e-01, elapsed_time: 1.328[s]
+
+t: 1.047, n_step: 8, fidelity: 8.347e-01, elapsed_time: 1.408[s]
+
+t: 1.047, n_step: 9, fidelity: 8.169e-01, elapsed_time: 0.997[s]
+
+t: 1.047, n_step: 10, fidelity: 7.989e-01, elapsed_time: 0.820[s]
+
+t: 1.047, n_step: 11, fidelity: 7.812e-01, elapsed_time: 1.197[s]
+
+t: 1.047, n_step: 12, fidelity: 7.644e-01, elapsed_time: 1.178[s]
+
+t: 1.047, n_step: 13, fidelity: 7.484e-01, elapsed_time: 1.237[s]
+
+t: 1.047, n_step: 14, fidelity: 7.321e-01, elapsed_time: 1.249[s]
+
+t: 1.047, n_step: 15, fidelity: 7.168e-01, elapsed_time: 1.263[s]
+
+t: 1.047, n_step: 16, fidelity: 7.013e-01, elapsed_time: 0.876[s]
+
+t: 1.047, n_step: 17, fidelity: 6.871e-01, elapsed_time: 1.255[s]
+
+t: 1.047, n_step: 18, fidelity: 6.720e-01, elapsed_time: 1.191[s]
+
+t: 1.047, n_step: 19, fidelity: 6.579e-01, elapsed_time: 1.206[s]
+
+t: 1.047, n_step: 20, fidelity: 6.442e-01, elapsed_time: 1.239[s]
+
+t: 2.094, n_step: 1, fidelity: 7.226e-01, elapsed_time: 0.822[s]
+
+t: 2.094, n_step: 2, fidelity: 9.431e-01, elapsed_time: 1.169[s]
+
+t: 2.094, n_step: 3, fidelity: 9.306e-01, elapsed_time: 1.190[s]
+
+t: 2.094, n_step: 4, fidelity: 9.104e-01, elapsed_time: 1.200[s]
+
+t: 2.094, n_step: 5, fidelity: 8.900e-01, elapsed_time: 1.563[s]
+
+t: 2.094, n_step: 6, fidelity: 8.712e-01, elapsed_time: 0.835[s]
+
+t: 2.094, n_step: 7, fidelity: 8.511e-01, elapsed_time: 1.220[s]
+
+t: 2.094, n_step: 8, fidelity: 8.324e-01, elapsed_time: 1.248[s]
+
+t: 2.094, n_step: 9, fidelity: 8.145e-01, elapsed_time: 1.511[s]
+
+t: 2.094, n_step: 10, fidelity: 7.970e-01, elapsed_time: 0.869[s]
+
+t: 2.094, n_step: 11, fidelity: 7.792e-01, elapsed_time: 1.169[s]
+
+t: 2.094, n_step: 12, fidelity: 7.618e-01, elapsed_time: 1.210[s]
+
+t: 2.094, n_step: 13, fidelity: 7.460e-01, elapsed_time: 1.195[s]
+
+t: 2.094, n_step: 14, fidelity: 7.295e-01, elapsed_time: 1.220[s]
+
+t: 2.094, n_step: 15, fidelity: 7.137e-01, elapsed_time: 1.209[s]
+
+t: 2.094, n_step: 16, fidelity: 6.983e-01, elapsed_time: 0.806[s]
+
+t: 2.094, n_step: 17, fidelity: 6.833e-01, elapsed_time: 1.160[s]
+
+t: 2.094, n_step: 18, fidelity: 6.690e-01, elapsed_time: 1.174[s]
+
+t: 2.094, n_step: 19, fidelity: 6.544e-01, elapsed_time: 1.222[s]
+
+t: 2.094, n_step: 20, fidelity: 6.405e-01, elapsed_time: 1.233[s]
+
+t: 3.142, n_step: 1, fidelity: 6.759e-01, elapsed_time: 0.797[s]
+
+t: 3.142, n_step: 2, fidelity: 6.483e-01, elapsed_time: 1.059[s]
+
+t: 3.142, n_step: 3, fidelity: 9.008e-01, elapsed_time: 1.220[s]
+
+t: 3.142, n_step: 4, fidelity: 9.033e-01, elapsed_time: 1.139[s]
+
+t: 3.142, n_step: 5, fidelity: 8.880e-01, elapsed_time: 1.159[s]
+
+t: 3.142, n_step: 6, fidelity: 8.696e-01, elapsed_time: 1.226[s]
+
+t: 3.142, n_step: 7, fidelity: 8.514e-01, elapsed_time: 1.123[s]
+
+t: 3.142, n_step: 8, fidelity: 8.320e-01, elapsed_time: 1.145[s]
+
+t: 3.142, n_step: 9, fidelity: 8.146e-01, elapsed_time: 1.150[s]
+
+t: 3.142, n_step: 10, fidelity: 7.968e-01, elapsed_time: 1.199[s]
+
+t: 3.142, n_step: 11, fidelity: 7.790e-01, elapsed_time: 1.185[s]
+
+t: 3.142, n_step: 12, fidelity: 7.617e-01, elapsed_time: 0.986[s]
+
+t: 3.142, n_step: 13, fidelity: 7.455e-01, elapsed_time: 1.309[s]
+
+t: 3.142, n_step: 14, fidelity: 7.293e-01, elapsed_time: 0.806[s]
+
+t: 3.142, n_step: 15, fidelity: 7.139e-01, elapsed_time: 1.051[s]
+
+t: 3.142, n_step: 16, fidelity: 6.978e-01, elapsed_time: 1.156[s]
+
+t: 3.142, n_step: 17, fidelity: 6.831e-01, elapsed_time: 1.469[s]
+
+t: 3.142, n_step: 18, fidelity: 6.682e-01, elapsed_time: 0.827[s]
+
+t: 3.142, n_step: 19, fidelity: 6.542e-01, elapsed_time: 1.088[s]
+
+t: 3.142, n_step: 20, fidelity: 6.399e-01, elapsed_time: 1.223[s]
+
+t: 4.189, n_step: 1, fidelity: 3.866e-01, elapsed_time: 1.194[s]
+
+t: 4.189, n_step: 2, fidelity: 3.494e-01, elapsed_time: 1.168[s]
+
+t: 4.189, n_step: 3, fidelity: 7.867e-01, elapsed_time: 1.225[s]
+
+t: 4.189, n_step: 4, fidelity: 8.768e-01, elapsed_time: 1.176[s]
+
+t: 4.189, n_step: 5, fidelity: 8.787e-01, elapsed_time: 1.136[s]
+
+t: 4.189, n_step: 6, fidelity: 8.661e-01, elapsed_time: 1.119[s]
+
+t: 4.189, n_step: 7, fidelity: 8.488e-01, elapsed_time: 1.181[s]
+
+t: 4.189, n_step: 8, fidelity: 8.312e-01, elapsed_time: 0.801[s]
+
+t: 4.189, n_step: 9, fidelity: 8.133e-01, elapsed_time: 1.073[s]
+
+t: 4.189, n_step: 10, fidelity: 7.953e-01, elapsed_time: 1.224[s]
+
+t: 4.189, n_step: 11, fidelity: 7.781e-01, elapsed_time: 1.212[s]
+
+t: 4.189, n_step: 12, fidelity: 7.619e-01, elapsed_time: 0.811[s]
+
+t: 4.189, n_step: 13, fidelity: 7.453e-01, elapsed_time: 1.336[s]
+
+t: 4.189, n_step: 14, fidelity: 7.285e-01, elapsed_time: 0.869[s]
+
+t: 4.189, n_step: 15, fidelity: 7.130e-01, elapsed_time: 1.038[s]
+
+t: 4.189, n_step: 16, fidelity: 6.973e-01, elapsed_time: 1.165[s]
+
+t: 4.189, n_step: 17, fidelity: 6.829e-01, elapsed_time: 1.170[s]
+
+t: 4.189, n_step: 18, fidelity: 6.680e-01, elapsed_time: 1.157[s]
+
+t: 4.189, n_step: 19, fidelity: 6.537e-01, elapsed_time: 1.155[s]
+
+t: 4.189, n_step: 20, fidelity: 6.400e-01, elapsed_time: 0.802[s]
+
+t: 5.236, n_step: 1, fidelity: 6.672e-01, elapsed_time: 0.843[s]
+
+t: 5.236, n_step: 2, fidelity: 2.820e-01, elapsed_time: 1.109[s]
+
+t: 5.236, n_step: 3, fidelity: 3.799e-01, elapsed_time: 1.095[s]
+
+t: 5.236, n_step: 4, fidelity: 7.493e-01, elapsed_time: 1.419[s]
+
+t: 5.236, n_step: 5, fidelity: 8.474e-01, elapsed_time: 0.823[s]
+
+t: 5.236, n_step: 6, fidelity: 8.546e-01, elapsed_time: 1.044[s]
+
+t: 5.236, n_step: 7, fidelity: 8.445e-01, elapsed_time: 1.165[s]
+
+t: 5.236, n_step: 8, fidelity: 8.288e-01, elapsed_time: 1.175[s]
+
+t: 5.236, n_step: 9, fidelity: 8.122e-01, elapsed_time: 1.145[s]
+
+t: 5.236, n_step: 10, fidelity: 7.957e-01, elapsed_time: 1.185[s]
+
+t: 5.236, n_step: 11, fidelity: 7.792e-01, elapsed_time: 0.798[s]
+
+t: 5.236, n_step: 12, fidelity: 7.622e-01, elapsed_time: 1.050[s]
+
+t: 5.236, n_step: 13, fidelity: 7.462e-01, elapsed_time: 1.222[s]
+
+t: 5.236, n_step: 14, fidelity: 7.294e-01, elapsed_time: 1.464[s]
+
+t: 5.236, n_step: 15, fidelity: 7.145e-01, elapsed_time: 0.838[s]
+
+t: 5.236, n_step: 16, fidelity: 6.988e-01, elapsed_time: 1.059[s]
+
+t: 5.236, n_step: 17, fidelity: 6.839e-01, elapsed_time: 1.219[s]
+
+t: 5.236, n_step: 18, fidelity: 6.693e-01, elapsed_time: 1.154[s]
+
+t: 5.236, n_step: 19, fidelity: 6.547e-01, elapsed_time: 1.154[s]
+
+t: 5.236, n_step: 20, fidelity: 6.408e-01, elapsed_time: 1.207[s]
+
+t: 6.283, n_step: 1, fidelity: 4.300e-01, elapsed_time: 0.784[s]
+
+t: 6.283, n_step: 2, fidelity: 4.515e-01, elapsed_time: 0.791[s]
+
+t: 6.283, n_step: 3, fidelity: 2.920e-01, elapsed_time: 1.133[s]
+
+t: 6.283, n_step: 4, fidelity: 5.346e-01, elapsed_time: 1.127[s]
+
+t: 6.283, n_step: 5, fidelity: 7.302e-01, elapsed_time: 1.423[s]
+
+t: 6.283, n_step: 6, fidelity: 8.078e-01, elapsed_time: 0.839[s]
+
+t: 6.283, n_step: 7, fidelity: 8.238e-01, elapsed_time: 1.258[s]
+
+t: 6.283, n_step: 8, fidelity: 8.188e-01, elapsed_time: 1.171[s]
+
+t: 6.283, n_step: 9, fidelity: 8.081e-01, elapsed_time: 1.217[s]
+
+t: 6.283, n_step: 10, fidelity: 7.933e-01, elapsed_time: 1.170[s]
+
+t: 6.283, n_step: 11, fidelity: 7.784e-01, elapsed_time: 1.142[s]
+
+t: 6.283, n_step: 12, fidelity: 7.622e-01, elapsed_time: 0.828[s]
+
+t: 6.283, n_step: 13, fidelity: 7.465e-01, elapsed_time: 1.260[s]
+
+t: 6.283, n_step: 14, fidelity: 7.313e-01, elapsed_time: 1.182[s]
+
+t: 6.283, n_step: 15, fidelity: 7.152e-01, elapsed_time: 1.485[s]
+
+t: 6.283, n_step: 16, fidelity: 7.002e-01, elapsed_time: 0.861[s]
+
+t: 6.283, n_step: 17, fidelity: 6.858e-01, elapsed_time: 1.197[s]
+
+t: 6.283, n_step: 18, fidelity: 6.717e-01, elapsed_time: 1.156[s]
+
+t: 6.283, n_step: 19, fidelity: 6.575e-01, elapsed_time: 1.138[s]
+
+t: 6.283, n_step: 20, fidelity: 6.437e-01, elapsed_time: 1.190[s]
+
+t: 7.330, n_step: 1, fidelity: 4.763e-01, elapsed_time: 1.208[s]
+
+t: 7.330, n_step: 2, fidelity: 2.655e-01, elapsed_time: 0.789[s]
+
+t: 7.330, n_step: 3, fidelity: 1.357e-01, elapsed_time: 1.047[s]
+
+t: 7.330, n_step: 4, fidelity: 4.174e-01, elapsed_time: 1.230[s]
+
+t: 7.330, n_step: 5, fidelity: 4.931e-01, elapsed_time: 1.164[s]
+
+t: 7.330, n_step: 6, fidelity: 7.173e-01, elapsed_time: 1.183[s]
+
+t: 7.330, n_step: 7, fidelity: 7.877e-01, elapsed_time: 0.810[s]
+
+t: 7.330, n_step: 8, fidelity: 8.023e-01, elapsed_time: 1.078[s]
+
+t: 7.330, n_step: 9, fidelity: 7.984e-01, elapsed_time: 1.250[s]
+
+t: 7.330, n_step: 10, fidelity: 7.878e-01, elapsed_time: 1.170[s]
+
+t: 7.330, n_step: 11, fidelity: 7.742e-01, elapsed_time: 1.193[s]
+
+t: 7.330, n_step: 12, fidelity: 7.595e-01, elapsed_time: 1.177[s]
+
+t: 7.330, n_step: 13, fidelity: 7.452e-01, elapsed_time: 0.791[s]
+
+t: 7.330, n_step: 14, fidelity: 7.296e-01, elapsed_time: 1.143[s]
+
+t: 7.330, n_step: 15, fidelity: 7.148e-01, elapsed_time: 1.189[s]
+
+t: 7.330, n_step: 16, fidelity: 6.996e-01, elapsed_time: 1.191[s]
+
+t: 7.330, n_step: 17, fidelity: 6.852e-01, elapsed_time: 1.174[s]
+
+t: 7.330, n_step: 18, fidelity: 6.709e-01, elapsed_time: 0.799[s]
+
+t: 7.330, n_step: 19, fidelity: 6.562e-01, elapsed_time: 1.167[s]
+
+t: 7.330, n_step: 20, fidelity: 6.427e-01, elapsed_time: 1.163[s]
+
+t: 8.378, n_step: 1, fidelity: 3.726e-01, elapsed_time: 1.141[s]
+
+t: 8.378, n_step: 2, fidelity: 5.138e-01, elapsed_time: 1.179[s]
+
+t: 8.378, n_step: 3, fidelity: 2.792e-01, elapsed_time: 0.789[s]
+
+t: 8.378, n_step: 4, fidelity: 2.658e-01, elapsed_time: 1.120[s]
+
+t: 8.378, n_step: 5, fidelity: 4.690e-01, elapsed_time: 1.159[s]
+
+t: 8.378, n_step: 6, fidelity: 4.943e-01, elapsed_time: 1.454[s]
+
+t: 8.378, n_step: 7, fidelity: 6.550e-01, elapsed_time: 0.814[s]
+
+t: 8.378, n_step: 8, fidelity: 7.336e-01, elapsed_time: 1.067[s]
+
+t: 8.378, n_step: 9, fidelity: 7.609e-01, elapsed_time: 1.175[s]
+
+t: 8.378, n_step: 10, fidelity: 7.656e-01, elapsed_time: 1.473[s]
+
+t: 8.378, n_step: 11, fidelity: 7.603e-01, elapsed_time: 0.821[s]
+
+t: 8.378, n_step: 12, fidelity: 7.509e-01, elapsed_time: 1.112[s]
+
+t: 8.378, n_step: 13, fidelity: 7.382e-01, elapsed_time: 1.208[s]
+
+t: 8.378, n_step: 14, fidelity: 7.247e-01, elapsed_time: 1.242[s]
+
+t: 8.378, n_step: 15, fidelity: 7.111e-01, elapsed_time: 1.522[s]
+
+t: 8.378, n_step: 16, fidelity: 6.966e-01, elapsed_time: 0.912[s]
+
+t: 8.378, n_step: 17, fidelity: 6.827e-01, elapsed_time: 1.270[s]
+
+t: 8.378, n_step: 18, fidelity: 6.684e-01, elapsed_time: 1.187[s]
+
+t: 8.378, n_step: 19, fidelity: 6.545e-01, elapsed_time: 1.204[s]
+
+t: 8.378, n_step: 20, fidelity: 6.406e-01, elapsed_time: 1.193[s]
+
+t: 9.425, n_step: 1, fidelity: 2.889e-01, elapsed_time: 1.241[s]
+
+t: 9.425, n_step: 2, fidelity: 1.947e-01, elapsed_time: 1.020[s]
+
+t: 9.425, n_step: 3, fidelity: 3.466e-01, elapsed_time: 1.167[s]
+
+t: 9.425, n_step: 4, fidelity: 1.475e-01, elapsed_time: 1.176[s]
+
+t: 9.425, n_step: 5, fidelity: 4.451e-01, elapsed_time: 1.271[s]
+
+t: 9.425, n_step: 6, fidelity: 3.314e-01, elapsed_time: 0.877[s]
+
+t: 9.425, n_step: 7, fidelity: 5.070e-01, elapsed_time: 1.186[s]
+
+t: 9.425, n_step: 8, fidelity: 6.534e-01, elapsed_time: 1.147[s]
+
+t: 9.425, n_step: 9, fidelity: 7.180e-01, elapsed_time: 1.181[s]
+
+t: 9.425, n_step: 10, fidelity: 7.410e-01, elapsed_time: 1.219[s]
+
+t: 9.425, n_step: 11, fidelity: 7.454e-01, elapsed_time: 1.195[s]
+
+t: 9.425, n_step: 12, fidelity: 7.401e-01, elapsed_time: 0.821[s]
+
+t: 9.425, n_step: 13, fidelity: 7.308e-01, elapsed_time: 1.156[s]
+
+t: 9.425, n_step: 14, fidelity: 7.196e-01, elapsed_time: 1.156[s]
+
+t: 9.425, n_step: 15, fidelity: 7.067e-01, elapsed_time: 1.166[s]
+
+t: 9.425, n_step: 16, fidelity: 6.937e-01, elapsed_time: 1.232[s]
+
+t: 9.425, n_step: 17, fidelity: 6.801e-01, elapsed_time: 1.170[s]
+
+t: 9.425, n_step: 18, fidelity: 6.662e-01, elapsed_time: 1.166[s]
+
+t: 9.425, n_step: 19, fidelity: 6.526e-01, elapsed_time: 1.178[s]
+
+t: 9.425, n_step: 20, fidelity: 6.392e-01, elapsed_time: 1.208[s]
+
+t: 10.472, n_step: 1, fidelity: 2.157e-01, elapsed_time: 1.156[s]
+
+t: 10.472, n_step: 2, fidelity: 1.704e-01, elapsed_time: 0.781[s]
+
+t: 10.472, n_step: 3, fidelity: 7.919e-02, elapsed_time: 1.113[s]
+
+t: 10.472, n_step: 4, fidelity: 2.136e-01, elapsed_time: 1.253[s]
+
+t: 10.472, n_step: 5, fidelity: 1.657e-01, elapsed_time: 1.141[s]
+
+t: 10.472, n_step: 6, fidelity: 5.553e-01, elapsed_time: 1.231[s]
+
+t: 10.472, n_step: 7, fidelity: 3.579e-01, elapsed_time: 1.247[s]
+
+t: 10.472, n_step: 8, fidelity: 4.563e-01, elapsed_time: 1.101[s]
+
+t: 10.472, n_step: 9, fidelity: 5.895e-01, elapsed_time: 1.154[s]
+
+t: 10.472, n_step: 10, fidelity: 6.646e-01, elapsed_time: 1.198[s]
+
+t: 10.472, n_step: 11, fidelity: 6.990e-01, elapsed_time: 1.186[s]
+
+t: 10.472, n_step: 12, fidelity: 7.107e-01, elapsed_time: 1.230[s]
+
+t: 10.472, n_step: 13, fidelity: 7.116e-01, elapsed_time: 0.861[s]
+
+t: 10.472, n_step: 14, fidelity: 7.059e-01, elapsed_time: 1.236[s]
+
+t: 10.472, n_step: 15, fidelity: 6.969e-01, elapsed_time: 0.879[s]
+
+t: 10.472, n_step: 16, fidelity: 6.857e-01, elapsed_time: 1.206[s]
+
+t: 10.472, n_step: 17, fidelity: 6.738e-01, elapsed_time: 1.153[s]
+
+t: 10.472, n_step: 18, fidelity: 6.613e-01, elapsed_time: 1.175[s]
+
+t: 10.472, n_step: 19, fidelity: 6.485e-01, elapsed_time: 1.536[s]
+
+t: 10.472, n_step: 20, fidelity: 6.360e-01, elapsed_time: 0.867[s]
+
+t: 11.519, n_step: 1, fidelity: 2.162e-01, elapsed_time: 1.087[s]
+
+t: 11.519, n_step: 2, fidelity: 2.027e-01, elapsed_time: 1.138[s]
+
+t: 11.519, n_step: 3, fidelity: 1.619e-01, elapsed_time: 1.176[s]
+
+t: 11.519, n_step: 4, fidelity: 2.250e-01, elapsed_time: 1.238[s]
+
+t: 11.519, n_step: 5, fidelity: 2.416e-01, elapsed_time: 1.284[s]
+
+t: 11.519, n_step: 6, fidelity: 3.198e-01, elapsed_time: 0.863[s]
+
+t: 11.519, n_step: 7, fidelity: 3.485e-01, elapsed_time: 1.054[s]
+
+t: 11.519, n_step: 8, fidelity: 3.545e-01, elapsed_time: 1.229[s]
+
+t: 11.519, n_step: 9, fidelity: 4.760e-01, elapsed_time: 1.197[s]
+
+t: 11.519, n_step: 10, fidelity: 5.832e-01, elapsed_time: 1.203[s]
+
+t: 11.519, n_step: 11, fidelity: 6.442e-01, elapsed_time: 0.865[s]
+
+t: 11.519, n_step: 12, fidelity: 6.749e-01, elapsed_time: 1.185[s]
+
+t: 11.519, n_step: 13, fidelity: 6.870e-01, elapsed_time: 1.470[s]
+
+t: 11.519, n_step: 14, fidelity: 6.888e-01, elapsed_time: 0.877[s]
+
+t: 11.519, n_step: 15, fidelity: 6.847e-01, elapsed_time: 1.157[s]
+
+t: 11.519, n_step: 16, fidelity: 6.771e-01, elapsed_time: 1.218[s]
+
+t: 11.519, n_step: 17, fidelity: 6.674e-01, elapsed_time: 1.163[s]
+
+t: 11.519, n_step: 18, fidelity: 6.565e-01, elapsed_time: 1.216[s]
+
+t: 11.519, n_step: 19, fidelity: 6.449e-01, elapsed_time: 1.183[s]
+
+t: 11.519, n_step: 20, fidelity: 6.326e-01, elapsed_time: 0.908[s]
+
+t: 12.566, n_step: 1, fidelity: 9.788e-02, elapsed_time: 0.843[s]
+
+t: 12.566, n_step: 2, fidelity: 2.689e-01, elapsed_time: 1.186[s]
+
+t: 12.566, n_step: 3, fidelity: 1.034e-01, elapsed_time: 1.222[s]
+
+t: 12.566, n_step: 4, fidelity: 2.885e-01, elapsed_time: 1.133[s]
+
+t: 12.566, n_step: 5, fidelity: 2.802e-01, elapsed_time: 1.227[s]
+
+t: 12.566, n_step: 6, fidelity: 2.063e-01, elapsed_time: 1.186[s]
+
+t: 12.566, n_step: 7, fidelity: 3.929e-01, elapsed_time: 0.829[s]
+
+t: 12.566, n_step: 8, fidelity: 4.117e-01, elapsed_time: 1.045[s]
+
+t: 12.566, n_step: 9, fidelity: 3.134e-01, elapsed_time: 1.205[s]
+
+t: 12.566, n_step: 10, fidelity: 4.219e-01, elapsed_time: 1.189[s]
+
+t: 12.566, n_step: 11, fidelity: 5.318e-01, elapsed_time: 1.201[s]
+
+t: 12.566, n_step: 12, fidelity: 6.012e-01, elapsed_time: 1.203[s]
+
+t: 12.566, n_step: 13, fidelity: 6.391e-01, elapsed_time: 0.858[s]
+
+t: 12.566, n_step: 14, fidelity: 6.566e-01, elapsed_time: 1.171[s]
+
+t: 12.566, n_step: 15, fidelity: 6.621e-01, elapsed_time: 1.497[s]
+
+t: 12.566, n_step: 16, fidelity: 6.609e-01, elapsed_time: 0.814[s]
+
+t: 12.566, n_step: 17, fidelity: 6.561e-01, elapsed_time: 1.103[s]
+
+t: 12.566, n_step: 18, fidelity: 6.481e-01, elapsed_time: 1.203[s]
+
+t: 12.566, n_step: 19, fidelity: 6.379e-01, elapsed_time: 1.223[s]
+
+t: 12.566, n_step: 20, fidelity: 6.277e-01, elapsed_time: 1.283[s]
+
+t: 13.614, n_step: 1, fidelity: 2.251e-01, elapsed_time: 1.189[s]
+
+t: 13.614, n_step: 2, fidelity: 1.091e-01, elapsed_time: 0.862[s]
+
+t: 13.614, n_step: 3, fidelity: 4.125e-01, elapsed_time: 1.191[s]
+
+t: 13.614, n_step: 4, fidelity: 9.395e-02, elapsed_time: 1.265[s]
+
+t: 13.614, n_step: 5, fidelity: 2.107e-01, elapsed_time: 1.221[s]
+
+t: 13.614, n_step: 6, fidelity: 2.947e-01, elapsed_time: 1.254[s]
+
+t: 13.614, n_step: 7, fidelity: 2.639e-01, elapsed_time: 0.852[s]
+
+t: 13.614, n_step: 8, fidelity: 3.426e-01, elapsed_time: 1.061[s]
+
+t: 13.614, n_step: 9, fidelity: 3.752e-01, elapsed_time: 1.199[s]
+
+t: 13.614, n_step: 10, fidelity: 3.480e-01, elapsed_time: 1.195[s]
+
+t: 13.614, n_step: 11, fidelity: 4.275e-01, elapsed_time: 1.225[s]
+
+t: 13.614, n_step: 12, fidelity: 5.113e-01, elapsed_time: 0.874[s]
+
+t: 13.614, n_step: 13, fidelity: 5.701e-01, elapsed_time: 1.194[s]
+
+t: 13.614, n_step: 14, fidelity: 6.061e-01, elapsed_time: 1.177[s]
+
+t: 13.614, n_step: 15, fidelity: 6.259e-01, elapsed_time: 1.215[s]
+
+t: 13.614, n_step: 16, fidelity: 6.340e-01, elapsed_time: 1.586[s]
+
+t: 13.614, n_step: 17, fidelity: 6.358e-01, elapsed_time: 0.858[s]
+
+t: 13.614, n_step: 18, fidelity: 6.324e-01, elapsed_time: 1.224[s]
+
+t: 13.614, n_step: 19, fidelity: 6.267e-01, elapsed_time: 1.192[s]
+
+t: 13.614, n_step: 20, fidelity: 6.188e-01, elapsed_time: 1.227[s]
+
+t: 14.661, n_step: 1, fidelity: 9.930e-02, elapsed_time: 1.245[s]
+
+t: 14.661, n_step: 2, fidelity: 9.941e-02, elapsed_time: 1.221[s]
+
+t: 14.661, n_step: 3, fidelity: 2.387e-01, elapsed_time: 1.232[s]
+
+t: 14.661, n_step: 4, fidelity: 3.167e-01, elapsed_time: 1.206[s]
+
+t: 14.661, n_step: 5, fidelity: 1.344e-01, elapsed_time: 1.272[s]
+
+t: 14.661, n_step: 6, fidelity: 3.991e-01, elapsed_time: 1.204[s]
+
+t: 14.661, n_step: 7, fidelity: 3.326e-01, elapsed_time: 0.867[s]
+
+t: 14.661, n_step: 8, fidelity: 1.720e-01, elapsed_time: 0.757[s]
+
+t: 14.661, n_step: 9, fidelity: 5.136e-01, elapsed_time: 1.239[s]
+
+t: 14.661, n_step: 10, fidelity: 3.117e-01, elapsed_time: 1.203[s]
+
+t: 14.661, n_step: 11, fidelity: 3.059e-01, elapsed_time: 1.253[s]
+
+t: 14.661, n_step: 12, fidelity: 3.934e-01, elapsed_time: 1.165[s]
+
+t: 14.661, n_step: 13, fidelity: 4.809e-01, elapsed_time: 1.284[s]
+
+t: 14.661, n_step: 14, fidelity: 5.429e-01, elapsed_time: 0.869[s]
+
+t: 14.661, n_step: 15, fidelity: 5.815e-01, elapsed_time: 1.233[s]
+
+t: 14.661, n_step: 16, fidelity: 6.027e-01, elapsed_time: 1.205[s]
+
+t: 14.661, n_step: 17, fidelity: 6.129e-01, elapsed_time: 1.274[s]
+
+t: 14.661, n_step: 18, fidelity: 6.159e-01, elapsed_time: 1.313[s]
+
+t: 14.661, n_step: 19, fidelity: 6.144e-01, elapsed_time: 1.246[s]
+
+t: 14.661, n_step: 20, fidelity: 6.092e-01, elapsed_time: 1.214[s]
+
+t: 15.708, n_step: 1, fidelity: 1.077e-01, elapsed_time: 1.266[s]
+
+t: 15.708, n_step: 2, fidelity: 1.291e-01, elapsed_time: 1.224[s]
+
+t: 15.708, n_step: 3, fidelity: 2.070e-01, elapsed_time: 1.281[s]
+
+t: 15.708, n_step: 4, fidelity: 1.750e-01, elapsed_time: 0.868[s]
+
+t: 15.708, n_step: 5, fidelity: 3.419e-01, elapsed_time: 0.735[s]
+
+t: 15.708, n_step: 6, fidelity: 2.400e-01, elapsed_time: 1.212[s]
+
+t: 15.708, n_step: 7, fidelity: 3.377e-01, elapsed_time: 1.180[s]
+
+t: 15.708, n_step: 8, fidelity: 3.615e-01, elapsed_time: 1.595[s]
+
+t: 15.708, n_step: 9, fidelity: 2.110e-01, elapsed_time: 0.851[s]
+
+t: 15.708, n_step: 10, fidelity: 4.488e-01, elapsed_time: 1.244[s]
+
+t: 15.708, n_step: 11, fidelity: 3.388e-01, elapsed_time: 1.182[s]
+
+t: 15.708, n_step: 12, fidelity: 3.124e-01, elapsed_time: 1.295[s]
+
+t: 15.708, n_step: 13, fidelity: 3.698e-01, elapsed_time: 1.270[s]
+
+t: 15.708, n_step: 14, fidelity: 4.403e-01, elapsed_time: 1.341[s]
+
+t: 15.708, n_step: 15, fidelity: 4.976e-01, elapsed_time: 0.891[s]
+
+t: 15.708, n_step: 16, fidelity: 5.379e-01, elapsed_time: 1.226[s]
+
+t: 15.708, n_step: 17, fidelity: 5.640e-01, elapsed_time: 1.240[s]
+
+t: 15.708, n_step: 18, fidelity: 5.782e-01, elapsed_time: 1.300[s]
+
+t: 15.708, n_step: 19, fidelity: 5.854e-01, elapsed_time: 1.290[s]
+
+t: 15.708, n_step: 20, fidelity: 5.868e-01, elapsed_time: 0.868[s]
+
+t: 16.755, n_step: 1, fidelity: 1.073e-01, elapsed_time: 1.028[s]
+
+t: 16.755, n_step: 2, fidelity: 1.059e-01, elapsed_time: 1.194[s]
+
+t: 16.755, n_step: 3, fidelity: 1.661e-01, elapsed_time: 1.188[s]
+
+t: 16.755, n_step: 4, fidelity: 2.322e-01, elapsed_time: 1.297[s]
+
+t: 16.755, n_step: 5, fidelity: 3.150e-01, elapsed_time: 1.259[s]
+
+t: 16.755, n_step: 6, fidelity: 1.412e-01, elapsed_time: 1.074[s]
+
+t: 16.755, n_step: 7, fidelity: 4.029e-01, elapsed_time: 1.184[s]
+
+t: 16.755, n_step: 8, fidelity: 4.107e-01, elapsed_time: 1.195[s]
+
+t: 16.755, n_step: 9, fidelity: 1.216e-01, elapsed_time: 1.285[s]
+
+t: 16.755, n_step: 10, fidelity: 3.326e-01, elapsed_time: 1.337[s]
+
+t: 16.755, n_step: 11, fidelity: 3.680e-01, elapsed_time: 1.270[s]
+
+t: 16.755, n_step: 12, fidelity: 2.812e-01, elapsed_time: 1.213[s]
+
+t: 16.755, n_step: 13, fidelity: 2.925e-01, elapsed_time: 1.291[s]
+
+t: 16.755, n_step: 14, fidelity: 3.584e-01, elapsed_time: 1.269[s]
+
+t: 16.755, n_step: 15, fidelity: 4.287e-01, elapsed_time: 1.306[s]
+
+t: 16.755, n_step: 16, fidelity: 4.835e-01, elapsed_time: 0.886[s]
+
+t: 16.755, n_step: 17, fidelity: 5.222e-01, elapsed_time: 1.181[s]
+
+t: 16.755, n_step: 18, fidelity: 5.460e-01, elapsed_time: 1.261[s]
+
+t: 16.755, n_step: 19, fidelity: 5.603e-01, elapsed_time: 1.297[s]
+
+t: 16.755, n_step: 20, fidelity: 5.674e-01, elapsed_time: 1.290[s]
+
+t: 17.802, n_step: 1, fidelity: 1.372e-01, elapsed_time: 1.293[s]
+
+t: 17.802, n_step: 2, fidelity: 6.448e-02, elapsed_time: 0.865[s]
+
+t: 17.802, n_step: 3, fidelity: 6.543e-02, elapsed_time: 1.066[s]
+
+t: 17.802, n_step: 4, fidelity: 5.604e-02, elapsed_time: 1.341[s]
+
+t: 17.802, n_step: 5, fidelity: 4.625e-01, elapsed_time: 1.236[s]
+
+t: 17.802, n_step: 6, fidelity: 3.114e-01, elapsed_time: 1.315[s]
+
+t: 17.802, n_step: 7, fidelity: 2.420e-01, elapsed_time: 0.877[s]
+
+t: 17.802, n_step: 8, fidelity: 5.392e-01, elapsed_time: 1.238[s]
+
+t: 17.802, n_step: 9, fidelity: 2.976e-01, elapsed_time: 1.207[s]
+
+t: 17.802, n_step: 10, fidelity: 1.471e-01, elapsed_time: 1.282[s]
+
+t: 17.802, n_step: 11, fidelity: 3.270e-01, elapsed_time: 0.866[s]
+
+t: 17.802, n_step: 12, fidelity: 4.342e-01, elapsed_time: 1.658[s]
+
+t: 17.802, n_step: 13, fidelity: 2.989e-01, elapsed_time: 0.740[s]
+
+t: 17.802, n_step: 14, fidelity: 2.794e-01, elapsed_time: 1.120[s]
+
+t: 17.802, n_step: 15, fidelity: 3.244e-01, elapsed_time: 1.201[s]
+
+t: 17.802, n_step: 16, fidelity: 3.845e-01, elapsed_time: 1.298[s]
+
+t: 17.802, n_step: 17, fidelity: 4.378e-01, elapsed_time: 1.302[s]
+
+t: 17.802, n_step: 18, fidelity: 4.786e-01, elapsed_time: 1.266[s]
+
+t: 17.802, n_step: 19, fidelity: 5.074e-01, elapsed_time: 0.906[s]
+
+t: 17.802, n_step: 20, fidelity: 5.259e-01, elapsed_time: 0.793[s]
+
+t: 18.850, n_step: 1, fidelity: 9.004e-02, elapsed_time: 1.220[s]
+
+t: 18.850, n_step: 2, fidelity: 1.579e-01, elapsed_time: 1.329[s]
+
+t: 18.850, n_step: 3, fidelity: 1.283e-01, elapsed_time: 1.201[s]
+
+t: 18.850, n_step: 4, fidelity: 2.748e-01, elapsed_time: 1.291[s]
+
+t: 18.850, n_step: 5, fidelity: 2.997e-01, elapsed_time: 1.259[s]
+
+t: 18.850, n_step: 6, fidelity: 6.113e-01, elapsed_time: 0.858[s]
+
+t: 18.850, n_step: 7, fidelity: 1.670e-01, elapsed_time: 1.184[s]
+
+t: 18.850, n_step: 8, fidelity: 3.970e-01, elapsed_time: 1.226[s]
+
+t: 18.850, n_step: 9, fidelity: 4.655e-01, elapsed_time: 1.295[s]
+
+t: 18.850, n_step: 10, fidelity: 1.735e-01, elapsed_time: 1.251[s]
+
+t: 18.850, n_step: 11, fidelity: 1.819e-01, elapsed_time: 0.868[s]
+
+t: 18.850, n_step: 12, fidelity: 3.425e-01, elapsed_time: 1.279[s]
+
+t: 18.850, n_step: 13, fidelity: 3.514e-01, elapsed_time: 1.533[s]
+
+t: 18.850, n_step: 14, fidelity: 2.871e-01, elapsed_time: 0.935[s]
+
+t: 18.850, n_step: 15, fidelity: 2.857e-01, elapsed_time: 1.253[s]
+
+t: 18.850, n_step: 16, fidelity: 3.286e-01, elapsed_time: 1.215[s]
+
+t: 18.850, n_step: 17, fidelity: 3.814e-01, elapsed_time: 1.296[s]
+
+t: 18.850, n_step: 18, fidelity: 4.272e-01, elapsed_time: 1.264[s]
+
+t: 18.850, n_step: 19, fidelity: 4.631e-01, elapsed_time: 1.321[s]
+
+t: 18.850, n_step: 20, fidelity: 4.889e-01, elapsed_time: 0.887[s]
+
+t: 19.897, n_step: 1, fidelity: 2.401e-01, elapsed_time: 1.249[s]
+
+t: 19.897, n_step: 2, fidelity: 3.609e-01, elapsed_time: 1.194[s]
+
+t: 19.897, n_step: 3, fidelity: 3.213e-01, elapsed_time: 1.262[s]
+
+t: 19.897, n_step: 4, fidelity: 3.559e-01, elapsed_time: 1.286[s]
+
+t: 19.897, n_step: 5, fidelity: 3.533e-01, elapsed_time: 0.857[s]
+
+t: 19.897, n_step: 6, fidelity: 3.155e-01, elapsed_time: 1.050[s]
+
+t: 19.897, n_step: 7, fidelity: 2.242e-01, elapsed_time: 1.230[s]
+
+t: 19.897, n_step: 8, fidelity: 2.813e-01, elapsed_time: 1.294[s]
+
+t: 19.897, n_step: 9, fidelity: 5.956e-01, elapsed_time: 1.720[s]
+
+t: 19.897, n_step: 10, fidelity: 1.946e-01, elapsed_time: 0.979[s]
+
+t: 19.897, n_step: 11, fidelity: 2.509e-01, elapsed_time: 1.320[s]
+
+t: 19.897, n_step: 12, fidelity: 1.523e-01, elapsed_time: 1.230[s]
+
+t: 19.897, n_step: 13, fidelity: 4.523e-01, elapsed_time: 1.278[s]
+
+t: 19.897, n_step: 14, fidelity: 3.811e-01, elapsed_time: 1.208[s]
+
+t: 19.897, n_step: 15, fidelity: 2.706e-01, elapsed_time: 1.310[s]
+
+t: 19.897, n_step: 16, fidelity: 2.572e-01, elapsed_time: 0.902[s]
+
+t: 19.897, n_step: 17, fidelity: 2.919e-01, elapsed_time: 1.232[s]
+
+t: 19.897, n_step: 18, fidelity: 3.412e-01, elapsed_time: 1.213[s]
+
+t: 19.897, n_step: 19, fidelity: 3.881e-01, elapsed_time: 1.287[s]
+
+t: 19.897, n_step: 20, fidelity: 4.270e-01, elapsed_time: 1.275[s]
+
+sample: 2
+t: 0.000, n_step: 1, fidelity: 1.000e+00, elapsed_time: 0.874[s]
+
+t: 0.000, n_step: 2, fidelity: 1.000e+00, elapsed_time: 0.734[s]
+
+t: 0.000, n_step: 3, fidelity: 1.000e+00, elapsed_time: 1.292[s]
+
+t: 0.000, n_step: 4, fidelity: 1.000e+00, elapsed_time: 1.232[s]
+
+t: 0.000, n_step: 5, fidelity: 1.000e+00, elapsed_time: 0.925[s]
+
+t: 0.000, n_step: 6, fidelity: 1.000e+00, elapsed_time: 1.173[s]
+
+t: 0.000, n_step: 7, fidelity: 1.000e+00, elapsed_time: 1.245[s]
+
+t: 0.000, n_step: 8, fidelity: 1.000e+00, elapsed_time: 1.192[s]
+
+t: 0.000, n_step: 9, fidelity: 1.000e+00, elapsed_time: 1.275[s]
+
+t: 0.000, n_step: 10, fidelity: 1.000e+00, elapsed_time: 1.261[s]
+
+t: 0.000, n_step: 11, fidelity: 1.000e+00, elapsed_time: 0.874[s]
+
+t: 0.000, n_step: 12, fidelity: 1.000e+00, elapsed_time: 0.730[s]
+
+t: 0.000, n_step: 13, fidelity: 1.000e+00, elapsed_time: 1.204[s]
+
+t: 0.000, n_step: 14, fidelity: 1.000e+00, elapsed_time: 1.172[s]
+
+t: 0.000, n_step: 15, fidelity: 1.000e+00, elapsed_time: 1.259[s]
+
+t: 0.000, n_step: 16, fidelity: 1.000e+00, elapsed_time: 1.222[s]
+
+t: 0.000, n_step: 17, fidelity: 1.000e+00, elapsed_time: 1.286[s]
+
+t: 0.000, n_step: 18, fidelity: 1.000e+00, elapsed_time: 0.856[s]
+
+t: 0.000, n_step: 19, fidelity: 1.000e+00, elapsed_time: 1.248[s]
+
+t: 0.000, n_step: 20, fidelity: 1.000e+00, elapsed_time: 1.186[s]
+
+t: 1.047, n_step: 1, fidelity: 9.648e-01, elapsed_time: 1.273[s]
+
+t: 1.047, n_step: 2, fidelity: 9.525e-01, elapsed_time: 1.251[s]
+
+t: 1.047, n_step: 3, fidelity: 9.315e-01, elapsed_time: 0.875[s]
+
+t: 1.047, n_step: 4, fidelity: 9.106e-01, elapsed_time: 1.095[s]
+
+t: 1.047, n_step: 5, fidelity: 8.902e-01, elapsed_time: 1.235[s]
+
+t: 1.047, n_step: 6, fidelity: 8.699e-01, elapsed_time: 1.238[s]
+
+t: 1.047, n_step: 7, fidelity: 8.509e-01, elapsed_time: 1.342[s]
+
+t: 1.047, n_step: 8, fidelity: 8.320e-01, elapsed_time: 0.898[s]
+
+t: 1.047, n_step: 9, fidelity: 8.136e-01, elapsed_time: 1.257[s]
+
+t: 1.047, n_step: 10, fidelity: 7.952e-01, elapsed_time: 1.239[s]
+
+t: 1.047, n_step: 11, fidelity: 7.777e-01, elapsed_time: 1.343[s]
+
+t: 1.047, n_step: 12, fidelity: 7.607e-01, elapsed_time: 1.324[s]
+
+t: 1.047, n_step: 13, fidelity: 7.440e-01, elapsed_time: 1.374[s]
+
+t: 1.047, n_step: 14, fidelity: 7.282e-01, elapsed_time: 0.895[s]
+
+t: 1.047, n_step: 15, fidelity: 7.123e-01, elapsed_time: 0.762[s]
+
+t: 1.047, n_step: 16, fidelity: 6.969e-01, elapsed_time: 1.287[s]
+
+t: 1.047, n_step: 17, fidelity: 6.819e-01, elapsed_time: 1.288[s]
+
+t: 1.047, n_step: 18, fidelity: 6.672e-01, elapsed_time: 1.363[s]
+
+t: 1.047, n_step: 19, fidelity: 6.526e-01, elapsed_time: 1.371[s]
+
+t: 1.047, n_step: 20, fidelity: 6.390e-01, elapsed_time: 1.341[s]
+
+t: 2.094, n_step: 1, fidelity: 8.156e-01, elapsed_time: 0.855[s]
+
+t: 2.094, n_step: 2, fidelity: 9.479e-01, elapsed_time: 1.055[s]
+
+t: 2.094, n_step: 3, fidelity: 9.310e-01, elapsed_time: 1.221[s]
+
+t: 2.094, n_step: 4, fidelity: 9.101e-01, elapsed_time: 1.229[s]
+
+t: 2.094, n_step: 5, fidelity: 8.898e-01, elapsed_time: 1.301[s]
+
+t: 2.094, n_step: 6, fidelity: 8.699e-01, elapsed_time: 0.874[s]
+
+t: 2.094, n_step: 7, fidelity: 8.500e-01, elapsed_time: 1.264[s]
+
+t: 2.094, n_step: 8, fidelity: 8.314e-01, elapsed_time: 1.224[s]
+
+t: 2.094, n_step: 9, fidelity: 8.125e-01, elapsed_time: 1.276[s]
+
+t: 2.094, n_step: 10, fidelity: 7.948e-01, elapsed_time: 1.355[s]
+
+t: 2.094, n_step: 11, fidelity: 7.768e-01, elapsed_time: 1.323[s]
+
+t: 2.094, n_step: 12, fidelity: 7.596e-01, elapsed_time: 0.885[s]
+
+t: 2.094, n_step: 13, fidelity: 7.432e-01, elapsed_time: 1.072[s]
+
+t: 2.094, n_step: 14, fidelity: 7.268e-01, elapsed_time: 1.453[s]
+
+t: 2.094, n_step: 15, fidelity: 7.109e-01, elapsed_time: 0.710[s]
+
+t: 2.094, n_step: 16, fidelity: 6.953e-01, elapsed_time: 1.137[s]
+
+t: 2.094, n_step: 17, fidelity: 6.801e-01, elapsed_time: 1.070[s]
+
+t: 2.094, n_step: 18, fidelity: 6.653e-01, elapsed_time: 1.235[s]
+
+t: 2.094, n_step: 19, fidelity: 6.506e-01, elapsed_time: 1.170[s]
+
+t: 2.094, n_step: 20, fidelity: 6.365e-01, elapsed_time: 1.128[s]
+
+t: 3.142, n_step: 1, fidelity: 7.192e-01, elapsed_time: 0.836[s]
+
+t: 3.142, n_step: 2, fidelity: 7.967e-01, elapsed_time: 1.101[s]
+
+t: 3.142, n_step: 3, fidelity: 9.122e-01, elapsed_time: 1.117[s]
+
+t: 3.142, n_step: 4, fidelity: 9.054e-01, elapsed_time: 1.050[s]
+
+t: 3.142, n_step: 5, fidelity: 8.876e-01, elapsed_time: 1.125[s]
+
+t: 3.142, n_step: 6, fidelity: 8.685e-01, elapsed_time: 0.798[s]
+
+t: 3.142, n_step: 7, fidelity: 8.493e-01, elapsed_time: 1.177[s]
+
+t: 3.142, n_step: 8, fidelity: 8.300e-01, elapsed_time: 1.061[s]
+
+t: 3.142, n_step: 9, fidelity: 8.119e-01, elapsed_time: 1.111[s]
+
+t: 3.142, n_step: 10, fidelity: 7.934e-01, elapsed_time: 1.060[s]
+
+t: 3.142, n_step: 11, fidelity: 7.761e-01, elapsed_time: 1.143[s]
+
+t: 3.142, n_step: 12, fidelity: 7.588e-01, elapsed_time: 0.876[s]
+
+t: 3.142, n_step: 13, fidelity: 7.420e-01, elapsed_time: 1.154[s]
+
+t: 3.142, n_step: 14, fidelity: 7.256e-01, elapsed_time: 1.048[s]
+
+t: 3.142, n_step: 15, fidelity: 7.095e-01, elapsed_time: 1.120[s]
+
+t: 3.142, n_step: 16, fidelity: 6.936e-01, elapsed_time: 1.371[s]
+
+t: 3.142, n_step: 17, fidelity: 6.783e-01, elapsed_time: 0.701[s]
+
+t: 3.142, n_step: 18, fidelity: 6.635e-01, elapsed_time: 1.151[s]
+
+t: 3.142, n_step: 19, fidelity: 6.493e-01, elapsed_time: 1.118[s]
+
+t: 3.142, n_step: 20, fidelity: 6.348e-01, elapsed_time: 1.084[s]
+
+t: 4.189, n_step: 1, fidelity: 5.014e-01, elapsed_time: 1.147[s]
+
+t: 4.189, n_step: 2, fidelity: 5.246e-01, elapsed_time: 1.101[s]
+
+t: 4.189, n_step: 3, fidelity: 8.820e-01, elapsed_time: 1.147[s]
+
+t: 4.189, n_step: 4, fidelity: 8.987e-01, elapsed_time: 1.106[s]
+
+t: 4.189, n_step: 5, fidelity: 8.850e-01, elapsed_time: 1.167[s]
+
+t: 4.189, n_step: 6, fidelity: 8.674e-01, elapsed_time: 1.090[s]
+
+t: 4.189, n_step: 7, fidelity: 8.482e-01, elapsed_time: 0.880[s]
+
+t: 4.189, n_step: 8, fidelity: 8.293e-01, elapsed_time: 0.746[s]
+
+t: 4.189, n_step: 9, fidelity: 8.104e-01, elapsed_time: 1.104[s]
+
+t: 4.189, n_step: 10, fidelity: 7.927e-01, elapsed_time: 1.088[s]
+
+t: 4.189, n_step: 11, fidelity: 7.746e-01, elapsed_time: 1.152[s]
+
+t: 4.189, n_step: 12, fidelity: 7.577e-01, elapsed_time: 1.098[s]
+
+t: 4.189, n_step: 13, fidelity: 7.408e-01, elapsed_time: 1.218[s]
+
+t: 4.189, n_step: 14, fidelity: 7.239e-01, elapsed_time: 0.862[s]
+
+t: 4.189, n_step: 15, fidelity: 7.082e-01, elapsed_time: 1.238[s]
+
+t: 4.189, n_step: 16, fidelity: 6.925e-01, elapsed_time: 1.088[s]
+
+t: 4.189, n_step: 17, fidelity: 6.772e-01, elapsed_time: 1.114[s]
+
+t: 4.189, n_step: 18, fidelity: 6.619e-01, elapsed_time: 1.081[s]
+
+t: 4.189, n_step: 19, fidelity: 6.474e-01, elapsed_time: 0.915[s]
+
+t: 4.189, n_step: 20, fidelity: 6.335e-01, elapsed_time: 0.747[s]
+
+t: 5.236, n_step: 1, fidelity: 4.253e-01, elapsed_time: 1.078[s]
+
+t: 5.236, n_step: 2, fidelity: 6.183e-01, elapsed_time: 1.030[s]
+
+t: 5.236, n_step: 3, fidelity: 6.064e-01, elapsed_time: 1.418[s]
+
+t: 5.236, n_step: 4, fidelity: 8.371e-01, elapsed_time: 0.702[s]
+
+t: 5.236, n_step: 5, fidelity: 8.653e-01, elapsed_time: 1.150[s]
+
+t: 5.236, n_step: 6, fidelity: 8.584e-01, elapsed_time: 1.045[s]
+
+t: 5.236, n_step: 7, fidelity: 8.438e-01, elapsed_time: 1.142[s]
+
+t: 5.236, n_step: 8, fidelity: 8.263e-01, elapsed_time: 1.095[s]
+
+t: 5.236, n_step: 9, fidelity: 8.086e-01, elapsed_time: 1.163[s]
+
+t: 5.236, n_step: 10, fidelity: 7.908e-01, elapsed_time: 0.800[s]
+
+t: 5.236, n_step: 11, fidelity: 7.729e-01, elapsed_time: 1.135[s]
+
+t: 5.236, n_step: 12, fidelity: 7.560e-01, elapsed_time: 1.055[s]
+
+t: 5.236, n_step: 13, fidelity: 7.389e-01, elapsed_time: 1.137[s]
+
+t: 5.236, n_step: 14, fidelity: 7.227e-01, elapsed_time: 1.139[s]
+
+t: 5.236, n_step: 15, fidelity: 7.066e-01, elapsed_time: 0.807[s]
+
+t: 5.236, n_step: 16, fidelity: 6.906e-01, elapsed_time: 1.152[s]
+
+t: 5.236, n_step: 17, fidelity: 6.756e-01, elapsed_time: 1.079[s]
+
+t: 5.236, n_step: 18, fidelity: 6.603e-01, elapsed_time: 1.200[s]
+
+t: 5.236, n_step: 19, fidelity: 6.457e-01, elapsed_time: 1.160[s]
+
+t: 5.236, n_step: 20, fidelity: 6.318e-01, elapsed_time: 1.179[s]
+
+t: 6.283, n_step: 1, fidelity: 3.498e-01, elapsed_time: 1.078[s]
+
+t: 6.283, n_step: 2, fidelity: 3.078e-01, elapsed_time: 1.165[s]
+
+t: 6.283, n_step: 3, fidelity: 3.625e-01, elapsed_time: 1.077[s]
+
+t: 6.283, n_step: 4, fidelity: 7.434e-01, elapsed_time: 0.844[s]
+
+t: 6.283, n_step: 5, fidelity: 8.384e-01, elapsed_time: 1.042[s]
+
+t: 6.283, n_step: 6, fidelity: 8.479e-01, elapsed_time: 1.094[s]
+
+t: 6.283, n_step: 7, fidelity: 8.383e-01, elapsed_time: 1.073[s]
+
+t: 6.283, n_step: 8, fidelity: 8.237e-01, elapsed_time: 1.114[s]
+
+t: 6.283, n_step: 9, fidelity: 8.069e-01, elapsed_time: 1.077[s]
+
+t: 6.283, n_step: 10, fidelity: 7.893e-01, elapsed_time: 0.871[s]
+
+t: 6.283, n_step: 11, fidelity: 7.725e-01, elapsed_time: 1.089[s]
+
+t: 6.283, n_step: 12, fidelity: 7.550e-01, elapsed_time: 1.163[s]
+
+t: 6.283, n_step: 13, fidelity: 7.382e-01, elapsed_time: 1.058[s]
+
+t: 6.283, n_step: 14, fidelity: 7.218e-01, elapsed_time: 1.136[s]
+
+t: 6.283, n_step: 15, fidelity: 7.058e-01, elapsed_time: 0.793[s]
+
+t: 6.283, n_step: 16, fidelity: 6.897e-01, elapsed_time: 1.169[s]
+
+t: 6.283, n_step: 17, fidelity: 6.744e-01, elapsed_time: 1.053[s]
+
+t: 6.283, n_step: 18, fidelity: 6.598e-01, elapsed_time: 1.119[s]
+
+t: 6.283, n_step: 19, fidelity: 6.452e-01, elapsed_time: 1.088[s]
+
+t: 6.283, n_step: 20, fidelity: 6.307e-01, elapsed_time: 1.175[s]
+
+t: 7.330, n_step: 1, fidelity: 4.649e-01, elapsed_time: 0.821[s]
+
+t: 7.330, n_step: 2, fidelity: 3.995e-01, elapsed_time: 1.173[s]
+
+t: 7.330, n_step: 3, fidelity: 6.288e-01, elapsed_time: 1.050[s]
+
+t: 7.330, n_step: 4, fidelity: 4.717e-01, elapsed_time: 1.144[s]
+
+t: 7.330, n_step: 5, fidelity: 6.943e-01, elapsed_time: 1.038[s]
+
+t: 7.330, n_step: 6, fidelity: 7.898e-01, elapsed_time: 1.126[s]
+
+t: 7.330, n_step: 7, fidelity: 8.112e-01, elapsed_time: 1.088[s]
+
+t: 7.330, n_step: 8, fidelity: 8.090e-01, elapsed_time: 0.862[s]
+
+t: 7.330, n_step: 9, fidelity: 7.987e-01, elapsed_time: 1.401[s]
+
+t: 7.330, n_step: 10, fidelity: 7.847e-01, elapsed_time: 0.732[s]
+
+t: 7.330, n_step: 11, fidelity: 7.692e-01, elapsed_time: 1.194[s]
+
+t: 7.330, n_step: 12, fidelity: 7.533e-01, elapsed_time: 1.151[s]
+
+t: 7.330, n_step: 13, fidelity: 7.368e-01, elapsed_time: 1.074[s]
+
+t: 7.330, n_step: 14, fidelity: 7.209e-01, elapsed_time: 1.443[s]
+
+t: 7.330, n_step: 15, fidelity: 7.048e-01, elapsed_time: 0.714[s]
+
+t: 7.330, n_step: 16, fidelity: 6.894e-01, elapsed_time: 1.181[s]
+
+t: 7.330, n_step: 17, fidelity: 6.745e-01, elapsed_time: 1.058[s]
+
+t: 7.330, n_step: 18, fidelity: 6.597e-01, elapsed_time: 1.161[s]
+
+t: 7.330, n_step: 19, fidelity: 6.452e-01, elapsed_time: 1.118[s]
+
+t: 7.330, n_step: 20, fidelity: 6.308e-01, elapsed_time: 1.158[s]
+
+t: 8.378, n_step: 1, fidelity: 4.980e-01, elapsed_time: 0.759[s]
+
+t: 8.378, n_step: 2, fidelity: 2.112e-01, elapsed_time: 0.808[s]
+
+t: 8.378, n_step: 3, fidelity: 4.940e-01, elapsed_time: 1.045[s]
+
+t: 8.378, n_step: 4, fidelity: 3.374e-01, elapsed_time: 1.146[s]
+
+t: 8.378, n_step: 5, fidelity: 5.298e-01, elapsed_time: 1.056[s]
+
+t: 8.378, n_step: 6, fidelity: 7.172e-01, elapsed_time: 1.130[s]
+
+t: 8.378, n_step: 7, fidelity: 7.791e-01, elapsed_time: 1.100[s]
+
+t: 8.378, n_step: 8, fidelity: 7.933e-01, elapsed_time: 0.819[s]
+
+t: 8.378, n_step: 9, fidelity: 7.903e-01, elapsed_time: 1.181[s]
+
+t: 8.378, n_step: 10, fidelity: 7.796e-01, elapsed_time: 1.068[s]
+
+t: 8.378, n_step: 11, fidelity: 7.662e-01, elapsed_time: 1.123[s]
+
+t: 8.378, n_step: 12, fidelity: 7.517e-01, elapsed_time: 1.092[s]
+
+t: 8.378, n_step: 13, fidelity: 7.364e-01, elapsed_time: 0.908[s]
+
+t: 8.378, n_step: 14, fidelity: 7.206e-01, elapsed_time: 1.108[s]
+
+t: 8.378, n_step: 15, fidelity: 7.048e-01, elapsed_time: 1.430[s]
+
+t: 8.378, n_step: 16, fidelity: 6.899e-01, elapsed_time: 0.709[s]
+
+t: 8.378, n_step: 17, fidelity: 6.746e-01, elapsed_time: 1.172[s]
+
+t: 8.378, n_step: 18, fidelity: 6.599e-01, elapsed_time: 1.073[s]
+
+t: 8.378, n_step: 19, fidelity: 6.458e-01, elapsed_time: 1.152[s]
+
+t: 8.378, n_step: 20, fidelity: 6.318e-01, elapsed_time: 1.119[s]
+
+t: 9.425, n_step: 1, fidelity: 5.143e-01, elapsed_time: 1.164[s]
+
+t: 9.425, n_step: 2, fidelity: 4.809e-01, elapsed_time: 0.842[s]
+
+t: 9.425, n_step: 3, fidelity: 3.092e-01, elapsed_time: 0.838[s]
+
+t: 9.425, n_step: 4, fidelity: 6.678e-01, elapsed_time: 1.051[s]
+
+t: 9.425, n_step: 5, fidelity: 3.961e-01, elapsed_time: 1.112[s]
+
+t: 9.425, n_step: 6, fidelity: 4.959e-01, elapsed_time: 1.053[s]
+
+t: 9.425, n_step: 7, fidelity: 6.619e-01, elapsed_time: 1.171[s]
+
+t: 9.425, n_step: 8, fidelity: 7.324e-01, elapsed_time: 1.102[s]
+
+t: 9.425, n_step: 9, fidelity: 7.562e-01, elapsed_time: 0.880[s]
+
+t: 9.425, n_step: 10, fidelity: 7.595e-01, elapsed_time: 1.114[s]
+
+t: 9.425, n_step: 11, fidelity: 7.538e-01, elapsed_time: 1.136[s]
+
+t: 9.425, n_step: 12, fidelity: 7.433e-01, elapsed_time: 1.178[s]
+
+t: 9.425, n_step: 13, fidelity: 7.302e-01, elapsed_time: 1.192[s]
+
+t: 9.425, n_step: 14, fidelity: 7.168e-01, elapsed_time: 0.881[s]
+
+t: 9.425, n_step: 15, fidelity: 7.021e-01, elapsed_time: 1.117[s]
+
+t: 9.425, n_step: 16, fidelity: 6.876e-01, elapsed_time: 1.193[s]
+
+t: 9.425, n_step: 17, fidelity: 6.728e-01, elapsed_time: 1.405[s]
+
+t: 9.425, n_step: 18, fidelity: 6.587e-01, elapsed_time: 0.711[s]
+
+t: 9.425, n_step: 19, fidelity: 6.443e-01, elapsed_time: 1.136[s]
+
+t: 9.425, n_step: 20, fidelity: 6.304e-01, elapsed_time: 1.185[s]
+
+t: 10.472, n_step: 1, fidelity: 5.225e-01, elapsed_time: 1.141[s]
+
+t: 10.472, n_step: 2, fidelity: 3.686e-01, elapsed_time: 1.202[s]
+
+t: 10.472, n_step: 3, fidelity: 2.985e-01, elapsed_time: 1.135[s]
+
+t: 10.472, n_step: 4, fidelity: 7.846e-01, elapsed_time: 0.936[s]
+
+t: 10.472, n_step: 5, fidelity: 3.802e-01, elapsed_time: 1.155[s]
+
+t: 10.472, n_step: 6, fidelity: 3.482e-01, elapsed_time: 1.131[s]
+
+t: 10.472, n_step: 7, fidelity: 5.648e-01, elapsed_time: 1.066[s]
+
+t: 10.472, n_step: 8, fidelity: 6.834e-01, elapsed_time: 0.870[s]
+
+t: 10.472, n_step: 9, fidelity: 7.304e-01, elapsed_time: 1.089[s]
+
+t: 10.472, n_step: 10, fidelity: 7.449e-01, elapsed_time: 1.187[s]
+
+t: 10.472, n_step: 11, fidelity: 7.450e-01, elapsed_time: 1.076[s]
+
+t: 10.472, n_step: 12, fidelity: 7.373e-01, elapsed_time: 1.148[s]
+
+t: 10.472, n_step: 13, fidelity: 7.267e-01, elapsed_time: 1.095[s]
+
+t: 10.472, n_step: 14, fidelity: 7.140e-01, elapsed_time: 0.932[s]
+
+t: 10.472, n_step: 15, fidelity: 7.005e-01, elapsed_time: 1.112[s]
+
+t: 10.472, n_step: 16, fidelity: 6.861e-01, elapsed_time: 1.159[s]
+
+t: 10.472, n_step: 17, fidelity: 6.720e-01, elapsed_time: 1.075[s]
+
+t: 10.472, n_step: 18, fidelity: 6.579e-01, elapsed_time: 1.147[s]
+
+t: 10.472, n_step: 19, fidelity: 6.436e-01, elapsed_time: 1.132[s]
+
+t: 10.472, n_step: 20, fidelity: 6.302e-01, elapsed_time: 0.928[s]
+
+t: 11.519, n_step: 1, fidelity: 4.308e-01, elapsed_time: 0.741[s]
+
+t: 11.519, n_step: 2, fidelity: 6.889e-01, elapsed_time: 1.133[s]
+
+t: 11.519, n_step: 3, fidelity: 1.428e-01, elapsed_time: 1.126[s]
+
+t: 11.519, n_step: 4, fidelity: 4.765e-01, elapsed_time: 1.064[s]
+
+t: 11.519, n_step: 5, fidelity: 4.886e-01, elapsed_time: 1.143[s]
+
+t: 11.519, n_step: 6, fidelity: 4.700e-01, elapsed_time: 1.108[s]
+
+t: 11.519, n_step: 7, fidelity: 3.986e-01, elapsed_time: 0.888[s]
+
+t: 11.519, n_step: 8, fidelity: 5.423e-01, elapsed_time: 1.169[s]
+
+t: 11.519, n_step: 9, fidelity: 6.421e-01, elapsed_time: 1.139[s]
+
+t: 11.519, n_step: 10, fidelity: 6.910e-01, elapsed_time: 1.065[s]
+
+t: 11.519, n_step: 11, fidelity: 7.104e-01, elapsed_time: 1.144[s]
+
+t: 11.519, n_step: 12, fidelity: 7.152e-01, elapsed_time: 0.863[s]
+
+t: 11.519, n_step: 13, fidelity: 7.113e-01, elapsed_time: 1.200[s]
+
+t: 11.519, n_step: 14, fidelity: 7.032e-01, elapsed_time: 1.076[s]
+
+t: 11.519, n_step: 15, fidelity: 6.930e-01, elapsed_time: 1.146[s]
+
+t: 11.519, n_step: 16, fidelity: 6.807e-01, elapsed_time: 1.106[s]
+
+t: 11.519, n_step: 17, fidelity: 6.680e-01, elapsed_time: 0.944[s]
+
+t: 11.519, n_step: 18, fidelity: 6.550e-01, elapsed_time: 1.128[s]
+
+t: 11.519, n_step: 19, fidelity: 6.418e-01, elapsed_time: 1.146[s]
+
+t: 11.519, n_step: 20, fidelity: 6.286e-01, elapsed_time: 1.128[s]
+
+t: 12.566, n_step: 1, fidelity: 4.745e-01, elapsed_time: 1.132[s]
+
+t: 12.566, n_step: 2, fidelity: 2.933e-01, elapsed_time: 1.120[s]
+
+t: 12.566, n_step: 3, fidelity: 2.381e-01, elapsed_time: 0.884[s]
+
+t: 12.566, n_step: 4, fidelity: 4.158e-01, elapsed_time: 1.100[s]
+
+t: 12.566, n_step: 5, fidelity: 6.379e-01, elapsed_time: 1.128[s]
+
+t: 12.566, n_step: 6, fidelity: 5.086e-01, elapsed_time: 1.108[s]
+
+t: 12.566, n_step: 7, fidelity: 3.115e-01, elapsed_time: 0.882[s]
+
+t: 12.566, n_step: 8, fidelity: 4.293e-01, elapsed_time: 1.105[s]
+
+t: 12.566, n_step: 9, fidelity: 5.606e-01, elapsed_time: 1.462[s]
+
+t: 12.566, n_step: 10, fidelity: 6.380e-01, elapsed_time: 0.712[s]
+
+t: 12.566, n_step: 11, fidelity: 6.768e-01, elapsed_time: 1.207[s]
+
+t: 12.566, n_step: 12, fidelity: 6.925e-01, elapsed_time: 1.110[s]
+
+t: 12.566, n_step: 13, fidelity: 6.964e-01, elapsed_time: 1.157[s]
+
+t: 12.566, n_step: 14, fidelity: 6.926e-01, elapsed_time: 1.478[s]
+
+t: 12.566, n_step: 15, fidelity: 6.851e-01, elapsed_time: 0.715[s]
+
+t: 12.566, n_step: 16, fidelity: 6.755e-01, elapsed_time: 1.196[s]
+
+t: 12.566, n_step: 17, fidelity: 6.643e-01, elapsed_time: 1.185[s]
+
+t: 12.566, n_step: 18, fidelity: 6.523e-01, elapsed_time: 1.153[s]
+
+t: 12.566, n_step: 19, fidelity: 6.398e-01, elapsed_time: 1.199[s]
+
+t: 12.566, n_step: 20, fidelity: 6.269e-01, elapsed_time: 1.146[s]
+
+t: 13.614, n_step: 1, fidelity: 3.054e-01, elapsed_time: 0.865[s]
+
+t: 13.614, n_step: 2, fidelity: 1.935e-01, elapsed_time: 1.088[s]
+
+t: 13.614, n_step: 3, fidelity: 1.856e-01, elapsed_time: 1.136[s]
+
+t: 13.614, n_step: 4, fidelity: 3.761e-01, elapsed_time: 1.135[s]
+
+t: 13.614, n_step: 5, fidelity: 7.692e-01, elapsed_time: 1.184[s]
+
+t: 13.614, n_step: 6, fidelity: 3.004e-01, elapsed_time: 1.054[s]
+
+t: 13.614, n_step: 7, fidelity: 6.477e-01, elapsed_time: 1.146[s]
+
+t: 13.614, n_step: 8, fidelity: 3.613e-01, elapsed_time: 1.079[s]
+
+t: 13.614, n_step: 9, fidelity: 3.993e-01, elapsed_time: 1.187[s]
+
+t: 13.614, n_step: 10, fidelity: 5.064e-01, elapsed_time: 1.112[s]
+
+t: 13.614, n_step: 11, fidelity: 5.847e-01, elapsed_time: 0.897[s]
+
+t: 13.614, n_step: 12, fidelity: 6.303e-01, elapsed_time: 1.103[s]
+
+t: 13.614, n_step: 13, fidelity: 6.534e-01, elapsed_time: 1.183[s]
+
+t: 13.614, n_step: 14, fidelity: 6.627e-01, elapsed_time: 1.093[s]
+
+t: 13.614, n_step: 15, fidelity: 6.640e-01, elapsed_time: 1.185[s]
+
+t: 13.614, n_step: 16, fidelity: 6.598e-01, elapsed_time: 1.215[s]
+
+t: 13.614, n_step: 17, fidelity: 6.525e-01, elapsed_time: 1.092[s]
+
+t: 13.614, n_step: 18, fidelity: 6.429e-01, elapsed_time: 1.188[s]
+
+t: 13.614, n_step: 19, fidelity: 6.325e-01, elapsed_time: 1.102[s]
+
+t: 13.614, n_step: 20, fidelity: 6.216e-01, elapsed_time: 1.168[s]
+
+t: 14.661, n_step: 1, fidelity: 3.346e-01, elapsed_time: 0.813[s]
+
+t: 14.661, n_step: 2, fidelity: 9.238e-02, elapsed_time: 1.200[s]
+
+t: 14.661, n_step: 3, fidelity: 3.057e-01, elapsed_time: 1.073[s]
+
+t: 14.661, n_step: 4, fidelity: 1.897e-01, elapsed_time: 1.129[s]
+
+t: 14.661, n_step: 5, fidelity: 4.823e-01, elapsed_time: 1.083[s]
+
+t: 14.661, n_step: 6, fidelity: 3.785e-01, elapsed_time: 1.158[s]
+
+t: 14.661, n_step: 7, fidelity: 6.725e-01, elapsed_time: 0.874[s]
+
+t: 14.661, n_step: 8, fidelity: 3.364e-01, elapsed_time: 1.218[s]
+
+t: 14.661, n_step: 9, fidelity: 3.083e-01, elapsed_time: 1.059[s]
+
+t: 14.661, n_step: 10, fidelity: 4.191e-01, elapsed_time: 1.139[s]
+
+t: 14.661, n_step: 11, fidelity: 5.200e-01, elapsed_time: 1.106[s]
+
+t: 14.661, n_step: 12, fidelity: 5.853e-01, elapsed_time: 1.182[s]
+
+t: 14.661, n_step: 13, fidelity: 6.220e-01, elapsed_time: 0.833[s]
+
+t: 14.661, n_step: 14, fidelity: 6.407e-01, elapsed_time: 1.211[s]
+
+t: 14.661, n_step: 15, fidelity: 6.478e-01, elapsed_time: 1.099[s]
+
+t: 14.661, n_step: 16, fidelity: 6.479e-01, elapsed_time: 1.186[s]
+
+t: 14.661, n_step: 17, fidelity: 6.438e-01, elapsed_time: 1.175[s]
+
+t: 14.661, n_step: 18, fidelity: 6.366e-01, elapsed_time: 1.235[s]
+
+t: 14.661, n_step: 19, fidelity: 6.276e-01, elapsed_time: 1.241[s]
+
+t: 14.661, n_step: 20, fidelity: 6.175e-01, elapsed_time: 1.285[s]
+
+t: 15.708, n_step: 1, fidelity: 2.367e-01, elapsed_time: 1.169[s]
+
+t: 15.708, n_step: 2, fidelity: 1.028e-01, elapsed_time: 1.195[s]
+
+t: 15.708, n_step: 3, fidelity: 2.552e-01, elapsed_time: 0.825[s]
+
+t: 15.708, n_step: 4, fidelity: 1.857e-01, elapsed_time: 1.223[s]
+
+t: 15.708, n_step: 5, fidelity: 5.141e-01, elapsed_time: 1.096[s]
+
+t: 15.708, n_step: 6, fidelity: 6.589e-01, elapsed_time: 1.156[s]
+
+t: 15.708, n_step: 7, fidelity: 2.676e-01, elapsed_time: 0.853[s]
+
+t: 15.708, n_step: 8, fidelity: 6.970e-01, elapsed_time: 1.578[s]
+
+t: 15.708, n_step: 9, fidelity: 3.783e-01, elapsed_time: 0.743[s]
+
+t: 15.708, n_step: 10, fidelity: 3.089e-01, elapsed_time: 1.194[s]
+
+t: 15.708, n_step: 11, fidelity: 3.872e-01, elapsed_time: 1.098[s]
+
+t: 15.708, n_step: 12, fidelity: 4.764e-01, elapsed_time: 1.219[s]
+
+t: 15.708, n_step: 13, fidelity: 5.414e-01, elapsed_time: 1.498[s]
+
+t: 15.708, n_step: 14, fidelity: 5.823e-01, elapsed_time: 0.754[s]
+
+t: 15.708, n_step: 15, fidelity: 6.054e-01, elapsed_time: 1.139[s]
+
+t: 15.708, n_step: 16, fidelity: 6.167e-01, elapsed_time: 1.209[s]
+
+t: 15.708, n_step: 17, fidelity: 6.202e-01, elapsed_time: 1.138[s]
+
+t: 15.708, n_step: 18, fidelity: 6.185e-01, elapsed_time: 1.218[s]
+
+t: 15.708, n_step: 19, fidelity: 6.136e-01, elapsed_time: 1.163[s]
+
+t: 15.708, n_step: 20, fidelity: 6.065e-01, elapsed_time: 0.967[s]
+
+t: 16.755, n_step: 1, fidelity: 3.476e-01, elapsed_time: 0.773[s]
+
+t: 16.755, n_step: 2, fidelity: 2.503e-01, elapsed_time: 1.253[s]
+
+t: 16.755, n_step: 3, fidelity: 3.759e-01, elapsed_time: 1.124[s]
+
+t: 16.755, n_step: 4, fidelity: 1.816e-01, elapsed_time: 1.526[s]
+
+t: 16.755, n_step: 5, fidelity: 3.550e-01, elapsed_time: 0.754[s]
+
+t: 16.755, n_step: 6, fidelity: 5.130e-01, elapsed_time: 1.213[s]
+
+t: 16.755, n_step: 7, fidelity: 3.037e-01, elapsed_time: 1.111[s]
+
+t: 16.755, n_step: 8, fidelity: 6.724e-01, elapsed_time: 1.539[s]
+
+t: 16.755, n_step: 9, fidelity: 4.024e-01, elapsed_time: 0.865[s]
+
+t: 16.755, n_step: 10, fidelity: 2.783e-01, elapsed_time: 1.190[s]
+
+t: 16.755, n_step: 11, fidelity: 3.352e-01, elapsed_time: 1.191[s]
+
+t: 16.755, n_step: 12, fidelity: 4.250e-01, elapsed_time: 1.117[s]
+
+t: 16.755, n_step: 13, fidelity: 4.984e-01, elapsed_time: 1.280[s]
+
+t: 16.755, n_step: 14, fidelity: 5.485e-01, elapsed_time: 1.187[s]
+
+t: 16.755, n_step: 15, fidelity: 5.798e-01, elapsed_time: 0.954[s]
+
+t: 16.755, n_step: 16, fidelity: 5.969e-01, elapsed_time: 1.266[s]
+
+t: 16.755, n_step: 17, fidelity: 6.054e-01, elapsed_time: 1.253[s]
+
+t: 16.755, n_step: 18, fidelity: 6.072e-01, elapsed_time: 1.198[s]
+
+t: 16.755, n_step: 19, fidelity: 6.048e-01, elapsed_time: 1.201[s]
+
+t: 16.755, n_step: 20, fidelity: 5.993e-01, elapsed_time: 0.884[s]
+
+t: 17.802, n_step: 1, fidelity: 2.495e-01, elapsed_time: 1.196[s]
+
+t: 17.802, n_step: 2, fidelity: 1.728e-01, elapsed_time: 1.115[s]
+
+t: 17.802, n_step: 3, fidelity: 2.239e-01, elapsed_time: 1.174[s]
+
+t: 17.802, n_step: 4, fidelity: 1.390e-01, elapsed_time: 1.132[s]
+
+t: 17.802, n_step: 5, fidelity: 1.971e-01, elapsed_time: 1.198[s]
+
+t: 17.802, n_step: 6, fidelity: 4.774e-01, elapsed_time: 0.854[s]
+
+t: 17.802, n_step: 7, fidelity: 4.764e-01, elapsed_time: 1.254[s]
+
+t: 17.802, n_step: 8, fidelity: 3.752e-01, elapsed_time: 1.122[s]
+
+t: 17.802, n_step: 9, fidelity: 5.976e-01, elapsed_time: 1.183[s]
+
+t: 17.802, n_step: 10, fidelity: 5.244e-01, elapsed_time: 1.114[s]
+
+t: 17.802, n_step: 11, fidelity: 3.391e-01, elapsed_time: 1.228[s]
+
+t: 17.802, n_step: 12, fidelity: 3.336e-01, elapsed_time: 0.861[s]
+
+t: 17.802, n_step: 13, fidelity: 3.922e-01, elapsed_time: 1.237[s]
+
+t: 17.802, n_step: 14, fidelity: 4.553e-01, elapsed_time: 1.098[s]
+
+t: 17.802, n_step: 15, fidelity: 5.052e-01, elapsed_time: 1.550[s]
+
+t: 17.802, n_step: 16, fidelity: 5.391e-01, elapsed_time: 0.837[s]
+
+t: 17.802, n_step: 17, fidelity: 5.606e-01, elapsed_time: 1.147[s]
+
+t: 17.802, n_step: 18, fidelity: 5.730e-01, elapsed_time: 1.193[s]
+
+t: 17.802, n_step: 19, fidelity: 5.783e-01, elapsed_time: 1.159[s]
+
+t: 17.802, n_step: 20, fidelity: 5.786e-01, elapsed_time: 1.224[s]
+
+t: 18.850, n_step: 1, fidelity: 2.530e-01, elapsed_time: 1.212[s]
+
+t: 18.850, n_step: 2, fidelity: 2.090e-01, elapsed_time: 1.073[s]
+
+t: 18.850, n_step: 3, fidelity: 5.597e-01, elapsed_time: 1.200[s]
+
+t: 18.850, n_step: 4, fidelity: 3.841e-01, elapsed_time: 1.091[s]
+
+t: 18.850, n_step: 5, fidelity: 2.856e-01, elapsed_time: 1.194[s]
+
+t: 18.850, n_step: 6, fidelity: 4.485e-01, elapsed_time: 0.924[s]
+
+t: 18.850, n_step: 7, fidelity: 4.586e-01, elapsed_time: 0.806[s]
+
+t: 18.850, n_step: 8, fidelity: 3.582e-01, elapsed_time: 1.149[s]
+
+t: 18.850, n_step: 9, fidelity: 5.160e-01, elapsed_time: 1.202[s]
+
+t: 18.850, n_step: 10, fidelity: 5.367e-01, elapsed_time: 1.403[s]
+
+t: 18.850, n_step: 11, fidelity: 3.446e-01, elapsed_time: 0.712[s]
+
+t: 18.850, n_step: 12, fidelity: 2.961e-01, elapsed_time: 1.282[s]
+
+t: 18.850, n_step: 13, fidelity: 3.369e-01, elapsed_time: 1.144[s]
+
+t: 18.850, n_step: 14, fidelity: 3.980e-01, elapsed_time: 1.191[s]
+
+t: 18.850, n_step: 15, fidelity: 4.529e-01, elapsed_time: 1.469[s]
+
+t: 18.850, n_step: 16, fidelity: 4.951e-01, elapsed_time: 0.769[s]
+
+t: 18.850, n_step: 17, fidelity: 5.246e-01, elapsed_time: 1.237[s]
+
+t: 18.850, n_step: 18, fidelity: 5.436e-01, elapsed_time: 1.118[s]
+
+t: 18.850, n_step: 19, fidelity: 5.546e-01, elapsed_time: 1.215[s]
+
+t: 18.850, n_step: 20, fidelity: 5.598e-01, elapsed_time: 1.204[s]
+
+t: 19.897, n_step: 1, fidelity: 2.960e-01, elapsed_time: 1.202[s]
+
+t: 19.897, n_step: 2, fidelity: 3.030e-01, elapsed_time: 0.842[s]
+
+t: 19.897, n_step: 3, fidelity: 5.803e-01, elapsed_time: 1.237[s]
+
+t: 19.897, n_step: 4, fidelity: 3.285e-01, elapsed_time: 1.099[s]
+
+t: 19.897, n_step: 5, fidelity: 1.945e-01, elapsed_time: 1.162[s]
+
+t: 19.897, n_step: 6, fidelity: 2.476e-01, elapsed_time: 1.169[s]
+
+t: 19.897, n_step: 7, fidelity: 2.614e-01, elapsed_time: 0.865[s]
+
+t: 19.897, n_step: 8, fidelity: 4.707e-01, elapsed_time: 1.189[s]
+
+t: 19.897, n_step: 9, fidelity: 5.005e-01, elapsed_time: 1.112[s]
+
+t: 19.897, n_step: 10, fidelity: 4.355e-01, elapsed_time: 1.154[s]
+
+t: 19.897, n_step: 11, fidelity: 6.591e-01, elapsed_time: 1.206[s]
+
+t: 19.897, n_step: 12, fidelity: 3.809e-01, elapsed_time: 1.131[s]
+
+t: 19.897, n_step: 13, fidelity: 2.797e-01, elapsed_time: 0.942[s]
+
+t: 19.897, n_step: 14, fidelity: 2.947e-01, elapsed_time: 1.213[s]
+
+t: 19.897, n_step: 15, fidelity: 3.481e-01, elapsed_time: 1.133[s]
+
+t: 19.897, n_step: 16, fidelity: 4.047e-01, elapsed_time: 1.173[s]
+
+t: 19.897, n_step: 17, fidelity: 4.510e-01, elapsed_time: 1.163[s]
+
+t: 19.897, n_step: 18, fidelity: 4.854e-01, elapsed_time: 1.168[s]
+
+t: 19.897, n_step: 19, fidelity: 5.089e-01, elapsed_time: 1.212[s]
+
+t: 19.897, n_step: 20, fidelity: 5.240e-01, elapsed_time: 1.124[s]
+
+sample: 3
+t: 0.000, n_step: 1, fidelity: 1.000e+00, elapsed_time: 1.169[s]
+
+t: 0.000, n_step: 2, fidelity: 1.000e+00, elapsed_time: 1.104[s]
+
+t: 0.000, n_step: 3, fidelity: 1.000e+00, elapsed_time: 0.906[s]
+
+t: 0.000, n_step: 4, fidelity: 1.000e+00, elapsed_time: 1.207[s]
+
+t: 0.000, n_step: 5, fidelity: 1.000e+00, elapsed_time: 1.108[s]
+
+t: 0.000, n_step: 6, fidelity: 1.000e+00, elapsed_time: 1.143[s]
+
+t: 0.000, n_step: 7, fidelity: 1.000e+00, elapsed_time: 0.926[s]
+
+t: 0.000, n_step: 8, fidelity: 1.000e+00, elapsed_time: 1.189[s]
+
+t: 0.000, n_step: 9, fidelity: 1.000e+00, elapsed_time: 1.100[s]
+
+t: 0.000, n_step: 10, fidelity: 1.000e+00, elapsed_time: 1.199[s]
+
+t: 0.000, n_step: 11, fidelity: 1.000e+00, elapsed_time: 0.881[s]
+
+t: 0.000, n_step: 12, fidelity: 1.000e+00, elapsed_time: 1.170[s]
+
+t: 0.000, n_step: 13, fidelity: 1.000e+00, elapsed_time: 1.100[s]
+
+t: 0.000, n_step: 14, fidelity: 1.000e+00, elapsed_time: 1.140[s]
+
+t: 0.000, n_step: 15, fidelity: 1.000e+00, elapsed_time: 1.115[s]
+
+t: 0.000, n_step: 16, fidelity: 1.000e+00, elapsed_time: 1.173[s]
+
+t: 0.000, n_step: 17, fidelity: 1.000e+00, elapsed_time: 0.863[s]
+
+t: 0.000, n_step: 18, fidelity: 1.000e+00, elapsed_time: 1.191[s]
+
+t: 0.000, n_step: 19, fidelity: 1.000e+00, elapsed_time: 1.102[s]
+
+t: 0.000, n_step: 20, fidelity: 1.000e+00, elapsed_time: 1.121[s]
+
+t: 1.047, n_step: 1, fidelity: 9.603e-01, elapsed_time: 1.149[s]
+
+t: 1.047, n_step: 2, fidelity: 9.547e-01, elapsed_time: 0.893[s]
+
+t: 1.047, n_step: 3, fidelity: 9.357e-01, elapsed_time: 1.239[s]
+
+t: 1.047, n_step: 4, fidelity: 9.163e-01, elapsed_time: 1.156[s]
+
+t: 1.047, n_step: 5, fidelity: 8.973e-01, elapsed_time: 1.152[s]
+
+t: 1.047, n_step: 6, fidelity: 8.785e-01, elapsed_time: 1.134[s]
+
+t: 1.047, n_step: 7, fidelity: 8.603e-01, elapsed_time: 1.154[s]
+
+t: 1.047, n_step: 8, fidelity: 8.422e-01, elapsed_time: 0.911[s]
+
+t: 1.047, n_step: 9, fidelity: 8.251e-01, elapsed_time: 1.164[s]
+
+t: 1.047, n_step: 10, fidelity: 8.079e-01, elapsed_time: 1.196[s]
+
+t: 1.047, n_step: 11, fidelity: 7.913e-01, elapsed_time: 1.130[s]
+
+t: 1.047, n_step: 12, fidelity: 7.755e-01, elapsed_time: 0.907[s]
+
+t: 1.047, n_step: 13, fidelity: 7.597e-01, elapsed_time: 1.566[s]
+
+t: 1.047, n_step: 14, fidelity: 7.443e-01, elapsed_time: 0.759[s]
+
+t: 1.047, n_step: 15, fidelity: 7.290e-01, elapsed_time: 1.264[s]
+
+t: 1.047, n_step: 16, fidelity: 7.146e-01, elapsed_time: 1.186[s]
+
+t: 1.047, n_step: 17, fidelity: 7.003e-01, elapsed_time: 1.216[s]
+
+t: 1.047, n_step: 18, fidelity: 6.860e-01, elapsed_time: 1.212[s]
+
+t: 1.047, n_step: 19, fidelity: 6.727e-01, elapsed_time: 1.259[s]
+
+t: 1.047, n_step: 20, fidelity: 6.591e-01, elapsed_time: 0.952[s]
+
+t: 2.094, n_step: 1, fidelity: 8.549e-01, elapsed_time: 1.257[s]
+
+t: 2.094, n_step: 2, fidelity: 9.522e-01, elapsed_time: 1.200[s]
+
+t: 2.094, n_step: 3, fidelity: 9.351e-01, elapsed_time: 1.181[s]
+
+t: 2.094, n_step: 4, fidelity: 9.155e-01, elapsed_time: 1.139[s]
+
+t: 2.094, n_step: 5, fidelity: 8.969e-01, elapsed_time: 0.953[s]
+
+t: 2.094, n_step: 6, fidelity: 8.783e-01, elapsed_time: 0.837[s]
+
+t: 2.094, n_step: 7, fidelity: 8.600e-01, elapsed_time: 1.193[s]
+
+t: 2.094, n_step: 8, fidelity: 8.421e-01, elapsed_time: 1.164[s]
+
+t: 2.094, n_step: 9, fidelity: 8.242e-01, elapsed_time: 1.475[s]
+
+t: 2.094, n_step: 10, fidelity: 8.076e-01, elapsed_time: 0.717[s]
+
+t: 2.094, n_step: 11, fidelity: 7.906e-01, elapsed_time: 1.243[s]
+
+t: 2.094, n_step: 12, fidelity: 7.748e-01, elapsed_time: 1.148[s]
+
+t: 2.094, n_step: 13, fidelity: 7.589e-01, elapsed_time: 1.209[s]
+
+t: 2.094, n_step: 14, fidelity: 7.434e-01, elapsed_time: 1.505[s]
+
+t: 2.094, n_step: 15, fidelity: 7.283e-01, elapsed_time: 0.723[s]
+
+t: 2.094, n_step: 16, fidelity: 7.132e-01, elapsed_time: 1.275[s]
+
+t: 2.094, n_step: 17, fidelity: 6.992e-01, elapsed_time: 1.234[s]
+
+t: 2.094, n_step: 18, fidelity: 6.852e-01, elapsed_time: 1.272[s]
+
+t: 2.094, n_step: 19, fidelity: 6.714e-01, elapsed_time: 1.244[s]
+
+t: 2.094, n_step: 20, fidelity: 6.577e-01, elapsed_time: 1.211[s]
+
+t: 3.142, n_step: 1, fidelity: 9.191e-01, elapsed_time: 0.926[s]
+
+t: 3.142, n_step: 2, fidelity: 7.390e-01, elapsed_time: 0.817[s]
+
+t: 3.142, n_step: 3, fidelity: 9.188e-01, elapsed_time: 1.167[s]
+
+t: 3.142, n_step: 4, fidelity: 9.112e-01, elapsed_time: 1.148[s]
+
+t: 3.142, n_step: 5, fidelity: 8.946e-01, elapsed_time: 1.177[s]
+
+t: 3.142, n_step: 6, fidelity: 8.767e-01, elapsed_time: 1.155[s]
+
+t: 3.142, n_step: 7, fidelity: 8.588e-01, elapsed_time: 1.204[s]
+
+t: 3.142, n_step: 8, fidelity: 8.416e-01, elapsed_time: 0.925[s]
+
+t: 3.142, n_step: 9, fidelity: 8.242e-01, elapsed_time: 1.233[s]
+
+t: 3.142, n_step: 10, fidelity: 8.069e-01, elapsed_time: 1.154[s]
+
+t: 3.142, n_step: 11, fidelity: 7.907e-01, elapsed_time: 1.190[s]
+
+t: 3.142, n_step: 12, fidelity: 7.745e-01, elapsed_time: 1.212[s]
+
+t: 3.142, n_step: 13, fidelity: 7.584e-01, elapsed_time: 0.942[s]
+
+t: 3.142, n_step: 14, fidelity: 7.433e-01, elapsed_time: 1.193[s]
+
+t: 3.142, n_step: 15, fidelity: 7.282e-01, elapsed_time: 1.186[s]
+
+t: 3.142, n_step: 16, fidelity: 7.135e-01, elapsed_time: 1.157[s]
+
+t: 3.142, n_step: 17, fidelity: 6.991e-01, elapsed_time: 1.240[s]
+
+t: 3.142, n_step: 18, fidelity: 6.851e-01, elapsed_time: 0.927[s]
+
+t: 3.142, n_step: 19, fidelity: 6.714e-01, elapsed_time: 1.246[s]
+
+t: 3.142, n_step: 20, fidelity: 6.580e-01, elapsed_time: 1.167[s]
+
+t: 4.189, n_step: 1, fidelity: 6.318e-01, elapsed_time: 1.181[s]
+
+t: 4.189, n_step: 2, fidelity: 5.736e-01, elapsed_time: 1.179[s]
+
+t: 4.189, n_step: 3, fidelity: 8.618e-01, elapsed_time: 1.189[s]
+
+t: 4.189, n_step: 4, fidelity: 9.020e-01, elapsed_time: 1.213[s]
+
+t: 4.189, n_step: 5, fidelity: 8.922e-01, elapsed_time: 1.188[s]
+
+t: 4.189, n_step: 6, fidelity: 8.761e-01, elapsed_time: 1.132[s]
+
+t: 4.189, n_step: 7, fidelity: 8.589e-01, elapsed_time: 1.203[s]
+
+t: 4.189, n_step: 8, fidelity: 8.411e-01, elapsed_time: 0.905[s]
+
+t: 4.189, n_step: 9, fidelity: 8.247e-01, elapsed_time: 1.232[s]
+
+t: 4.189, n_step: 10, fidelity: 8.075e-01, elapsed_time: 1.160[s]
+
+t: 4.189, n_step: 11, fidelity: 7.910e-01, elapsed_time: 1.501[s]
+
+t: 4.189, n_step: 12, fidelity: 7.748e-01, elapsed_time: 0.724[s]
+
+t: 4.189, n_step: 13, fidelity: 7.591e-01, elapsed_time: 1.276[s]
+
+t: 4.189, n_step: 14, fidelity: 7.437e-01, elapsed_time: 1.189[s]
+
+t: 4.189, n_step: 15, fidelity: 7.282e-01, elapsed_time: 1.213[s]
+
+t: 4.189, n_step: 16, fidelity: 7.138e-01, elapsed_time: 1.200[s]
+
+t: 4.189, n_step: 17, fidelity: 6.992e-01, elapsed_time: 1.213[s]
+
+t: 4.189, n_step: 18, fidelity: 6.851e-01, elapsed_time: 1.177[s]
+
+t: 4.189, n_step: 19, fidelity: 6.715e-01, elapsed_time: 1.214[s]
+
+t: 4.189, n_step: 20, fidelity: 6.584e-01, elapsed_time: 1.185[s]
+
+t: 5.236, n_step: 1, fidelity: 7.031e-01, elapsed_time: 1.177[s]
+
+t: 5.236, n_step: 2, fidelity: 7.972e-01, elapsed_time: 0.899[s]
+
+t: 5.236, n_step: 3, fidelity: 4.125e-01, elapsed_time: 1.234[s]
+
+t: 5.236, n_step: 4, fidelity: 8.426e-01, elapsed_time: 1.123[s]
+
+t: 5.236, n_step: 5, fidelity: 8.769e-01, elapsed_time: 1.187[s]
+
+t: 5.236, n_step: 6, fidelity: 8.702e-01, elapsed_time: 1.177[s]
+
+t: 5.236, n_step: 7, fidelity: 8.560e-01, elapsed_time: 1.219[s]
+
+t: 5.236, n_step: 8, fidelity: 8.394e-01, elapsed_time: 0.939[s]
+
+t: 5.236, n_step: 9, fidelity: 8.229e-01, elapsed_time: 1.222[s]
+
+t: 5.236, n_step: 10, fidelity: 8.063e-01, elapsed_time: 1.148[s]
+
+t: 5.236, n_step: 11, fidelity: 7.904e-01, elapsed_time: 1.183[s]
+
+t: 5.236, n_step: 12, fidelity: 7.740e-01, elapsed_time: 1.484[s]
+
+t: 5.236, n_step: 13, fidelity: 7.590e-01, elapsed_time: 0.715[s]
+
+t: 5.236, n_step: 14, fidelity: 7.432e-01, elapsed_time: 1.275[s]
+
+t: 5.236, n_step: 15, fidelity: 7.282e-01, elapsed_time: 1.221[s]
+
+t: 5.236, n_step: 16, fidelity: 7.132e-01, elapsed_time: 1.185[s]
+
+t: 5.236, n_step: 17, fidelity: 6.991e-01, elapsed_time: 1.215[s]
+
+t: 5.236, n_step: 18, fidelity: 6.851e-01, elapsed_time: 1.186[s]
+
+t: 5.236, n_step: 19, fidelity: 6.714e-01, elapsed_time: 0.981[s]
+
+t: 5.236, n_step: 20, fidelity: 6.580e-01, elapsed_time: 0.878[s]
+
+t: 6.283, n_step: 1, fidelity: 5.409e-01, elapsed_time: 1.160[s]
+
+t: 6.283, n_step: 2, fidelity: 8.677e-01, elapsed_time: 1.129[s]
+
+t: 6.283, n_step: 3, fidelity: 3.523e-01, elapsed_time: 1.498[s]
+
+t: 6.283, n_step: 4, fidelity: 6.156e-01, elapsed_time: 0.742[s]
+
+t: 6.283, n_step: 5, fidelity: 8.213e-01, elapsed_time: 1.258[s]
+
+t: 6.283, n_step: 6, fidelity: 8.509e-01, elapsed_time: 1.158[s]
+
+t: 6.283, n_step: 7, fidelity: 8.478e-01, elapsed_time: 1.204[s]
+
+t: 6.283, n_step: 8, fidelity: 8.349e-01, elapsed_time: 1.198[s]
+
+t: 6.283, n_step: 9, fidelity: 8.206e-01, elapsed_time: 1.214[s]
+
+t: 6.283, n_step: 10, fidelity: 8.046e-01, elapsed_time: 0.908[s]
+
+t: 6.283, n_step: 11, fidelity: 7.888e-01, elapsed_time: 1.215[s]
+
+t: 6.283, n_step: 12, fidelity: 7.730e-01, elapsed_time: 1.181[s]
+
+t: 6.283, n_step: 13, fidelity: 7.575e-01, elapsed_time: 1.194[s]
+
+t: 6.283, n_step: 14, fidelity: 7.422e-01, elapsed_time: 1.175[s]
+
+t: 6.283, n_step: 15, fidelity: 7.276e-01, elapsed_time: 0.973[s]
+
+t: 6.283, n_step: 16, fidelity: 7.129e-01, elapsed_time: 1.210[s]
+
+t: 6.283, n_step: 17, fidelity: 6.982e-01, elapsed_time: 1.218[s]
+
+t: 6.283, n_step: 18, fidelity: 6.845e-01, elapsed_time: 1.177[s]
+
+t: 6.283, n_step: 19, fidelity: 6.708e-01, elapsed_time: 1.267[s]
+
+t: 6.283, n_step: 20, fidelity: 6.571e-01, elapsed_time: 1.215[s]
+
+t: 7.330, n_step: 1, fidelity: 3.836e-01, elapsed_time: 1.266[s]
+
+t: 7.330, n_step: 2, fidelity: 3.565e-01, elapsed_time: 1.209[s]
+
+t: 7.330, n_step: 3, fidelity: 6.204e-01, elapsed_time: 1.229[s]
+
+t: 7.330, n_step: 4, fidelity: 1.994e-01, elapsed_time: 0.940[s]
+
+t: 7.330, n_step: 5, fidelity: 6.877e-01, elapsed_time: 1.219[s]
+
+t: 7.330, n_step: 6, fidelity: 8.140e-01, elapsed_time: 1.122[s]
+
+t: 7.330, n_step: 7, fidelity: 8.324e-01, elapsed_time: 1.172[s]
+
+t: 7.330, n_step: 8, fidelity: 8.275e-01, elapsed_time: 1.165[s]
+
+t: 7.330, n_step: 9, fidelity: 8.163e-01, elapsed_time: 1.245[s]
+
+t: 7.330, n_step: 10, fidelity: 8.018e-01, elapsed_time: 0.932[s]
+
+t: 7.330, n_step: 11, fidelity: 7.867e-01, elapsed_time: 1.236[s]
+
+t: 7.330, n_step: 12, fidelity: 7.714e-01, elapsed_time: 1.159[s]
+
+t: 7.330, n_step: 13, fidelity: 7.564e-01, elapsed_time: 1.198[s]
+
+t: 7.330, n_step: 14, fidelity: 7.409e-01, elapsed_time: 1.215[s]
+
+t: 7.330, n_step: 15, fidelity: 7.264e-01, elapsed_time: 0.985[s]
+
+t: 7.330, n_step: 16, fidelity: 7.121e-01, elapsed_time: 1.232[s]
+
+t: 7.330, n_step: 17, fidelity: 6.974e-01, elapsed_time: 1.218[s]
+
+t: 7.330, n_step: 18, fidelity: 6.833e-01, elapsed_time: 1.239[s]
+
+t: 7.330, n_step: 19, fidelity: 6.696e-01, elapsed_time: 1.206[s]
+
+t: 7.330, n_step: 20, fidelity: 6.562e-01, elapsed_time: 1.254[s]
+
+t: 8.378, n_step: 1, fidelity: 5.399e-01, elapsed_time: 0.958[s]
+
+t: 8.378, n_step: 2, fidelity: 3.071e-01, elapsed_time: 0.853[s]
+
+t: 8.378, n_step: 3, fidelity: 8.223e-01, elapsed_time: 1.180[s]
+
+t: 8.378, n_step: 4, fidelity: 2.678e-01, elapsed_time: 1.163[s]
+
+t: 8.378, n_step: 5, fidelity: 3.332e-01, elapsed_time: 1.212[s]
+
+t: 8.378, n_step: 6, fidelity: 6.636e-01, elapsed_time: 1.209[s]
+
+t: 8.378, n_step: 7, fidelity: 7.779e-01, elapsed_time: 1.237[s]
+
+t: 8.378, n_step: 8, fidelity: 8.023e-01, elapsed_time: 0.949[s]
+
+t: 8.378, n_step: 9, fidelity: 8.030e-01, elapsed_time: 1.234[s]
+
+t: 8.378, n_step: 10, fidelity: 7.939e-01, elapsed_time: 1.171[s]
+
+t: 8.378, n_step: 11, fidelity: 7.816e-01, elapsed_time: 1.223[s]
+
+t: 8.378, n_step: 12, fidelity: 7.678e-01, elapsed_time: 1.195[s]
+
+t: 8.378, n_step: 13, fidelity: 7.533e-01, elapsed_time: 0.979[s]
+
+t: 8.378, n_step: 14, fidelity: 7.387e-01, elapsed_time: 1.236[s]
+
+t: 8.378, n_step: 15, fidelity: 7.245e-01, elapsed_time: 1.362[s]
+
+t: 8.378, n_step: 16, fidelity: 7.094e-01, elapsed_time: 1.291[s]
+
+t: 8.378, n_step: 17, fidelity: 6.959e-01, elapsed_time: 1.308[s]
+
+t: 8.378, n_step: 18, fidelity: 6.819e-01, elapsed_time: 0.947[s]
+
+t: 8.378, n_step: 19, fidelity: 6.679e-01, elapsed_time: 1.261[s]
+
+t: 8.378, n_step: 20, fidelity: 6.545e-01, elapsed_time: 1.206[s]
+
+t: 9.425, n_step: 1, fidelity: 1.770e-01, elapsed_time: 1.202[s]
+
+t: 9.425, n_step: 2, fidelity: 4.896e-01, elapsed_time: 1.216[s]
+
+t: 9.425, n_step: 3, fidelity: 8.173e-01, elapsed_time: 1.212[s]
+
+t: 9.425, n_step: 4, fidelity: 4.611e-01, elapsed_time: 1.230[s]
+
+t: 9.425, n_step: 5, fidelity: 1.473e-01, elapsed_time: 1.357[s]
+
+t: 9.425, n_step: 6, fidelity: 4.736e-01, elapsed_time: 1.336[s]
+
+t: 9.425, n_step: 7, fidelity: 6.995e-01, elapsed_time: 1.262[s]
+
+t: 9.425, n_step: 8, fidelity: 7.702e-01, elapsed_time: 0.886[s]
+
+t: 9.425, n_step: 9, fidelity: 7.849e-01, elapsed_time: 1.143[s]
+
+t: 9.425, n_step: 10, fidelity: 7.837e-01, elapsed_time: 1.244[s]
+
+t: 9.425, n_step: 11, fidelity: 7.751e-01, elapsed_time: 1.151[s]
+
+t: 9.425, n_step: 12, fidelity: 7.630e-01, elapsed_time: 1.196[s]
+
+t: 9.425, n_step: 13, fidelity: 7.505e-01, elapsed_time: 1.215[s]
+
+t: 9.425, n_step: 14, fidelity: 7.360e-01, elapsed_time: 0.919[s]
+
+t: 9.425, n_step: 15, fidelity: 7.219e-01, elapsed_time: 1.195[s]
+
+t: 9.425, n_step: 16, fidelity: 7.081e-01, elapsed_time: 1.144[s]
+
+t: 9.425, n_step: 17, fidelity: 6.938e-01, elapsed_time: 1.260[s]
+
+t: 9.425, n_step: 18, fidelity: 6.800e-01, elapsed_time: 1.261[s]
+
+t: 9.425, n_step: 19, fidelity: 6.668e-01, elapsed_time: 1.173[s]
+
+t: 9.425, n_step: 20, fidelity: 6.534e-01, elapsed_time: 1.127[s]
+
+t: 10.472, n_step: 1, fidelity: 4.424e-01, elapsed_time: 1.142[s]
+
+t: 10.472, n_step: 2, fidelity: 4.372e-01, elapsed_time: 1.104[s]
+
+t: 10.472, n_step: 3, fidelity: 3.985e-01, elapsed_time: 1.155[s]
+
+t: 10.472, n_step: 4, fidelity: 6.247e-01, elapsed_time: 0.888[s]
+
+t: 10.472, n_step: 5, fidelity: 2.739e-01, elapsed_time: 1.141[s]
+
+t: 10.472, n_step: 6, fidelity: 1.874e-01, elapsed_time: 1.084[s]
+
+t: 10.472, n_step: 7, fidelity: 4.571e-01, elapsed_time: 1.119[s]
+
+t: 10.472, n_step: 8, fidelity: 6.638e-01, elapsed_time: 1.091[s]
+
+t: 10.472, n_step: 9, fidelity: 7.373e-01, elapsed_time: 1.146[s]
+
+t: 10.472, n_step: 10, fidelity: 7.574e-01, elapsed_time: 1.049[s]
+
+t: 10.472, n_step: 11, fidelity: 7.602e-01, elapsed_time: 1.485[s]
+
+t: 10.472, n_step: 12, fidelity: 7.537e-01, elapsed_time: 1.348[s]
+
+t: 10.472, n_step: 13, fidelity: 7.436e-01, elapsed_time: 1.192[s]
+
+t: 10.472, n_step: 14, fidelity: 7.316e-01, elapsed_time: 1.117[s]
+
+t: 10.472, n_step: 15, fidelity: 7.183e-01, elapsed_time: 1.158[s]
+
+t: 10.472, n_step: 16, fidelity: 7.049e-01, elapsed_time: 0.927[s]
+
+t: 10.472, n_step: 17, fidelity: 6.914e-01, elapsed_time: 1.220[s]
+
+t: 10.472, n_step: 18, fidelity: 6.779e-01, elapsed_time: 1.132[s]
+
+t: 10.472, n_step: 19, fidelity: 6.649e-01, elapsed_time: 1.427[s]
+
+t: 10.472, n_step: 20, fidelity: 6.514e-01, elapsed_time: 0.717[s]
+
+t: 11.519, n_step: 1, fidelity: 1.250e-01, elapsed_time: 1.147[s]
+
+t: 11.519, n_step: 2, fidelity: 3.755e-01, elapsed_time: 1.106[s]
+
+t: 11.519, n_step: 3, fidelity: 2.278e-01, elapsed_time: 1.152[s]
+
+t: 11.519, n_step: 4, fidelity: 7.384e-01, elapsed_time: 1.118[s]
+
+t: 11.519, n_step: 5, fidelity: 3.528e-01, elapsed_time: 1.140[s]
+
+t: 11.519, n_step: 6, fidelity: 1.718e-01, elapsed_time: 0.855[s]
+
+t: 11.519, n_step: 7, fidelity: 3.044e-01, elapsed_time: 1.185[s]
+
+t: 11.519, n_step: 8, fidelity: 5.328e-01, elapsed_time: 1.497[s]
+
+t: 11.519, n_step: 9, fidelity: 6.642e-01, elapsed_time: 0.901[s]
+
+t: 11.519, n_step: 10, fidelity: 7.185e-01, elapsed_time: 1.120[s]
+
+t: 11.519, n_step: 11, fidelity: 7.347e-01, elapsed_time: 1.106[s]
+
+t: 11.519, n_step: 12, fidelity: 7.373e-01, elapsed_time: 1.087[s]
+
+t: 11.519, n_step: 13, fidelity: 7.332e-01, elapsed_time: 1.410[s]
+
+t: 11.519, n_step: 14, fidelity: 7.238e-01, elapsed_time: 0.707[s]
+
+t: 11.519, n_step: 15, fidelity: 7.132e-01, elapsed_time: 1.179[s]
+
+t: 11.519, n_step: 16, fidelity: 7.013e-01, elapsed_time: 1.126[s]
+
+t: 11.519, n_step: 17, fidelity: 6.887e-01, elapsed_time: 1.176[s]
+
+t: 11.519, n_step: 18, fidelity: 6.756e-01, elapsed_time: 1.129[s]
+
+t: 11.519, n_step: 19, fidelity: 6.627e-01, elapsed_time: 1.186[s]
+
+t: 11.519, n_step: 20, fidelity: 6.502e-01, elapsed_time: 0.950[s]
+
+t: 12.566, n_step: 1, fidelity: 2.684e-01, elapsed_time: 0.857[s]
+
+t: 12.566, n_step: 2, fidelity: 1.575e-01, elapsed_time: 1.105[s]
+
+t: 12.566, n_step: 3, fidelity: 2.153e-01, elapsed_time: 1.126[s]
+
+t: 12.566, n_step: 4, fidelity: 7.309e-01, elapsed_time: 1.532[s]
+
+t: 12.566, n_step: 5, fidelity: 4.158e-01, elapsed_time: 0.936[s]
+
+t: 12.566, n_step: 6, fidelity: 3.252e-01, elapsed_time: 1.186[s]
+
+t: 12.566, n_step: 7, fidelity: 1.788e-01, elapsed_time: 1.145[s]
+
+t: 12.566, n_step: 8, fidelity: 2.769e-01, elapsed_time: 1.082[s]
+
+t: 12.566, n_step: 9, fidelity: 5.143e-01, elapsed_time: 1.092[s]
+
+t: 12.566, n_step: 10, fidelity: 6.417e-01, elapsed_time: 1.100[s]
+
+t: 12.566, n_step: 11, fidelity: 6.964e-01, elapsed_time: 0.878[s]
+
+t: 12.566, n_step: 12, fidelity: 7.135e-01, elapsed_time: 1.145[s]
+
+t: 12.566, n_step: 13, fidelity: 7.179e-01, elapsed_time: 1.141[s]
+
+t: 12.566, n_step: 14, fidelity: 7.147e-01, elapsed_time: 1.426[s]
+
+t: 12.566, n_step: 15, fidelity: 7.065e-01, elapsed_time: 0.711[s]
+
+t: 12.566, n_step: 16, fidelity: 6.961e-01, elapsed_time: 1.173[s]
+
+t: 12.566, n_step: 17, fidelity: 6.851e-01, elapsed_time: 1.157[s]
+
+t: 12.566, n_step: 18, fidelity: 6.731e-01, elapsed_time: 1.113[s]
+
+t: 12.566, n_step: 19, fidelity: 6.608e-01, elapsed_time: 1.252[s]
+
+t: 12.566, n_step: 20, fidelity: 6.481e-01, elapsed_time: 1.178[s]
+
+t: 13.614, n_step: 1, fidelity: 1.348e-01, elapsed_time: 0.897[s]
+
+t: 13.614, n_step: 2, fidelity: 3.201e-01, elapsed_time: 1.150[s]
+
+t: 13.614, n_step: 3, fidelity: 3.273e-01, elapsed_time: 1.169[s]
+
+t: 13.614, n_step: 4, fidelity: 5.160e-01, elapsed_time: 1.142[s]
+
+t: 13.614, n_step: 5, fidelity: 5.729e-01, elapsed_time: 1.205[s]
+
+t: 13.614, n_step: 6, fidelity: 3.106e-01, elapsed_time: 1.163[s]
+
+t: 13.614, n_step: 7, fidelity: 1.936e-01, elapsed_time: 1.153[s]
+
+t: 13.614, n_step: 8, fidelity: 2.550e-01, elapsed_time: 1.120[s]
+
+t: 13.614, n_step: 9, fidelity: 3.532e-01, elapsed_time: 1.144[s]
+
+t: 13.614, n_step: 10, fidelity: 5.129e-01, elapsed_time: 1.280[s]
+
+t: 13.614, n_step: 11, fidelity: 6.129e-01, elapsed_time: 1.294[s]
+
+t: 13.614, n_step: 12, fidelity: 6.637e-01, elapsed_time: 1.223[s]
+
+t: 13.614, n_step: 13, fidelity: 6.825e-01, elapsed_time: 1.191[s]
+
+t: 13.614, n_step: 14, fidelity: 6.898e-01, elapsed_time: 1.143[s]
+
+t: 13.614, n_step: 15, fidelity: 6.898e-01, elapsed_time: 1.167[s]
+
+t: 13.614, n_step: 16, fidelity: 6.840e-01, elapsed_time: 0.916[s]
+
+t: 13.614, n_step: 17, fidelity: 6.762e-01, elapsed_time: 1.200[s]
+
+t: 13.614, n_step: 18, fidelity: 6.657e-01, elapsed_time: 1.142[s]
+
+t: 13.614, n_step: 19, fidelity: 6.550e-01, elapsed_time: 1.152[s]
+
+t: 13.614, n_step: 20, fidelity: 6.440e-01, elapsed_time: 0.893[s]
+
+t: 14.661, n_step: 1, fidelity: 1.502e-01, elapsed_time: 1.157[s]
+
+t: 14.661, n_step: 2, fidelity: 9.893e-02, elapsed_time: 1.095[s]
+
+t: 14.661, n_step: 3, fidelity: 3.447e-01, elapsed_time: 1.297[s]
+
+t: 14.661, n_step: 4, fidelity: 4.468e-01, elapsed_time: 1.239[s]
+
+t: 14.661, n_step: 5, fidelity: 7.039e-01, elapsed_time: 1.256[s]
+
+t: 14.661, n_step: 6, fidelity: 2.384e-01, elapsed_time: 0.952[s]
+
