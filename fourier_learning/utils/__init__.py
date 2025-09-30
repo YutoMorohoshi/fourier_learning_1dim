@@ -5,6 +5,8 @@ from .heisenberg import (
     get_positions,
 )
 from .calc_expected_value import calculate_expected_value
+from .run_job import run_job
+from .post_process import extract_probs, get_prob0
 
 __all__ = [
     "setup_backend",
@@ -12,4 +14,7 @@ __all__ = [
     "get_graph",
     "get_positions",
     "calculate_expected_value",
+    "run_job",
+    "extract_probs",
+    "get_prob0",
 ]

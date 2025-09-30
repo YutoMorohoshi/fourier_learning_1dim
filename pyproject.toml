@@ -10,9 +10,12 @@ dependencies = [
     "numpy>=2.3.3",
     "pandas>=2.3.2",
     "physics-tenpy>=1.0.6",
+    "pycaret>=2.0.0,<2.2.0",
+    "pylatexenc>=2.10",
     "qiskit>=2.2.1",
     "qiskit-aer>=0.17.2",
     "qiskit-ibm-runtime>=0.42.0",
+    "scikit-learn>=1.7.2",
 ]
 
 [dependency-groups]

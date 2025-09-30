@@ -93,7 +93,6 @@ if __name__ == "__main__":
                 f"results/trotter_step/{n_qubits}Q/threshold{threshold:.2f}/optimal_n_step.json",
                 orient="records",
             )
-        # display(df_n_step)
 
         # Note that K = n_features-1.
         # n_features counts only the number of real features, also the one of t=0, i.e., constant term.
@@ -103,7 +102,7 @@ if __name__ == "__main__":
         times = df_n_step["t"].values
         n_step_array = df_n_step["n_step"].values
 
-    else:  # n_qubits > 20
+    elif n_qubits <= 32:  # n_qubits <= 32
         threshold = None
         n_features = 12
         # Generate n_features points at intervals of np.pi/C
@@ -112,12 +111,15 @@ if __name__ == "__main__":
         # If n_qubits > 20, n_step takes integer values from 1 to max_n_step.
         if n_qubits == 32:
             max_n_step = 4
-        elif n_qubits == 40:
-            max_n_step = 5
         # Generate n_features equally spaced numbers from 1 to max_n_step
         n_step_array = np.linspace(1, max_n_step, n_features)
         # Round each element to the nearest integer
         n_step_array = [round(x) for x in n_step_array]
+
+    else:  # n_qubits > 32
+        raise ValueError(
+            f"n_qubits: {n_qubits} is not supported. Please use n_qubits <= 32."
+        )
 
     print(f"n_qubits: {n_qubits}")
     print(f"C: {C}")
