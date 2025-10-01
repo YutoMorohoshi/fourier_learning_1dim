@@ -1,7 +1,6 @@
 import numpy as np
 import sys
 import os
-import json
 import pandas as pd
 
 # プロジェクトのルートディレクトリを取得
@@ -10,11 +9,6 @@ os.chdir(project_root)
 
 # パッケージのルートディレクトリをパスに追加
 sys.path.append(os.path.join(project_root, "fourier_learning"))
-
-from utils.heisenberg import (
-    get_graph,
-    HeisenbergModel,
-)
 from utils.setup_backend import setup_backend
 from utils.run_job import run_job
 from utils.get_features import get_features
@@ -34,7 +28,7 @@ if __name__ == "__main__":
         qpu_name="ibm_kobe", method="matrix_product_state"
     )
 
-    n_qubits = 12
+    n_qubits = 40
 
     C = 3
     n_samples = 55
@@ -117,29 +111,7 @@ if __name__ == "__main__":
     # progress is saved to results/fourier_feature_sim_noiseless/temp_progress.txt
     _, jobs, _ = run_job(config, backend_qpu, sim_type="noiseless")
 
-    features_df = get_features(config, jobs)
+    features_df = get_features(config, jobs, save_path=path)
 
     # Save the DataFrame
     features_df.to_json(f"{path}/features.json", orient="records", indent=4)
-
-    # Save probabilities (for reference)
-    # Convert the probability data to the correct format
-    probs_phase0_dict = {}
-    probs_phase1_dict = {}
-    probs_phase2_dict = {}
-    probs_phase3_dict = {}
-
-    for i in range(n_samples):
-        probs_phase0_dict[f"sample{i}"] = features_df.iloc[i]["probs_phase0"]
-        probs_phase1_dict[f"sample{i}"] = features_df.iloc[i]["probs_phase1"]
-        probs_phase2_dict[f"sample{i}"] = features_df.iloc[i]["probs_phase2"]
-        probs_phase3_dict[f"sample{i}"] = features_df.iloc[i]["probs_phase3"]
-
-    with open(f"{path}/probs_phase0.json", "w") as f:
-        json.dump(probs_phase0_dict, f, indent=4)
-    with open(f"{path}/probs_phase1.json", "w") as f:
-        json.dump(probs_phase1_dict, f, indent=4)
-    with open(f"{path}/probs_phase2.json", "w") as f:
-        json.dump(probs_phase2_dict, f, indent=4)
-    with open(f"{path}/probs_phase3.json", "w") as f:
-        json.dump(probs_phase3_dict, f, indent=4)

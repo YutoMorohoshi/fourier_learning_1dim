@@ -23,12 +23,13 @@ def _get_prob0(result, n_qubits):
     return prob0
 
 
-def get_features(config, jobs):
+def get_features(config, jobs, save_path=None):
     """
     Post-process the results of the quantum circuits and extract the features.
     Args:
         config: A dictionary containing the configuration parameters.
         jobs: A list of job objects for the simulator.
+        save_path: Optional path to save probability data. If provided, saves probs_phase*.json files.
     Returns:
         df: A DataFrame containing the extracted features.
     """
@@ -99,10 +100,15 @@ def get_features(config, jobs):
     # Convert to a DataFrame
     df = pd.DataFrame(data, columns=columns)
 
-    # Add probability data for each sample
-    df["probs_phase0"] = [probs_phase0[f"sample{i}"] for i in range(n_samples)]
-    df["probs_phase1"] = [probs_phase1[f"sample{i}"] for i in range(n_samples)]
-    df["probs_phase2"] = [probs_phase2[f"sample{i}"] for i in range(n_samples)]
-    df["probs_phase3"] = [probs_phase3[f"sample{i}"] for i in range(n_samples)]
+    # Save probability data if save_path is provided
+    if save_path is not None:
+        with open(f"{save_path}/probs_phase0.json", "w", encoding="utf-8") as f:
+            json.dump(probs_phase0, f, indent=4)
+        with open(f"{save_path}/probs_phase1.json", "w", encoding="utf-8") as f:
+            json.dump(probs_phase1, f, indent=4)
+        with open(f"{save_path}/probs_phase2.json", "w", encoding="utf-8") as f:
+            json.dump(probs_phase2, f, indent=4)
+        with open(f"{save_path}/probs_phase3.json", "w", encoding="utf-8") as f:
+            json.dump(probs_phase3, f, indent=4)
 
     return df
