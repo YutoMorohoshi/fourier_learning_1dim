@@ -2,10 +2,7 @@ import numpy as np
 import sys
 import os
 import json
-import time
 import pandas as pd
-from multiprocessing import Pool, cpu_count
-from functools import partial
 
 # プロジェクトのルートディレクトリを取得
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
