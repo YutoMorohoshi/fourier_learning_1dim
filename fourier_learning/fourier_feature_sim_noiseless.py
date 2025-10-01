@@ -37,7 +37,7 @@ if __name__ == "__main__":
         qpu_name="ibm_kobe", method="matrix_product_state"
     )
 
-    n_qubits = 32
+    n_qubits = 12
 
     C = 3
     n_samples = 55
@@ -126,11 +126,23 @@ if __name__ == "__main__":
     features_df.to_json(f"{path}/features.json", orient="records", indent=4)
 
     # Save probabilities (for reference)
+    # Convert the probability data to the correct format
+    probs_phase0_dict = {}
+    probs_phase1_dict = {}
+    probs_phase2_dict = {}
+    probs_phase3_dict = {}
+
+    for i in range(n_samples):
+        probs_phase0_dict[f"sample{i}"] = features_df.iloc[i]["probs_phase0"]
+        probs_phase1_dict[f"sample{i}"] = features_df.iloc[i]["probs_phase1"]
+        probs_phase2_dict[f"sample{i}"] = features_df.iloc[i]["probs_phase2"]
+        probs_phase3_dict[f"sample{i}"] = features_df.iloc[i]["probs_phase3"]
+
     with open(f"{path}/probs_phase0.json", "w") as f:
-        json.dump(features_df["probs_phase0"].to_dict(), f, indent=4)
+        json.dump(probs_phase0_dict, f, indent=4)
     with open(f"{path}/probs_phase1.json", "w") as f:
-        json.dump(features_df["probs_phase1"].to_dict(), f, indent=4)
+        json.dump(probs_phase1_dict, f, indent=4)
     with open(f"{path}/probs_phase2.json", "w") as f:
-        json.dump(features_df["probs_phase2"].to_dict(), f, indent=4)
+        json.dump(probs_phase2_dict, f, indent=4)
     with open(f"{path}/probs_phase3.json", "w") as f:
-        json.dump(features_df["probs_phase3"].to_dict(), f, indent=4)
+        json.dump(probs_phase3_dict, f, indent=4)

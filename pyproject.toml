@@ -7,7 +7,7 @@ requires-python = ">=3.12"
 dependencies = [
     "matplotlib>=3.10.6",
     "networkx>=3.5",
-    "numpy>=2.3.3",
+    "numpy<2.0",
     "pandas>=2.3.2",
     "physics-tenpy>=1.0.6",
     "pycaret>=2.0.0,<2.2.0",

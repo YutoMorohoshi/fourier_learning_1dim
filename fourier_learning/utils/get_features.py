@@ -98,8 +98,11 @@ def get_features(config, jobs):
 
     # Convert to a DataFrame
     df = pd.DataFrame(data, columns=columns)
-    df["probs_phase0"] = probs_phase0
-    df["probs_phase1"] = probs_phase1
-    df["probs_phase2"] = probs_phase2
-    df["probs_phase3"] = probs_phase3
+
+    # Add probability data for each sample
+    df["probs_phase0"] = [probs_phase0[f"sample{i}"] for i in range(n_samples)]
+    df["probs_phase1"] = [probs_phase1[f"sample{i}"] for i in range(n_samples)]
+    df["probs_phase2"] = [probs_phase2[f"sample{i}"] for i in range(n_samples)]
+    df["probs_phase3"] = [probs_phase3[f"sample{i}"] for i in range(n_samples)]
+
     return df

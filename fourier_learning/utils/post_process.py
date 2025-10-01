@@ -27,10 +27,31 @@ def extract_probs(probs_dict, probs_dict_qpu):
     Returns:
         A list of probabilities extracted from the dictionaries.
     """
+    import math
+
     probs_extracted = []
 
     for sample_id, probs in probs_dict.items():
+        # Handle different key formats: "sample0" vs "0"
         if sample_id in probs_dict_qpu.keys():
-            probs_extracted.append(probs.values())
+            # Check if probs is a dictionary with valid values
+            if isinstance(probs, dict):
+                valid_probs = [
+                    v
+                    for v in probs.values()
+                    if not (isinstance(v, float) and math.isnan(v))
+                ]
+                if valid_probs:
+                    probs_extracted.append(valid_probs)
+        elif sample_id.isdigit() and f"sample{sample_id}" in probs_dict_qpu.keys():
+            # Check if probs is a dictionary with valid values
+            if isinstance(probs, dict):
+                valid_probs = [
+                    v
+                    for v in probs.values()
+                    if not (isinstance(v, float) and math.isnan(v))
+                ]
+                if valid_probs:
+                    probs_extracted.append(valid_probs)
 
     return list(itertools.chain.from_iterable(probs_extracted))
