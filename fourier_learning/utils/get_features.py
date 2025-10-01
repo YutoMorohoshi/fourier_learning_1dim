@@ -43,14 +43,7 @@ def get_features(config, jobs, save_path=None):
     n_samples = config["n_samples"]
     n_features = config["n_features"]
     times = config["times"]
-    backend = config["backend"]
     all_expected_values = config["all_expected_values"]
-
-    # Whether the backend is a simulator or not
-    is_sim = True if "aer_simulator" in backend.name else False
-
-    # Whether the backend is noisy simulator or not
-    is_sim_noisy = True if backend.options.noise_model else False
 
     for i in range(n_samples):
         print(f"Post-processing sample {i}/{n_samples}")

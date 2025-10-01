@@ -17,8 +17,7 @@ from utils.heisenberg import (
     get_graph,
     HeisenbergModel,
 )
-from utils.setup_backend import setup_backend
-from utils.parameters import CircuitParameters
+from utils.get_config import get_config
 
 import warnings
 
@@ -68,61 +67,18 @@ def compute_fourier_feature_for_time(args):
 
 
 if __name__ == "__main__":
-    # パラメータクラスのインスタンスを作成
-    circuit_params = CircuitParameters(C=3, n_samples=55, n_shots=1000)
+    n_qubits = 12
 
-    # density matrix simulator
-    backend_qpu, backend_dm_noiseless, backend_dm_noisy = setup_backend(
-        qpu_name=circuit_params.backend, method="density_matrix"
-    )
+    # Get configuration using the common function
+    config = get_config(n_qubits)
 
-    n_qubits = 12  # User-specified
-
-    C = circuit_params.C
-    n_samples = circuit_params.n_samples
-    n_shots = circuit_params.n_shots
-    threshold = 0.6
-
-    if n_qubits == 12:
-        df_n_step = pd.read_json(
-            f"results/trotter_step/12Q/threshold{threshold:.2f}/optimal_n_step.json",
-            orient="records",
-        )
-        n_features = len(df_n_step)
-        times = df_n_step["t"].values
-        n_step_array = df_n_step["n_step"].values
-    elif n_qubits == 32:
-        n_features = circuit_params.n_features
-        times = np.linspace(0, np.pi / C * (n_features - 1), n_features)
-        n_step_array = np.linspace(1, circuit_params.max_n_step, n_features)
-        n_step_array = [round(x) for x in n_step_array]
-    elif n_qubits == 40:
-        n_features = circuit_params.n_features
-        times = np.linspace(0, np.pi / C * (n_features - 1), n_features)
-        n_step_array = np.linspace(1, circuit_params.max_n_step, n_features)
-        n_step_array = [round(x) for x in n_step_array]
-    else:
-        raise ValueError(
-            f"n_qubits: {n_qubits} is not supported. Please use n_qubits 12, 32, or 40."
-        )
-
-    print(f"n_qubits: {n_qubits}")
-    print(f"C: {C}")
-    print(f"threshold: {threshold}")
-    print(f"n_samples: {n_samples}")
-    print(f"n_shots: {n_shots}")
-    print(f"n_features: {n_features}")
-    print(f"times: {times}")
-    print(f"n_step_array: {n_step_array}")
-
-    # Load dataset (orient="records")
-    df_dataset = pd.read_json(
-        f"results/dataset/{n_qubits}Q/dataset.json",
-        orient="records",
-    )
-    all_Js = df_dataset["Js"].values
-    all_expected_values = df_dataset["expected_value"].values
-    n_samples = len(all_Js)
+    # Extract values from config
+    n_samples = config["n_samples"]
+    n_features = config["n_features"]
+    times = config["times"]
+    all_Js = config["all_Js"]
+    all_expected_values = config["all_expected_values"]
+    # display(df_dataset)
 
     data = []
     probs_phase0_exact = {}
@@ -172,7 +128,7 @@ if __name__ == "__main__":
             (k, times[k], heisenberg, n_qubits, lambda_ref) for k in range(n_features)
         ]
 
-        # 利用可能なCPUコア数を取得
+        # 利用可能なCPUコア数を取得（最大8コアに制限）
         n_processes = min(cpu_count(), 8)
         print(f"Using {n_processes} processes for parallel computation")
 
@@ -229,20 +185,21 @@ if __name__ == "__main__":
 
     # Convert to a DataFrame
     df_exact = pd.DataFrame(data, columns=columns)
+    # display(df_exact)
 
     # Save the features
-    results_path = f"results/fourier_feature_exact/{n_qubits}Q"
-    df_exact.to_json(f"{results_path}/features.json", orient="records", indent=4)
+    path = f"results/fourier_feature_exact/{n_qubits}Q"
+    df_exact.to_json(f"{path}/features.json", orient="records", indent=4)
 
     # Save the probabilities, for reference
-    with open(f"{results_path}/probs_phase0.json", "w", encoding="utf-8") as f:
+    with open(f"{path}/probs_phase0.json", "w", encoding="utf-8") as f:
         json.dump(probs_phase0_exact, f)
 
-    with open(f"{results_path}/probs_phase1.json", "w", encoding="utf-8") as f:
+    with open(f"{path}/probs_phase1.json", "w", encoding="utf-8") as f:
         json.dump(probs_phase1_exact, f)
 
-    with open(f"{results_path}/probs_phase2.json", "w", encoding="utf-8") as f:
+    with open(f"{path}/probs_phase2.json", "w", encoding="utf-8") as f:
         json.dump(probs_phase2_exact, f)
 
-    with open(f"{results_path}/probs_phase3.json", "w", encoding="utf-8") as f:
+    with open(f"{path}/probs_phase3.json", "w", encoding="utf-8") as f:
         json.dump(probs_phase3_exact, f)
