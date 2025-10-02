@@ -34,9 +34,8 @@ def setup_backend(
     #     overwrite=True,  # Optionally overwrite existing saved credentials with the same name.
     # )
 
-    # Create service instance.
-    service = QiskitRuntimeService()
-    # backend_qpu = service.least_busy(simulator=False, interactional=True)
+    # Load service instance.
+    service = QiskitRuntimeService(name="YutoMorohoshiOsakaU")
     backend_qpu = service.backend(qpu_name)
     print(f"Using backend QPU: {backend_qpu}\n")
 

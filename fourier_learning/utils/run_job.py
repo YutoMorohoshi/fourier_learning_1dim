@@ -2,6 +2,7 @@ from .heisenberg import (
     HeisenbergModel,
     get_graph,
 )
+from .save_circuit_info import save_circuit_info
 from qiskit import transpile
 from qiskit_ibm_runtime import SamplerV2 as Sampler, Batch
 from qiskit.visualization import plot_circuit_layout
@@ -43,11 +44,15 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
     backend = config["backend"]
 
     if sim_type == "noiseless":
-        path = f"results/fourier_feature_sim_noiseless/"
+        results_path = f"results/fourier_feature_sim_noiseless/{n_qubits}Q/"
     elif sim_type == "noisy":
-        path = f"results/fourier_feature_sim_noisy/"
+        results_path = f"results/fourier_feature_sim_noisy/{n_qubits}Q/"
     elif sim_type == "qpu":
-        path = f"results/fourier_feature_qpu/"
+        results_path = f"results/fourier_feature_qpu/{n_qubits}Q/"
+    results_path_phase0 = results_path + "phase0/"
+    results_path_phase1 = results_path + "phase1/"
+    results_path_phase2 = results_path + "phase2/"
+    results_path_phase3 = results_path + "phase3/"
 
     initial_layout_52 = [
         0,
@@ -111,11 +116,13 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
         initial_layout = initial_layout_52[:n_qubits]
 
     # create directory if it doesn't exist
-    os.makedirs(path, exist_ok=True)
-    os.makedirs(path + f"{n_qubits}Q", exist_ok=True)
+    os.makedirs(results_path_phase0, exist_ok=True)
+    os.makedirs(results_path_phase1, exist_ok=True)
+    os.makedirs(results_path_phase2, exist_ok=True)
+    os.makedirs(results_path_phase3, exist_ok=True)
 
     # initialize the file for saving progress
-    with open(path + "temp_progress.txt", "w") as f:
+    with open(results_path + "temp_progress.txt", "w") as f:
         f.write("")  # clear the file
 
     for i in range(n_samples):
@@ -123,7 +130,7 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
         sample_start = time.time()
         # show the progress and save it to a file
         progress_report = f"Preparing circuits for sample {i}/{n_samples}"
-        with open(path + "temp_progress.txt", "a") as f:
+        with open(results_path + "temp_progress.txt", "a") as f:
             f.write(progress_report + "\n")
 
         Js = all_Js[i]
@@ -181,10 +188,24 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
 
             feat_end = time.time()
             duration = feat_end - feat_start
-            with open(path + "temp_progress.txt", "a") as f:
+            with open(results_path + "temp_progress.txt", "a") as f:
                 f.write(
                     f"Sample {i}, feature {k}: generation and transpile took {duration:.2f} sec\n"
                 )
+
+            # 各フェーズの回路情報を保存
+            save_circuit_info(
+                circuit_phase0, exec_circuit_phase0, results_path_phase0, i, k
+            )
+            save_circuit_info(
+                circuit_phase1, exec_circuit_phase1, results_path_phase1, i, k
+            )
+            save_circuit_info(
+                circuit_phase2, exec_circuit_phase2, results_path_phase2, i, k
+            )
+            save_circuit_info(
+                circuit_phase3, exec_circuit_phase3, results_path_phase3, i, k
+            )
 
             # sample only the 5th feature of the 0th sample
             if i == 0 and k == 5:
@@ -193,37 +214,29 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
                     exec_circuit_phase0,
                     backend_qpu,
                     view="virtual",  # logical qubits
-                ).savefig(path + f"{n_qubits}Q/circuit_layout_virtual.pdf")
+                ).savefig(results_path_phase0 + f"circuit_layout_virtual.pdf")
                 plot_circuit_layout(
                     exec_circuit_phase0,
                     backend_qpu,
                     view="physical",  # physical qubits
-                ).savefig(path + f"{n_qubits}Q/circuit_layout_physical.pdf")
+                ).savefig(results_path_phase0 + f"circuit_layout_physical.pdf")
 
                 # save the circuit as pdf
                 circuit_phase0.draw(
                     output="mpl",
                     idle_wires=False,
                     fold=-1,
-                    filename=path + f"{n_qubits}Q/circuit.pdf",
+                    filename=results_path_phase0 + f"circuit.pdf",
                 )
                 exec_circuit_phase0.draw(
                     output="mpl",
                     idle_wires=False,
                     fold=-1,
-                    filename=path + f"{n_qubits}Q/exec_circuit.pdf",
+                    filename=results_path_phase0 + f"exec_circuit.pdf",
                 )
 
-                with open(path + "temp_progress.txt", "a") as f:
-                    f.write(f"\nCircuit example:\n")
-                    f.write(f"before transpile\n")
-                    f.write(f"circuit depth: {circuit_phase0.depth()}\n")
-                    f.write(f"count_ops: {circuit_phase0.count_ops()}\n\n")
-                    f.write(f"after transpile\n")
-                    f.write(f"circuit depth: {exec_circuit_phase0.depth()}\n")
-                    f.write(f"count_ops: {exec_circuit_phase0.count_ops()}\n\n")
         sample_end = time.time()
-        with open(path + "temp_progress.txt", "a") as f:
+        with open(results_path + "temp_progress.txt", "a") as f:
             f.write(
                 f"Sample {i}: total circuit generation and transpile time {sample_end - sample_start:.2f} sec\n"
             )
@@ -264,7 +277,7 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
 
             end = time.time()
             elapsed_time = end - start
-            with open(path + "temp_progress.txt", "a") as f:
+            with open(results_path + "temp_progress.txt", "a") as f:
                 f.write(
                     f"Submitted circuits to backend for sample {i}/{n_samples} in {elapsed_time:.2f} sec\n"
                 )

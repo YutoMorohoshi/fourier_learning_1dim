@@ -2,6 +2,7 @@ import numpy as np
 import pandas as pd
 import json
 import warnings
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 warnings.filterwarnings("ignore")
 
@@ -23,6 +24,59 @@ def _get_prob0(result, n_qubits):
     return prob0
 
 
+def _process_sample(i, config, jobs):
+    """
+    Process a single sample to extract features and probabilities.
+    Args:
+        i: Sample index
+        config: Configuration dictionary
+        jobs: List of job objects
+    Returns:
+        tuple: (sample_data, probs_phase0, probs_phase1, probs_phase2, probs_phase3)
+    """
+    n_qubits = config["n_qubits"]
+    n_features = config["n_features"]
+    times = config["times"]
+    all_expected_values = config["all_expected_values"]
+
+    features = []
+    probs_phase0 = {}
+    probs_phase1 = {}
+    probs_phase2 = {}
+    probs_phase3 = {}
+
+    lambda_ref = np.sum(config["all_Js"][i])
+
+    for k in range(n_features):
+        # Get results of each phase in a batch
+        results_phase0 = jobs[i].result()[:n_features]
+        results_phase1 = jobs[i].result()[n_features : 2 * n_features]
+        results_phase2 = jobs[i].result()[2 * n_features : 3 * n_features]
+        results_phase3 = jobs[i].result()[3 * n_features :]
+
+        prob_phase0 = _get_prob0(results_phase0[k], n_qubits)
+        prob_phase1 = _get_prob0(results_phase1[k], n_qubits)
+        prob_phase2 = _get_prob0(results_phase2[k], n_qubits)
+        prob_phase3 = _get_prob0(results_phase3[k], n_qubits)
+
+        probs_phase0[f"f_{k}"] = prob_phase0
+        probs_phase1[f"f_{k}"] = prob_phase1
+        probs_phase2[f"f_{k}"] = prob_phase2
+        probs_phase3[f"f_{k}"] = prob_phase3
+
+        inner_product = np.exp(-1j * lambda_ref * times[k]) * (
+            (prob_phase0 - prob_phase1) + 1j * (prob_phase2 - prob_phase3)
+        )
+
+        features.append(inner_product.real)
+        if k != 0:
+            features.append(inner_product.imag)
+
+    sample_data = [i, *features, all_expected_values[i]]
+
+    return sample_data, probs_phase0, probs_phase1, probs_phase2, probs_phase3
+
+
 def get_features(config, jobs, save_path=None):
     """
     Post-process the results of the quantum circuits and extract the features.
@@ -33,53 +87,50 @@ def get_features(config, jobs, save_path=None):
     Returns:
         df: A DataFrame containing the extracted features.
     """
-    data = []
+    n_samples = config["n_samples"]
+    n_features = config["n_features"]
+
+    # Initialize data structures
+    data = [None] * n_samples  # Pre-allocate list to maintain order
     probs_phase0 = {}
     probs_phase1 = {}
     probs_phase2 = {}
     probs_phase3 = {}
 
-    n_qubits = config["n_qubits"]
-    n_samples = config["n_samples"]
-    n_features = config["n_features"]
-    times = config["times"]
-    all_expected_values = config["all_expected_values"]
+    # Process samples in parallel
+    with ThreadPoolExecutor(max_workers=None) as executor:
+        # Submit all tasks
+        future_to_index = {
+            executor.submit(_process_sample, i, config, jobs): i
+            for i in range(n_samples)
+        }
 
-    for i in range(n_samples):
-        print(f"Post-processing sample {i}/{n_samples}")
-        features = []
-        probs_phase0[f"sample{i}"] = {}
-        probs_phase1[f"sample{i}"] = {}
-        probs_phase2[f"sample{i}"] = {}
-        probs_phase3[f"sample{i}"] = {}
+        # Collect results as they complete
+        for future in as_completed(future_to_index):
+            i = future_to_index[future]
+            try:
+                (
+                    sample_data,
+                    sample_probs_phase0,
+                    sample_probs_phase1,
+                    sample_probs_phase2,
+                    sample_probs_phase3,
+                ) = future.result()
 
-        lambda_ref = np.sum(config["all_Js"][i])
+                # Store data in correct order
+                data[i] = sample_data
 
-        for k in range(n_features):
-            # Get results of each phase in a batch
-            results_phase0 = jobs[i].result()[:n_features]
-            results_phase1 = jobs[i].result()[n_features : 2 * n_features]
-            results_phase2 = jobs[i].result()[2 * n_features : 3 * n_features]
-            results_phase3 = jobs[i].result()[3 * n_features :]
+                # Store probabilities with sample prefix
+                probs_phase0[f"sample{i}"] = sample_probs_phase0
+                probs_phase1[f"sample{i}"] = sample_probs_phase1
+                probs_phase2[f"sample{i}"] = sample_probs_phase2
+                probs_phase3[f"sample{i}"] = sample_probs_phase3
 
-            prob_phase0 = _get_prob0(results_phase0[k], n_qubits)
-            prob_phase1 = _get_prob0(results_phase1[k], n_qubits)
-            prob_phase2 = _get_prob0(results_phase2[k], n_qubits)
-            prob_phase3 = _get_prob0(results_phase3[k], n_qubits)
+                print(f"Post-processing sample {i}/{n_samples} completed")
 
-            probs_phase0[f"sample{i}"][f"f_{k}"] = prob_phase0
-            probs_phase1[f"sample{i}"][f"f_{k}"] = prob_phase1
-            probs_phase2[f"sample{i}"][f"f_{k}"] = prob_phase2
-            probs_phase3[f"sample{i}"][f"f_{k}"] = prob_phase3
-
-            inner_product = np.exp(-1j * lambda_ref * times[k]) * (
-                (prob_phase0 - prob_phase1) + 1j * (prob_phase2 - prob_phase3)
-            )
-
-            features.append(inner_product.real)
-            if k != 0:
-                features.append(inner_product.imag)
-        data.append([i, *features, all_expected_values[i]])
+            except Exception as exc:
+                print(f"Sample {i} generated an exception: {exc}")
+                raise exc
 
     # Create column names for the DataFrame
     columns = []

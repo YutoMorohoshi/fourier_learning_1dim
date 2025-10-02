@@ -5,6 +5,7 @@ import json
 import time
 import pandas as pd
 from multiprocessing import Pool, cpu_count
+import argparse
 
 # プロジェクトのルートディレクトリを取得
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -67,7 +68,10 @@ def compute_fourier_feature_for_time(args):
 
 
 if __name__ == "__main__":
-    n_qubits = 12
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--n_qubits", type=int, default=12, required=True)
+    args = parser.parse_args()
+    n_qubits = args.n_qubits
 
     # Get configuration using the common function
     config = get_config(n_qubits)

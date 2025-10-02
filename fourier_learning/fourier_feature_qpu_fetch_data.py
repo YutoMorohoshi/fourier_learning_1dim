@@ -1,6 +1,7 @@
 import sys
 import os
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from qiskit_ibm_runtime import QiskitRuntimeService
 
 # プロジェクトのルートディレクトリを取得
@@ -27,10 +28,17 @@ if __name__ == "__main__":
     # matrix product state simulator
     backend_qpu, _, _ = setup_backend(qpu_name="ibm_kobe")
 
-    service = QiskitRuntimeService(
-        token="your_token",
-        instance="your_instance",
-    )
+    # Save the account (for first time)
+    # QiskitRuntimeService.save_account(
+    #     token="your_token",
+    #     instance="your_instance",
+    #     name="YutoMorohoshiOsakaU",
+    #     set_as_default=False,
+    #     overwrite=True,
+    # )
+
+    # Load the account
+    service = QiskitRuntimeService(name="YutoMorohoshiOsakaU")
 
     # Load the job ids
     job_ids_path = f"results/fourier_feature_qpu/{n_qubits}Q/job_ids.json"
