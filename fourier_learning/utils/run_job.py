@@ -4,8 +4,10 @@ from .heisenberg import (
 )
 from .save_circuit_info import save_circuit_info
 from qiskit import transpile
-from qiskit_ibm_runtime import SamplerV2 as Sampler, Batch
+from qiskit.transpiler.passes import RemoveBarriers
+from qiskit_ibm_runtime import EstimatorV2 as Estimator, Batch
 from qiskit.visualization import plot_circuit_layout
+from qiskit.quantum_info import SparseObservable, SparsePauliOp
 import warnings
 import time
 import os
@@ -25,14 +27,6 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
         jobs: A list of job objects for the simulator.
         job_ids: A list of job ids for the QPU.
     """
-    circuits_phase0 = {}
-    circuits_phase1 = {}
-    circuits_phase2 = {}
-    circuits_phase3 = {}
-    exec_circuits_phase0 = {}
-    exec_circuits_phase1 = {}
-    exec_circuits_phase2 = {}
-    exec_circuits_phase3 = {}
 
     n_qubits = config["n_qubits"]
     n_samples = config["n_samples"]
@@ -42,6 +36,23 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
     all_Js = config["all_Js"]
     n_step_array = config["n_step_array"]
     backend = config["backend"]
+
+    circuits_phase0 = {}
+    circuits_phase1 = {}
+    circuits_phase2 = {}
+    circuits_phase3 = {}
+    exec_circuits_phase0 = {}
+    exec_circuits_phase1 = {}
+    exec_circuits_phase2 = {}
+    exec_circuits_phase3 = {}
+    exec_observable_phase0 = {}
+    exec_observable_phase1 = {}
+    exec_observable_phase2 = {}
+    exec_observable_phase3 = {}
+
+    # Projector observable
+    observable = SparseObservable.from_label("0" * n_qubits)
+    observable = SparsePauliOp.from_sparse_observable(observable)
 
     if sim_type == "noiseless":
         results_path = f"results/fourier_feature_sim_noiseless/{n_qubits}Q/"
@@ -146,6 +157,10 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
         exec_circuits_phase1[f"sample{i}"] = {}
         exec_circuits_phase2[f"sample{i}"] = {}
         exec_circuits_phase3[f"sample{i}"] = {}
+        exec_observable_phase0[f"sample{i}"] = {}
+        exec_observable_phase1[f"sample{i}"] = {}
+        exec_observable_phase2[f"sample{i}"] = {}
+        exec_observable_phase3[f"sample{i}"] = {}
 
         # measure the time for generating and transpiling circuits
         for k in range(n_features):
@@ -157,26 +172,40 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
             circuit_phase2 = heisenberg.get_circuit(times[k], n_step, phase=2)
             circuit_phase3 = heisenberg.get_circuit(times[k], n_step, phase=3)
 
+            # Transpile circuits
             exec_circuit_phase0 = transpile(
-                circuit_phase0,
+                RemoveBarriers()(circuit_phase0),
                 backend_qpu,
                 initial_layout=initial_layout,
             )
             exec_circuit_phase1 = transpile(
-                circuit_phase1,
+                RemoveBarriers()(circuit_phase1),
                 backend_qpu,
                 initial_layout=initial_layout,
             )
             exec_circuit_phase2 = transpile(
-                circuit_phase2,
+                RemoveBarriers()(circuit_phase2),
                 backend_qpu,
                 initial_layout=initial_layout,
             )
             exec_circuit_phase3 = transpile(
-                circuit_phase3,
+                RemoveBarriers()(circuit_phase3),
                 backend_qpu,
                 initial_layout=initial_layout,
             )
+            exec_observable_phase0[f"sample{i}"][f"f_{k}"] = observable.apply_layout(
+                exec_circuit_phase0.layout
+            )
+            exec_observable_phase1[f"sample{i}"][f"f_{k}"] = observable.apply_layout(
+                exec_circuit_phase1.layout
+            )
+            exec_observable_phase2[f"sample{i}"][f"f_{k}"] = observable.apply_layout(
+                exec_circuit_phase2.layout
+            )
+            exec_observable_phase3[f"sample{i}"][f"f_{k}"] = observable.apply_layout(
+                exec_circuit_phase3.layout
+            )
+
             circuits_phase0[f"sample{i}"][f"f_{k}"] = circuit_phase0
             circuits_phase1[f"sample{i}"][f"f_{k}"] = circuit_phase1
             circuits_phase2[f"sample{i}"][f"f_{k}"] = circuit_phase2
@@ -247,13 +276,14 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
     jobs = (
         []
     )  # For AerSimulator. we can't use job ids with AerSimulator. Instead, we store the jobs in a list.
-
     with Batch(backend=backend) as batch:
-        sampler = Sampler(mode=batch)
+        estimator = Estimator(mode=batch)
+        estimator.options.default_shots = n_shots
 
         for i in range(n_samples):
             start = time.time()
             exec_circuits_per_sample = []
+            exec_observable_per_sample = []
             exec_circuits_per_sample += [
                 exec_circuits_phase0[f"sample{i}"][f"f_{k}"] for k in range(n_features)
             ]
@@ -266,9 +296,31 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
             exec_circuits_per_sample += [
                 exec_circuits_phase3[f"sample{i}"][f"f_{k}"] for k in range(n_features)
             ]
+            exec_observable_per_sample = [
+                exec_observable_phase0[f"sample{i}"][f"f_{k}"]
+                for k in range(n_features)
+            ]
+            exec_observable_per_sample += [
+                exec_observable_phase1[f"sample{i}"][f"f_{k}"]
+                for k in range(n_features)
+            ]
+            exec_observable_per_sample += [
+                exec_observable_phase2[f"sample{i}"][f"f_{k}"]
+                for k in range(n_features)
+            ]
+            exec_observable_per_sample += [
+                exec_observable_phase3[f"sample{i}"][f"f_{k}"]
+                for k in range(n_features)
+            ]
+            # EstimatorV2では、回路と観測可能量のペアを個別に作成
+            pubs = []
+            for circuit, observable in zip(
+                exec_circuits_per_sample, exec_observable_per_sample
+            ):
+                pubs.append((circuit, observable))
 
             # Run the circuits
-            job = sampler.run(exec_circuits_per_sample, shots=n_shots)
+            job = estimator.run(pubs)
 
             if "simulator" in backend.name:  # AerSimulator
                 jobs.append(job)

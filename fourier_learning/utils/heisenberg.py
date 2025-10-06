@@ -269,17 +269,17 @@ class HeisenbergModel:
 
         # Create GHZ state
         qc.compose(self.get_ghz_circuit(phase=0), inplace=True)
-        # qc.barrier()
+        qc.barrier()
 
         # Apply time-evolution
         qc.compose(self.get_trotter_circuit(t, n_step), inplace=True)
-        # qc.barrier()
+        qc.barrier()
 
         # Uncompute GHZ state
         qc.compose(self.get_ghz_circuit(phase=phase).inverse(), inplace=True)
-        # qc.barrier()
+        qc.barrier()
 
         # Measure
-        qc.measure_all()
+        # qc.measure_all()
 
         return qc
