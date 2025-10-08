@@ -1,7 +1,6 @@
 import sys
 import os
 import argparse
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from qiskit_ibm_runtime import QiskitRuntimeService
 
 # プロジェクトのルートディレクトリを取得

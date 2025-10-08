@@ -263,7 +263,7 @@
         ],
         "expected_value":1.5564400685,
         "expected_value_diag":1.5564412589,
-        "diff":0.0000011904
+        "diff":0.0000011905
     },
     {
         "sample":14,

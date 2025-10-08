@@ -1,7 +1,4 @@
-from .heisenberg import (
-    HeisenbergModel,
-    get_graph,
-)
+from .hamil.hamil import HeisenbergModel
 from .save_circuit_info import save_circuit_info
 from qiskit import transpile
 from qiskit_ibm_runtime import SamplerV2 as Sampler, Batch
