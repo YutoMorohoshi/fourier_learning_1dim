@@ -1,7 +1,8 @@
-from .heisenberg import (
-    HeisenbergModel,
-    get_graph,
-)
+from .hamil.hamil import HeisenbergModel
+from .hamil import get_1dim_graph
+from .circuit.get_circuit import get_circuit
+
+# from .hamil.hamil import get_2dim_graph
 from .save_circuit_info import save_circuit_info
 from qiskit import transpile
 from qiskit_ibm_runtime import SamplerV2 as Sampler, Batch
@@ -13,12 +14,14 @@ import os
 warnings.filterwarnings("ignore")
 
 
-def run_job(config, backend_qpu, sim_type="noiseless"):
+def run_job(config, backend_qpu, backend, dim, sim_type="noiseless"):
     """
     Run the job on the backend and return the job ids.
     Args:
         config: A dictionary containing the configuration parameters.
         backend_qpu: The backend to run the job on.
+        backend: The backend to run the job on.
+        dim: The dimension of the system.
         sim_type: The type of simulation (noiseless, noisy, or qpu).
     Returns:
         batch: The batch object for the job.
@@ -41,14 +44,13 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
     times = config["times"]
     all_Js = config["all_Js"]
     n_step_array = config["n_step_array"]
-    backend = config["backend"]
 
     if sim_type == "noiseless":
-        results_path = f"results/fourier_feature_sim_noiseless/{n_qubits}Q/"
+        results_path = f"results/fourier_feature_sim_noiseless/{n_qubits}Q/{dim}dim/"
     elif sim_type == "noisy":
-        results_path = f"results/fourier_feature_sim_noisy/{n_qubits}Q/"
+        results_path = f"results/fourier_feature_sim_noisy/{n_qubits}Q/{dim}dim/"
     elif sim_type == "qpu":
-        results_path = f"results/fourier_feature_qpu/{n_qubits}Q/"
+        results_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dim}dim/"
     results_path_phase0 = results_path + "phase0/"
     results_path_phase1 = results_path + "phase1/"
     results_path_phase2 = results_path + "phase2/"
@@ -134,9 +136,15 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
             f.write(progress_report + "\n")
 
         Js = all_Js[i]
-        G = get_graph(n_qubits, Js)
+        if dim == 1:
+            G = get_1dim_graph(n_qubits, Js)
+        elif dim == 2:
+            # G = get_2dim_graph(n_qubits, Js)
+            raise NotImplementedError("2D simulation is not implemented yet.")
+        else:
+            raise ValueError(f"Dimension {dim} is not supported")
 
-        heisenberg = HeisenbergModel(n_qubits, G)
+        # heisenberg = HeisenbergModel(n_qubits=n_qubits, Js=Js, dim=dim)
 
         circuits_phase0[f"sample{i}"] = {}
         circuits_phase1[f"sample{i}"] = {}
@@ -152,10 +160,18 @@ def run_job(config, backend_qpu, sim_type="noiseless"):
             feat_start = time.time()
             # Compute the Fourier features for different times
             n_step = n_step_array[k]
-            circuit_phase0 = heisenberg.get_circuit(times[k], n_step, phase=0)
-            circuit_phase1 = heisenberg.get_circuit(times[k], n_step, phase=1)
-            circuit_phase2 = heisenberg.get_circuit(times[k], n_step, phase=2)
-            circuit_phase3 = heisenberg.get_circuit(times[k], n_step, phase=3)
+            circuit_phase0 = get_circuit(
+                n_qubits, times[k], n_step, phase=0, G=G, dim=dim, Js=Js
+            )
+            circuit_phase1 = get_circuit(
+                n_qubits, times[k], n_step, phase=1, G=G, dim=dim, Js=Js
+            )
+            circuit_phase2 = get_circuit(
+                n_qubits, times[k], n_step, phase=2, G=G, dim=dim, Js=Js
+            )
+            circuit_phase3 = get_circuit(
+                n_qubits, times[k], n_step, phase=3, G=G, dim=dim, Js=Js
+            )
 
             exec_circuit_phase0 = transpile(
                 circuit_phase0,

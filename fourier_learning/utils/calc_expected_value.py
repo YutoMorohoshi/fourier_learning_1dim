@@ -2,17 +2,11 @@ import numpy as np
 import scipy
 import time
 from qiskit.quantum_info.operators import Operator
-from qiskit.quantum_info import SparsePauliOp, Statevector
+from qiskit.quantum_info import Statevector
 from tenpy.models.spins import SpinChain
 from tenpy.networks.mps import MPS
 from tenpy.algorithms import tebd
-from .heisenberg import (
-    HeisenbergModel,
-    get_graph,
-)
-
-import time
-import numpy as np
+from .hamil.hamil import HeisenbergModel
 
 
 def imag_tebd(model_params, L, beta):
@@ -47,7 +41,7 @@ def imag_tebd(model_params, L, beta):
     return eng.psi.overlap(eng.psi)
 
 
-def full_diag(n_qubits, Js, beta):
+def full_diag(n_qubits, Js, dim, beta):
     # prepare the initial state
     # |psi> = |0011...1100> (center qubits are 1 and the rest are 0)
     index = ["0"] * (n_qubits // 4) + ["1"] * (n_qubits // 2) + ["0"] * (n_qubits // 4)
@@ -55,9 +49,8 @@ def full_diag(n_qubits, Js, beta):
     psi = Statevector.from_label(index)
 
     # prepare the Hamiltonian
-    G = get_graph(n_qubits, Js)
-    heisenberg = HeisenbergModel(n_qubits, G)
-    H = heisenberg.H
+    heisenberg = HeisenbergModel(n_qubits=n_qubits, Js=Js, dim=dim)
+    H = heisenberg.hamil.to_matrix()
 
     # state is big endian, so we need to reverse the qubits of the Hamiltonian
     H = Operator(H).reverse_qargs().to_matrix()
@@ -76,7 +69,7 @@ def full_diag(n_qubits, Js, beta):
     return expected_value
 
 
-def calculate_expected_value(L, Js):
+def calculate_expected_value(L, Js, dim):
     """
     L: int
         The number of sites
@@ -107,7 +100,7 @@ def calculate_expected_value(L, Js):
     expected_value_tebd = imag_tebd(model_params, L, beta)
 
     if L <= L_diag_upper_bound:
-        expected_value_diag = full_diag(n_qubits=L, Js=Js, beta=beta)
+        expected_value_diag = full_diag(n_qubits=L, Js=Js, dim=dim, beta=beta)
         diff = abs(expected_value_tebd - expected_value_diag)
     else:
         expected_value_diag = None
