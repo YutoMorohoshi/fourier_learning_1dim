@@ -7,12 +7,18 @@ from qiskit_ibm_runtime import QiskitRuntimeService
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(project_root)
 
-# パッケージのルートディレクトリをパスに追加
-sys.path.append(os.path.join(project_root, "fourier_learning"))
-from utils.setup_backend import setup_backend
-from utils.get_config import get_config
-from utils.get_features import get_features
+# プロジェクトのルートディレクトリを取得
+project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(project_root)
 
+# パッケージのルートディレクトリをパスに追加
+sys.path.insert(0, project_root)
+
+# 相対インポートを使用
+from utils.get_config import get_config
+from utils.run_job import run_job
+from utils.get_features import get_features
+from utils.setup_backend import setup_backend
 import warnings
 
 warnings.filterwarnings("ignore")
@@ -20,8 +26,10 @@ warnings.filterwarnings("ignore")
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--n_qubits", type=int, default=12, required=True)
+    parser.add_argument("--dim", type=int, default=1, required=True)
     args = parser.parse_args()
     n_qubits = args.n_qubits
+    dim = args.dim
 
     # Use IBM Quantum backend.
     # matrix product state simulator
@@ -40,7 +48,7 @@ if __name__ == "__main__":
     service = QiskitRuntimeService(name="YutoMorohoshiOsakaU")
 
     # Load the job ids
-    job_ids_path = f"results/fourier_feature_qpu/{n_qubits}Q/job_ids.json"
+    job_ids_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dim}dim/job_ids.json"
     with open(job_ids_path, "r") as f:
         job_ids = [line.strip() for line in f.readlines()]
 
@@ -52,8 +60,8 @@ if __name__ == "__main__":
             raise ValueError(f"Job {job_id} is {job.status()}, not DONE")
         jobs.append(job)
     # Load the features
-    results_path = f"results/fourier_feature_qpu/{n_qubits}Q"
-    config = get_config(n_qubits, backend_qpu)
+    results_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dim}dim"
+    config = get_config(n_qubits, dim)
     features_df = get_features(config, jobs, save_path=results_path)
 
     # Save the DataFrame

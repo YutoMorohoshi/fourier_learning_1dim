@@ -1,7 +1,7 @@
 from qiskit import QuantumCircuit
 
 
-def get_ghz_circuit(n_qubits, phase=0, dim=1, G=None):
+def get_1dim_ghz_circuit(n_qubits, phase=0, dim=1, G=None):
     """Prepare the GHZ state on the first half of the qubits.
     phase = 0 corresponds to |0...0> + |1...1>
     phase = 1 corresponds to |0...0> - |1...1>

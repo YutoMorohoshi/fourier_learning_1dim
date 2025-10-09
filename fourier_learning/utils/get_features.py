@@ -3,6 +3,7 @@ import pandas as pd
 import json
 import warnings
 from concurrent.futures import ThreadPoolExecutor, as_completed
+import os
 
 warnings.filterwarnings("ignore")
 
@@ -92,10 +93,10 @@ def get_features(config, jobs, save_path=None):
 
     # Initialize data structures
     data = [None] * n_samples  # Pre-allocate list to maintain order
-    probs_phase0 = {}
-    probs_phase1 = {}
-    probs_phase2 = {}
-    probs_phase3 = {}
+    probs_phase0 = [None] * n_samples  # Pre-allocate list to maintain order
+    probs_phase1 = [None] * n_samples  # Pre-allocate list to maintain order
+    probs_phase2 = [None] * n_samples  # Pre-allocate list to maintain order
+    probs_phase3 = [None] * n_samples  # Pre-allocate list to maintain order
 
     # Process samples in parallel
     with ThreadPoolExecutor(max_workers=None) as executor:
@@ -120,11 +121,11 @@ def get_features(config, jobs, save_path=None):
                 # Store data in correct order
                 data[i] = sample_data
 
-                # Store probabilities with sample prefix
-                probs_phase0[f"sample{i}"] = sample_probs_phase0
-                probs_phase1[f"sample{i}"] = sample_probs_phase1
-                probs_phase2[f"sample{i}"] = sample_probs_phase2
-                probs_phase3[f"sample{i}"] = sample_probs_phase3
+                # Store probabilities in correct order
+                probs_phase0[i] = sample_probs_phase0
+                probs_phase1[i] = sample_probs_phase1
+                probs_phase2[i] = sample_probs_phase2
+                probs_phase3[i] = sample_probs_phase3
 
                 print(f"Post-processing sample {i}/{n_samples} completed")
 
@@ -146,13 +147,21 @@ def get_features(config, jobs, save_path=None):
 
     # Save probability data if save_path is provided
     if save_path is not None:
+        os.makedirs(save_path, exist_ok=True)
+
+        # Convert lists to dictionaries with sample_id keys for JSON serialization
+        probs_phase0_dict = {f"sample{i}": probs_phase0[i] for i in range(n_samples)}
+        probs_phase1_dict = {f"sample{i}": probs_phase1[i] for i in range(n_samples)}
+        probs_phase2_dict = {f"sample{i}": probs_phase2[i] for i in range(n_samples)}
+        probs_phase3_dict = {f"sample{i}": probs_phase3[i] for i in range(n_samples)}
+
         with open(f"{save_path}/probs_phase0.json", "w", encoding="utf-8") as f:
-            json.dump(probs_phase0, f, indent=4)
+            json.dump(probs_phase0_dict, f, indent=4)
         with open(f"{save_path}/probs_phase1.json", "w", encoding="utf-8") as f:
-            json.dump(probs_phase1, f, indent=4)
+            json.dump(probs_phase1_dict, f, indent=4)
         with open(f"{save_path}/probs_phase2.json", "w", encoding="utf-8") as f:
-            json.dump(probs_phase2, f, indent=4)
+            json.dump(probs_phase2_dict, f, indent=4)
         with open(f"{save_path}/probs_phase3.json", "w", encoding="utf-8") as f:
-            json.dump(probs_phase3, f, indent=4)
+            json.dump(probs_phase3_dict, f, indent=4)
 
     return df
