@@ -26,7 +26,7 @@ sys.path.insert(0, project_root)
 # 相対インポートを使用
 from utils.hamil import HeisenbergModel, get_1dim_graph, get_2dim_graph
 from utils.get_config import get_config
-from utils.circuit.get_ghz_circuit import get_ghz_circuit
+from utils.circuit.get_1dim_ghz_circuit import get_1dim_ghz_circuit
 
 import warnings
 
@@ -106,10 +106,10 @@ def exact_simulation(n_qubits, H, t, phase=0, dim=1, G=None):
     U = scipy.sparse.linalg.expm(-1j * H_matrix * t)
 
     # より効率的な方法でGHZ回路を構築
-    ghz_circuit = get_ghz_circuit(n_qubits, phase=0, dim=dim, G=G)
+    ghz_circuit = get_1dim_ghz_circuit(n_qubits, phase=0, dim=dim, G=G)
     ghz_op = Operator.from_circuit(ghz_circuit)
 
-    ghz_circuit_with_phase = get_ghz_circuit(n_qubits, phase=phase, dim=dim, G=G)
+    ghz_circuit_with_phase = get_1dim_ghz_circuit(n_qubits, phase=phase, dim=dim, G=G)
     ghz_op_with_phase = Operator.from_circuit(ghz_circuit_with_phase)
 
     # より効率的な行列乗算
@@ -142,7 +142,7 @@ def compute_fourier_feature_for_time_cached(
     initial_state = Statevector.from_label("0" * n_qubits)
 
     # GHZ回路を構築
-    ghz_circuit = get_ghz_circuit(n_qubits, phase=0, dim=dim, G=G)
+    ghz_circuit = get_1dim_ghz_circuit(n_qubits, phase=0, dim=dim, G=G)
     ghz_op = Operator.from_circuit(ghz_circuit)
 
     # 各フェーズでの計算
@@ -150,7 +150,9 @@ def compute_fourier_feature_for_time_cached(
     final_states = []
 
     for phase in phases:
-        ghz_circuit_with_phase = get_ghz_circuit(n_qubits, phase=phase, dim=dim, G=G)
+        ghz_circuit_with_phase = get_1dim_ghz_circuit(
+            n_qubits, phase=phase, dim=dim, G=G
+        )
         ghz_op_with_phase = Operator.from_circuit(ghz_circuit_with_phase)
 
         U_all = ghz_op_with_phase.adjoint().data @ U @ ghz_op.data

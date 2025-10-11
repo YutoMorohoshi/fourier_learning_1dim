@@ -36,16 +36,22 @@ import sys
 import os
 import pandas as pd
 import argparse
+import subprocess
 
-# プロジェクトのルートディレクトリに移動
+# プロジェクトのルートディレクトリを取得
+project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(project_root)
+
+# プロジェクトのルートディレクトリを取得
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(project_root)
 
 # パッケージのルートディレクトリをパスに追加
 sys.path.insert(0, project_root)
 
-# 相対インポートを使用
-from utils.calc_expected_value import calculate_expected_value
+from utils.calc_expected_value_1dim import calculate_expected_value_1dim
+from utils.calc_expected_value_2dim import calculate_expected_value_2dim
+from utils.hamil import HeisenbergModel, get_2dim_graph
 
 import warnings
 
@@ -61,40 +67,93 @@ if __name__ == "__main__":
 
     n_samples = 55
 
-    data = []
-    rng = np.random.default_rng(42)
-
-    # 結果保存用のディレクトリを作成（存在しない場合）
+    # 共通処理：結果保存用のディレクトリを作成
     results_path = f"results/dataset/{n_qubits}Q/{dim}dim"
     os.makedirs(results_path, exist_ok=True)
 
-    for i in range(n_samples):
-        print(f"Sample {i}/{n_samples}")
+    data = []
+    rng = np.random.default_rng(42)
 
-        # Generate Js using a uniform distribution from -1 to 1. Then normalize so that sum(|Js|) = 1
-        Js = rng.uniform(-1, 1, size=n_qubits - 1)
-        Js /= np.sum(np.abs(Js))
+    if dim == 2:
+        print("2次元の期待値を計算します")
 
-        expected_value_tebd, expected_value_diag, diff = calculate_expected_value(
-            n_qubits, Js, dim
-        )
-        data.append(
-            {
-                "sample": i,
-                "Js": Js,
-                "expected_value": expected_value_tebd,
-                "expected_value_diag": expected_value_diag,
-                "diff": diff,
-            }
-        )
+        tree = get_2dim_graph(n_qubits)
+        edges = tree.edge_list()
 
+        for i in range(n_samples):
+            print(f"Sample {i}/{n_samples}")
+
+            # 各サンプルでランダムな結合定数を生成
+            J_values = {}
+            for u, v in edges:
+                J = rng.uniform(0.5, 2.0)
+                J_values[(u, v)] = J
+
+            expected_value = calculate_expected_value_2dim(
+                J_values,
+                tree,
+                n_qubits=n_qubits,
+                beta=1.0,
+                dt=0.01,
+                seed=42 + i,
+            )
+
+            # J_valuesを配列に変換
+            J_list = list(J_values.values())
+
+            data.append(
+                {
+                    "sample": i,
+                    "Js": J_list,
+                    "expected_value": expected_value,
+                    "expected_value_diag": None,  # 2次元では対角化計算なし
+                    "diff": None,  # 2次元では差分計算なし
+                }
+            )
+
+            print(f"期待値: {expected_value:.6f}")
+            print(f"結合定数の統計:")
+            print(f"  平均: {np.mean(J_list):.3f}")
+            print(f"  標準偏差: {np.std(J_list):.3f}")
+            print(f"  最小値: {np.min(J_list):.3f}")
+            print(f"  最大値: {np.max(J_list):.3f}")
+    elif dim == 1:
+        # 1次元の場合は従来の処理
+        print("1次元の期待値を計算します")
+
+        for i in range(n_samples):
+            print(f"Sample {i}/{n_samples}")
+
+            # Generate Js using a uniform distribution from -1 to 1. Then normalize so that sum(|Js|) = 1
+            Js = rng.uniform(-1, 1, size=n_qubits - 1)
+            Js /= np.sum(np.abs(Js))
+
+            expected_value_tebd, expected_value_diag, diff = (
+                calculate_expected_value_1dim(HeisenbergModel(n_qubits, Js, dim))
+            )
+            data.append(
+                {
+                    "sample": i,
+                    "Js": Js,
+                    "expected_value": expected_value_tebd,
+                    "expected_value_diag": expected_value_diag,
+                    "diff": diff,
+                }
+            )
+
+    # 共通処理：データフレーム作成と保存
     df = pd.DataFrame(data)
-    print(f"diff mean: {df['diff'].mean():.3e}")
-    print(
-        "Note: The expected value is calculated by TEBD.\n"
-        "For small number of qubits, to check the accuracy,\n"
-        "the expected value is also calculated by diagonalizing the Hamiltonian."
-    )
+
+    if dim == 1:
+        print(f"diff mean: {df['diff'].mean():.3e}")
+        print(
+            "Note: The expected value is calculated by TEBD.\n"
+            "For small number of qubits, to check the accuracy,\n"
+            "the expected value is also calculated by diagonalizing the Hamiltonian."
+        )
+    else:
+        print(f"Total samples: {len(df)}")
+        print("Note: The expected value is calculated by TEBD for 2D system.")
 
     # Save as json (save each line with orient="records")
     df.to_json(
