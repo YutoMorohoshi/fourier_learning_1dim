@@ -209,7 +209,17 @@ def get_shallowest_nodes(tree, num_nodes: int) -> list:
 
 
 def get_2dim_graph(n_qubits: int):
-    # See: https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/utility-iii
+    """
+    2D Tree構造のグラフを作成する
+    See: https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/utility-iii
+
+    Args:
+        n_qubits (int): 量子ビット数
+
+    Returns:
+        rx.PyDiGraph: 2D Tree構造のグラフオブジェクト
+    """
+
     service = QiskitRuntimeService(name="YutoMorohoshiOsakaU")
     backend_qpu = service.backend("ibm_kobe")
 
@@ -308,6 +318,7 @@ def get_2dim_graph(n_qubits: int):
     Js = {
         (u, v): np.random.uniform(-1.0, 1.0) for (u, v) in tree.edge_list()
     }  # ランダム結合
+    Js /= np.sum(np.abs(list(Js.values())))  # 結合定数の合計を1になるように正規化
 
     # Graphviz DOTファイルを生成
     dot_content = "digraph G {\n"
