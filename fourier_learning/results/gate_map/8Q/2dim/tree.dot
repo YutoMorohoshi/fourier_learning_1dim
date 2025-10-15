@@ -1,0 +1,19 @@
+digraph G {
+  rankdir=TB;
+  node [shape=circle, style=filled];
+  83 [fillcolor="pink", color="black", fontcolor="black"];
+  96 [fillcolor="red", color="red", fontcolor="white"];
+  101 [fillcolor="pink", color="black", fontcolor="black"];
+  102 [fillcolor="red", color="red", fontcolor="white"];
+  103 [fillcolor="red", color="red", fontcolor="white"];
+  104 [fillcolor="red", color="red", fontcolor="white"];
+  105 [fillcolor="pink", color="black", fontcolor="black"];
+  117 [fillcolor="pink", color="black", fontcolor="black"];
+  103 -> 104;
+  103 -> 102;
+  103 -> 96;
+  104 -> 105;
+  102 -> 101;
+  96 -> 83;
+  105 -> 117;
+}

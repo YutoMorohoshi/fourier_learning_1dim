@@ -1,10 +1,11 @@
 import rustworkx as rx
-from rustworkx.visualization import graphviz_draw
-import numpy as np
 from qiskit.quantum_info import SparsePauliOp
 from qiskit_ibm_runtime import QiskitRuntimeService
 from qiskit.visualization import plot_gate_map
 import os
+import subprocess
+import json
+import numpy as np
 
 
 def get_2dim_hamil(n_qubits: int, Js, tree) -> SparsePauliOp:
@@ -108,65 +109,111 @@ def get_2dim_pauli_strings(n_qubits, tree, node_mapping):
     return strings
 
 
-def to_edges(path):  # create edges list from node paths
-    edges = []
-    prev_node = None
-    for node in path:
-        if prev_node is not None:
-            if G.has_edge(prev_node, node):
-                edges.append((prev_node, node))
-            else:
-                edges.append((node, prev_node))
-        prev_node = node
-    return edges
+# これらの関数は現在使用されていないため、コメントアウト
+# def to_edges(path):  # create edges list from node paths
+#     edges = []
+#     prev_node = None
+#     for node in path:
+#         if prev_node is not None:
+#             if G.has_edge(prev_node, node):
+#                 edges.append((prev_node, node))
+#             else:
+#                 edges.append((node, prev_node))
+#         prev_node = node
+#     return edges
 
 
-def path_fidelity(path, correct_by_duration: bool = True, readout_scale: float = None):
-    """Compute an estimate of the total fidelity of 2-qubit gates on a path.
-    If `correct_by_duration` is true, each gate fidelity is worsen by
-    scale = max_duration / duration, that is, gate_fidelity^scale.
-    If `readout_scale` > 0 is supplied, readout_fidelity^readout_scale
-    for each qubit on the path is multiplied to the total fielity.
-    The path is given in node indices form, for example, [0, 1, 2].
-    An external function `to_edges` is used to obtain edge list, for example, [(0, 1), (1, 2)].
+# def path_fidelity(path, correct_by_duration: bool = True, readout_scale: float = None):
+#     """Compute an estimate of the total fidelity of 2-qubit gates on a path.
+#     If `correct_by_duration` is true, each gate fidelity is worsen by
+#     scale = max_duration / duration, that is, gate_fidelity^scale.
+#     If `readout_scale` > 0 is supplied, readout_fidelity^readout_scale
+#     for each qubit on the path is multiplied to the total fielity.
+#     The path is given in node indices form, for example, [0, 1, 2].
+#     An external function `to_edges` is used to obtain edge list, for example, [(0, 1), (1, 2)].
+#     """
+#     path_edges = to_edges(path)
+#     max_duration = max(backend.target[twoq_gate][qs].duration for qs in path_edges)
+
+#     def gate_fidelity(qpair):
+#         duration = backend.target[twoq_gate][qpair].duration
+#         scale = max_duration / duration if correct_by_duration else 1.0
+#         # 1.25 = (d+1)/d with d = 4
+#         return max(0.25, 1 - (1.25 * backend.target[twoq_gate][qpair].error)) ** scale
+
+#     def readout_fidelity(qubit):
+#         return max(0.25, 1 - backend.target["measure"][(qubit,)].error)
+
+#     total_fidelity = np.prod(
+#         [gate_fidelity(qs) for qs in path_edges]
+#     )  # two qubits gate fidelity for each path
+#     if readout_scale:
+#         total_fidelity *= (
+#             np.prod([readout_fidelity(q) for q in path]) ** readout_scale
+#         )  # multiply readout fidelity
+#     return total_fidelity
+
+
+# def flatten(paths, cutoff=None):  # cutoff is for not making run time too large
+#     return [
+#         path
+#         for s, s_paths in paths.items()
+#         for t, st_paths in s_paths.items()
+#         for path in st_paths[:cutoff]
+#         if s < t
+#     ]
+
+
+def get_shallowest_nodes(tree, num_nodes: int) -> list:
     """
-    path_edges = to_edges(path)
-    max_duration = max(backend.target[twoq_gate][qs].duration for qs in path_edges)
+    Tree構造のノードのうち、深さが1番浅いノードから順に指定された数だけ選ぶ
 
-    def gate_fidelity(qpair):
-        duration = backend.target[twoq_gate][qpair].duration
-        scale = max_duration / duration if correct_by_duration else 1.0
-        # 1.25 = (d+1)/d with d = 4
-        return max(0.25, 1 - (1.25 * backend.target[twoq_gate][qpair].error)) ** scale
+    Args:
+        tree: Tree構造のグラフオブジェクト
+        num_nodes: 選ぶノード数
 
-    def readout_fidelity(qubit):
-        return max(0.25, 1 - backend.target["measure"][(qubit,)].error)
+    Returns:
+        list: 選ばれたノードのリスト
+    """
+    # ルートノードを見つける（入次数が0のノード）
+    root_nodes = [node for node in tree.node_indices() if tree.in_degree(node) == 0]
 
-    total_fidelity = np.prod(
-        [gate_fidelity(qs) for qs in path_edges]
-    )  # two qubits gate fidelity for each path
-    if readout_scale:
-        total_fidelity *= (
-            np.prod([readout_fidelity(q) for q in path]) ** readout_scale
-        )  # multiply readout fidelity
-    return total_fidelity
+    if not root_nodes:
+        # ルートノードが見つからない場合は、最初のノードをルートとする
+        root_nodes = [list(tree.node_indices())[0]]
+
+    # エッジリストから深さを計算
+    node_depths = {}
+
+    # ルートノードの深さを0に設定
+    for root in root_nodes:
+        node_depths[root] = 0
+
+    # エッジリストから深さを計算
+    edges = tree.edge_list()
+
+    # 深さ1のノードを設定
+    for parent, child in edges:
+        if parent in node_depths and child not in node_depths:
+            node_depths[child] = node_depths[parent] + 1
+
+    # 深さ2以上のノードを設定（複数回実行して確実に計算）
+    for _ in range(len(edges)):
+        for parent, child in edges:
+            if parent in node_depths and child not in node_depths:
+                node_depths[child] = node_depths[parent] + 1
+
+    # 深さでソートして、指定された数のノードを選ぶ
+    sorted_nodes = sorted(node_depths.items(), key=lambda x: x[1])
+    return [node for node, _ in sorted_nodes[:num_nodes]]
 
 
-def flatten(paths, cutoff=None):  # cutoff is for not making run time too large
-    return [
-        path
-        for s, s_paths in paths.items()
-        for t, st_paths in s_paths.items()
-        for path in st_paths[:cutoff]
-        if s < t
-    ]
-
-
-def get_2dim_graph(n_qubits: int) -> rx.PyDiGraph:
+def get_2dim_graph(n_qubits: int):
     # See: https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/utility-iii
     service = QiskitRuntimeService(name="YutoMorohoshiOsakaU")
     backend_qpu = service.backend("ibm_kobe")
 
+    # Threshold 以上のエラーを持つノード (量子ビット) とエッジを削除
     BAD_READOUT_ERROR_THRESHOLD = 0.1
     BAD_CZGATE_ERROR_THRESHOLD = 0.1
     bad_readout_qubits = [
@@ -212,10 +259,23 @@ def get_2dim_graph(n_qubits: int) -> rx.PyDiGraph:
     best_qubits = sorted(list(set(q for e in vis.edges for q in (e[0], e[1]))))
     # print("Best qubits:", best_qubits)
 
+    # tree構造を作成して深さを計算
+    tree = rx.PyDiGraph()
+    tree.extend_from_weighted_edge_list(vis.edges)
+    tree.remove_nodes_from(
+        [n for n in range(max(best_qubits) + 1) if n not in best_qubits]
+    )
+
+    # 深さが1番浅いノードから順にn_qubits/2個選ぶ
+    selected_nodes = get_shallowest_nodes(tree, n_qubits // 2)
+    print(f"|1> nodes (shallowest {n_qubits // 2} nodes): {selected_nodes}")
+
     qubit_color = []
     for i in range(backend_qpu.num_qubits):
         if i in bad_readout_qubits:
             qubit_color.append("#000000")  # black
+        elif i in selected_nodes:
+            qubit_color.append("#ff0000")  # red
         elif i in best_qubits:
             qubit_color.append("#ff00dd")  # pink
         else:
@@ -238,14 +298,84 @@ def get_2dim_graph(n_qubits: int) -> rx.PyDiGraph:
     tree.remove_nodes_from(
         [n for n in range(max(best_qubits) + 1) if n not in best_qubits]
     )
-    # print(tree.edge_list())
+    print(tree.edge_list())
 
-    graphviz_draw(
-        tree,
-        method="dot",
-        filename=results_path + "/tree.pdf",
-        image_type="pdf",
-    )
+    # 深さが1番浅いノードから順にn_qubits/2個選んで色をつける
+    selected_nodes = get_shallowest_nodes(tree, n_qubits // 2)
+    print(f"|1> nodes (shallowest {n_qubits // 2} nodes): {selected_nodes}")
+
+    np.random.seed(42)  # 再現性のためのシード設定
+    Js = {
+        (u, v): np.random.uniform(-1.0, 1.0) for (u, v) in tree.edge_list()
+    }  # ランダム結合
+
+    # Graphviz DOTファイルを生成
+    dot_content = "digraph G {\n"
+    dot_content += "  rankdir=TB;\n"
+    dot_content += "  node [shape=circle, style=filled];\n"
+
+    # ノードを追加
+    for node in tree.node_indices():
+        if node in selected_nodes:
+            dot_content += (
+                f'  {node} [fillcolor="red", color="red", fontcolor="white"];\n'
+            )
+        else:
+            dot_content += (
+                f'  {node} [fillcolor="pink", color="black", fontcolor="black"];\n'
+            )
+
+    # エッジを追加
+    for edge in tree.edge_list():
+        dot_content += f"  {edge[0]} -> {edge[1]};\n"
+
+    dot_content += "}\n"
+
+    # DOTファイルを保存
+    dot_file = results_path + "/tree.dot"
+    with open(dot_file, "w") as f:
+        f.write(dot_content)
+
+    # GraphvizコマンドでPDFを生成
+    try:
+        subprocess.run(
+            ["dot", "-Tpdf", "-o", results_path + "/tree.pdf", dot_file], check=True
+        )
+        print(f"Tree PDF generated: {results_path}/tree.pdf")
+    except subprocess.CalledProcessError as e:
+        print(f"Error generating PDF: {e}")
+        raise
+
+    # |1>ノード（赤のノード）とEdgeList、J（エッジの重み）をJSONとして出力
+    edge_list = list(tree.edge_list())
+    couplings = []
+
+    # エッジの重みJを取得
+    for edge in edge_list:
+        if edge in Js:
+            J = Js[edge]
+        else:
+            # エッジの順序を考慮して逆順もチェック
+            reverse_edge = (edge[1], edge[0])
+            if reverse_edge in Js:
+                J = Js[reverse_edge]
+            else:
+                J = 1.0  # デフォルト値
+
+        couplings.append({"edge": list(edge), "J": J})
+
+    output_data = {
+        "n_qubits": n_qubits,
+        "one_nodes": sorted(selected_nodes),
+        "couplings": couplings,
+    }
+
+    # JSONファイルを保存
+    json_file = results_path + "/tree_info.json"
+    with open(json_file, "w") as f:
+        json.dump(output_data, f, indent=2)
+    print(f"Tree info JSON saved: {json_file}")
+
     return tree
 
 
