@@ -318,7 +318,9 @@ def get_2dim_graph(n_qubits: int):
     Js = {
         (u, v): np.random.uniform(-1.0, 1.0) for (u, v) in tree.edge_list()
     }  # ランダム結合
-    Js /= np.sum(np.abs(list(Js.values())))  # 結合定数の合計を1になるように正規化
+    # 結合定数の合計を1になるように正規化
+    total_abs = np.sum(np.abs(list(Js.values())))
+    Js = {edge: J / total_abs for edge, J in Js.items()}
 
     # Graphviz DOTファイルを生成
     dot_content = "digraph G {\n"
