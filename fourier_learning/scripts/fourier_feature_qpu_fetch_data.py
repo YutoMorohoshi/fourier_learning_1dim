@@ -26,10 +26,11 @@ warnings.filterwarnings("ignore")
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--n_qubits", type=int, default=12, required=True)
-    parser.add_argument("--dim", type=int, default=1, required=True)
     args = parser.parse_args()
     n_qubits = args.n_qubits
-    dim = args.dim
+
+    # Change this to the date and time of the features you want to fetch.
+    dt_now = "2025-11-22T00:30:52.200479"
 
     # Use IBM Quantum backend.
     # matrix product state simulator
@@ -48,7 +49,7 @@ if __name__ == "__main__":
     service = QiskitRuntimeService(name="YutoMorohoshiOsakaU")
 
     # Load the job ids
-    job_ids_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dim}dim/job_ids.json"
+    job_ids_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dt_now}/job_ids.txt"
     with open(job_ids_path, "r") as f:
         job_ids = [line.strip() for line in f.readlines()]
 
@@ -60,8 +61,8 @@ if __name__ == "__main__":
             raise ValueError(f"Job {job_id} is {job.status()}, not DONE")
         jobs.append(job)
     # Load the features
-    results_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dim}dim"
-    config = get_config(n_qubits, dim)
+    results_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dt_now}"
+    config = get_config(n_qubits)
     features_df = get_features(config, jobs, save_path=results_path)
 
     # Save the DataFrame

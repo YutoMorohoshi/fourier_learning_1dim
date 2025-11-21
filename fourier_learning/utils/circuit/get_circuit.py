@@ -4,17 +4,17 @@ from .get_1dim_ghz_circuit import get_1dim_ghz_circuit
 from .get_1dim_trotter_circuit import get_1dim_trotter_circuit
 
 
-def get_circuit(n_qubits, total_time, n_step, phase=0, G=None, dim=1, Js=None):
+def get_circuit(n_qubits, total_time, n_step, phase=0, G=None, Js=None):
     t = total_time / n_step
 
     # add 'is_entangled' attribute to the nodes
     for node in G.nodes:
         G.nodes[node]["is_entangled"] = False
 
-    qc = QuantumCircuit(n_qubits)
+    qc = QuantumCircuit(n_qubits, n_qubits)
 
     # Create GHZ state
-    qc.compose(get_1dim_ghz_circuit(n_qubits, phase=0, G=G, dim=dim), inplace=True)
+    qc.compose(get_1dim_ghz_circuit(n_qubits, phase=0, G=G), inplace=True)
     # qc.barrier()
 
     # Apply time-evolution
@@ -48,12 +48,13 @@ def get_circuit(n_qubits, total_time, n_step, phase=0, G=None, dim=1, Js=None):
 
     # Uncompute GHZ state
     qc.compose(
-        get_1dim_ghz_circuit(n_qubits, phase=phase, G=G, dim=dim).inverse(),
+        get_1dim_ghz_circuit(n_qubits, phase=phase, G=G).inverse(),
         inplace=True,
     )
     # qc.barrier()
 
     # Measure
-    qc.measure_all()
+    # qc.measure_all()
+    qc.measure(range(n_qubits), range(n_qubits))
 
     return qc

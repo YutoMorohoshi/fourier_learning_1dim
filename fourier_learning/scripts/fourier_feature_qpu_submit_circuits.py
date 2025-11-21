@@ -2,6 +2,7 @@ import sys
 import os
 import argparse
 import pickle
+import datetime
 
 # プロジェクトのルートディレクトリを取得
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -26,20 +27,19 @@ warnings.filterwarnings("ignore")
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--n_qubits", type=int, default=12, required=True)
-    parser.add_argument("--dim", type=int, default=1, required=True)
     args = parser.parse_args()
     n_qubits = args.n_qubits
-    dim = args.dim
 
     # Use IBM Quantum backend.
     # matrix product state simulator
     backend_qpu, _, _ = setup_backend(qpu_name="ibm_kobe")
 
     # Path for saving the features
-    results_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dim}dim"
+    dt_now = datetime.datetime.now()
+    results_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dt_now.isoformat()}"
 
     # Calculate Fourier feature
-    config = get_config(n_qubits, dim)
+    config = get_config(n_qubits)
 
     # backend のデータ を取得し、保存
     os.makedirs(results_path, exist_ok=True)
@@ -51,10 +51,10 @@ if __name__ == "__main__":
         config,
         backend_qpu=backend_qpu,
         backend=backend_qpu,
-        dim=dim,
         sim_type="qpu",
+        dt_now=dt_now,
     )
 
-    with open(f"{results_path}/job_ids.json", "w", encoding="utf-8") as f:
+    with open(f"{results_path}/job_ids.txt", "w", encoding="utf-8") as f:
         for job_id in job_ids:
             f.write(f"{job_id}\n")

@@ -26,10 +26,8 @@ warnings.filterwarnings("ignore")
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--n_qubits", type=int, default=12, required=True)
-    parser.add_argument("--dim", type=int, default=1, required=True)
     args = parser.parse_args()
     n_qubits = args.n_qubits
-    dim = args.dim
 
     # matrix product state simulator
     backend_qpu, backend_mps_noiseless, _ = setup_backend(
@@ -37,18 +35,17 @@ if __name__ == "__main__":
     )
 
     # Path for saving the features
-    results_path = f"results/fourier_feature_sim_noiseless/{n_qubits}Q/{dim}dim"
+    results_path = f"results/fourier_feature_sim_noiseless/{n_qubits}Q/"
 
     # Calculate Fourier feature
-    config = get_config(n_qubits, dim)
+    config = get_config(n_qubits)
 
     # For simulator, we need job instances instead of job ids
-    # progress is saved to results/fourier_feature_sim_noiseless/{n_qubits}Q/{dim}dim/temp_progress.txt
+    # progress is saved to results/fourier_feature_sim_noiseless/{n_qubits}Q/temp_progress.txt
     _, jobs, _ = run_job(
         config,
         backend_qpu=backend_qpu,
         backend=backend_mps_noiseless,
-        dim=dim,
         sim_type="noiseless",
     )
 

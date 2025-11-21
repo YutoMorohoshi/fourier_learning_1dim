@@ -2,13 +2,12 @@ import numpy as np
 import pandas as pd
 
 
-def get_config(n_qubits, dim):
+def get_config(n_qubits):
     """
     Fourier feature計算用のconfigを生成する共通関数
 
     Args:
         n_qubits (int): 量子ビット数
-        dim (int): 次元数 (1 or 2)
     Returns:
         dict: config辞書
     """
@@ -21,7 +20,7 @@ def get_config(n_qubits, dim):
     if n_qubits == 12:
         threshold = 0.6
         df_n_step = pd.read_json(
-            f"results/trotter_step/12Q/{dim}dim/threshold{threshold:.2f}/optimal_n_step.json",
+            f"results/trotter_step/12Q/threshold{threshold:.2f}/optimal_n_step.json",
             orient="records",
         )
         n_features = len(df_n_step)
@@ -53,7 +52,7 @@ def get_config(n_qubits, dim):
 
     # Load dataset (orient="records")
     df_dataset = pd.read_json(
-        f"results/dataset/{n_qubits}Q/{dim}dim/dataset.json",
+        f"results/dataset/{n_qubits}Q/dataset.json",
         orient="records",
     )
     all_Js = df_dataset["Js"].values

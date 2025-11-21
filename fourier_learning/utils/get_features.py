@@ -17,8 +17,8 @@ def _get_prob0(result, n_qubits):
     Returns:
         prob0: The probability of measuring all qubits in state |0>.
     """
-    meas_counts = result.data.meas.get_counts()
-    num_shots = result.data.meas.num_shots
+    meas_counts = result.data.c.get_counts()
+    num_shots = result.data.c.num_shots
 
     prob0 = meas_counts.get("0" * n_qubits, 0) / num_shots
 

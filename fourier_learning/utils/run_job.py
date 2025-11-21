@@ -14,15 +14,15 @@ import os
 warnings.filterwarnings("ignore")
 
 
-def run_job(config, backend_qpu, backend, dim, sim_type="noiseless"):
+def run_job(config, backend_qpu, backend, sim_type="noiseless", dt_now=None):
     """
     Run the job on the backend and return the job ids.
     Args:
         config: A dictionary containing the configuration parameters.
         backend_qpu: The backend to run the job on.
         backend: The backend to run the job on.
-        dim: The dimension of the system.
         sim_type: The type of simulation (noiseless, noisy, or qpu).
+        dt_now: The datetime object for the results path.
     Returns:
         batch: The batch object for the job.
         jobs: A list of job objects for the simulator.
@@ -46,76 +46,85 @@ def run_job(config, backend_qpu, backend, dim, sim_type="noiseless"):
     n_step_array = config["n_step_array"]
 
     if sim_type == "noiseless":
-        results_path = f"results/fourier_feature_sim_noiseless/{n_qubits}Q/{dim}dim/"
+        results_path = f"results/fourier_feature_sim_noiseless/{n_qubits}Q/"
     elif sim_type == "noisy":
-        results_path = f"results/fourier_feature_sim_noisy/{n_qubits}Q/{dim}dim/"
+        results_path = f"results/fourier_feature_sim_noisy/{n_qubits}Q/"
     elif sim_type == "qpu":
-        results_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dim}dim/"
-    results_path_phase0 = results_path + "phase0/"
-    results_path_phase1 = results_path + "phase1/"
-    results_path_phase2 = results_path + "phase2/"
-    results_path_phase3 = results_path + "phase3/"
+        if dt_now is None:
+            raise ValueError("dt_now is required for qpu simulation.")
+        else:
+            results_path = (
+                f"results/fourier_feature_qpu/{n_qubits}Q/{dt_now.isoformat()}"
+            )
+    results_path_phase0 = results_path + "/phase0/"
+    results_path_phase1 = results_path + "/phase1/"
+    results_path_phase2 = results_path + "/phase2/"
+    results_path_phase3 = results_path + "/phase3/"
 
-    initial_layout_52 = [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        19,
-        35,
-        34,
-        33,
-        32,
-        31,
-        30,
-        29,
-        28,
-        27,
-        26,
-        25,
-        37,
-        45,
-        46,
-        47,
-        57,
-        67,
-        66,
-        65,
-        77,
-        85,
-        86,
-        87,
-        97,
-        107,
-        106,
-        105,
-        117,
-        125,
-        124,
-        123,
-        136,
-        143,
-        144,
-        145,
-    ]
-    if n_qubits <= 15:
-        initial_layout = list(
-            range(n_qubits)
-        )  # Use physical qubits [0, 1, ..., n_qubits-1]
-    else:
-        initial_layout = initial_layout_52[:n_qubits]
+    # initial_layout_52 = [
+    #     0,
+    #     1,
+    #     2,
+    #     3,
+    #     4,
+    #     5,
+    #     6,
+    #     7,
+    #     8,
+    #     9,
+    #     10,
+    #     11,
+    #     12,
+    #     13,
+    #     14,
+    #     15,
+    #     19,
+    #     35,
+    #     34,
+    #     33,
+    #     32,
+    #     31,
+    #     30,
+    #     29,
+    #     28,
+    #     27,
+    #     26,
+    #     25,
+    #     37,
+    #     45,
+    #     46,
+    #     47,
+    #     57,
+    #     67,
+    #     66,
+    #     65,
+    #     77,
+    #     85,
+    #     86,
+    #     87,
+    #     97,
+    #     107,
+    #     106,
+    #     105,
+    #     117,
+    #     125,
+    #     124,
+    #     123,
+    #     136,
+    #     143,
+    #     144,
+    #     145,
+    # ]
+    # if n_qubits <= 15:
+    #     initial_layout = list(
+    #         range(n_qubits)
+    #     )  # Use physical qubits [0, 1, ..., n_qubits-1]
+    # else:
+    #     initial_layout = initial_layout_52[:n_qubits]
+    chain_path = f"results/dataset/{n_qubits}Q/best_qubit_chain.txt"
+    with open(chain_path, "r") as f:
+        best_qubit_chain = [int(line.strip()) for line in f.readlines()]
+    initial_layout = best_qubit_chain[:n_qubits]
 
     # create directory if it doesn't exist
     os.makedirs(results_path_phase0, exist_ok=True)
@@ -124,7 +133,7 @@ def run_job(config, backend_qpu, backend, dim, sim_type="noiseless"):
     os.makedirs(results_path_phase3, exist_ok=True)
 
     # initialize the file for saving progress
-    with open(results_path + "temp_progress.txt", "w") as f:
+    with open(results_path + "/temp_progress.txt", "w") as f:
         f.write("")  # clear the file
 
     for i in range(n_samples):
@@ -132,19 +141,11 @@ def run_job(config, backend_qpu, backend, dim, sim_type="noiseless"):
         sample_start = time.time()
         # show the progress and save it to a file
         progress_report = f"Preparing circuits for sample {i}/{n_samples}"
-        with open(results_path + "temp_progress.txt", "a") as f:
+        with open(results_path + "/temp_progress.txt", "a") as f:
             f.write(progress_report + "\n")
 
         Js = all_Js[i]
-        if dim == 1:
-            G = get_1dim_graph(n_qubits, Js)
-        elif dim == 2:
-            # G = get_2dim_graph(n_qubits, Js)
-            raise NotImplementedError("2D simulation is not implemented yet.")
-        else:
-            raise ValueError(f"Dimension {dim} is not supported")
-
-        # heisenberg = HeisenbergModel(n_qubits=n_qubits, Js=Js, dim=dim)
+        G = get_1dim_graph(n_qubits, Js)
 
         circuits_phase0[f"sample{i}"] = {}
         circuits_phase1[f"sample{i}"] = {}
@@ -161,16 +162,16 @@ def run_job(config, backend_qpu, backend, dim, sim_type="noiseless"):
             # Compute the Fourier features for different times
             n_step = n_step_array[k]
             circuit_phase0 = get_circuit(
-                n_qubits, times[k], n_step, phase=0, G=G, dim=dim, Js=Js
+                n_qubits, times[k], n_step, phase=0, G=G, Js=Js
             )
             circuit_phase1 = get_circuit(
-                n_qubits, times[k], n_step, phase=1, G=G, dim=dim, Js=Js
+                n_qubits, times[k], n_step, phase=1, G=G, Js=Js
             )
             circuit_phase2 = get_circuit(
-                n_qubits, times[k], n_step, phase=2, G=G, dim=dim, Js=Js
+                n_qubits, times[k], n_step, phase=2, G=G, Js=Js
             )
             circuit_phase3 = get_circuit(
-                n_qubits, times[k], n_step, phase=3, G=G, dim=dim, Js=Js
+                n_qubits, times[k], n_step, phase=3, G=G, Js=Js
             )
 
             exec_circuit_phase0 = transpile(
@@ -204,7 +205,7 @@ def run_job(config, backend_qpu, backend, dim, sim_type="noiseless"):
 
             feat_end = time.time()
             duration = feat_end - feat_start
-            with open(results_path + "temp_progress.txt", "a") as f:
+            with open(results_path + "/temp_progress.txt", "a") as f:
                 f.write(
                     f"Sample {i}, feature {k}: generation and transpile took {duration:.2f} sec\n"
                 )
@@ -252,7 +253,7 @@ def run_job(config, backend_qpu, backend, dim, sim_type="noiseless"):
                 )
 
         sample_end = time.time()
-        with open(results_path + "temp_progress.txt", "a") as f:
+        with open(results_path + "/temp_progress.txt", "a") as f:
             f.write(
                 f"Sample {i}: total circuit generation and transpile time {sample_end - sample_start:.2f} sec\n"
             )
@@ -293,7 +294,7 @@ def run_job(config, backend_qpu, backend, dim, sim_type="noiseless"):
 
             end = time.time()
             elapsed_time = end - start
-            with open(results_path + "temp_progress.txt", "a") as f:
+            with open(results_path + "/temp_progress.txt", "a") as f:
                 f.write(
                     f"Submitted circuits to backend for sample {i}/{n_samples} in {elapsed_time:.2f} sec\n"
                 )

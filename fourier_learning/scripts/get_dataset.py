@@ -54,10 +54,8 @@ warnings.filterwarnings("ignore")
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--n_qubits", type=int, default=12, required=True)
-    parser.add_argument("--dim", type=int, default=1, required=True)
     args = parser.parse_args()
     n_qubits = args.n_qubits
-    dim = args.dim
 
     n_samples = 55
 
@@ -65,7 +63,7 @@ if __name__ == "__main__":
     rng = np.random.default_rng(42)
 
     # 結果保存用のディレクトリを作成（存在しない場合）
-    results_path = f"results/dataset/{n_qubits}Q/{dim}dim"
+    results_path = f"results/dataset/{n_qubits}Q/"
     os.makedirs(results_path, exist_ok=True)
 
     for i in range(n_samples):
@@ -76,7 +74,7 @@ if __name__ == "__main__":
         Js /= np.sum(np.abs(Js))
 
         expected_value_tebd, expected_value_diag, diff = calculate_expected_value(
-            n_qubits, Js, dim
+            n_qubits, Js
         )
         data.append(
             {

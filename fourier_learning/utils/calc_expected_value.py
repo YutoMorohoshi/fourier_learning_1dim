@@ -41,7 +41,7 @@ def imag_tebd(model_params, L, beta):
     return eng.psi.overlap(eng.psi)
 
 
-def full_diag(n_qubits, Js, dim, beta):
+def full_diag(n_qubits, Js, beta):
     # prepare the initial state
     # |psi> = |0011...1100> (center qubits are 1 and the rest are 0)
     index = ["0"] * (n_qubits // 4) + ["1"] * (n_qubits // 2) + ["0"] * (n_qubits // 4)
@@ -49,7 +49,7 @@ def full_diag(n_qubits, Js, dim, beta):
     psi = Statevector.from_label(index)
 
     # prepare the Hamiltonian
-    heisenberg = HeisenbergModel(n_qubits=n_qubits, Js=Js, dim=dim)
+    heisenberg = HeisenbergModel(n_qubits=n_qubits, Js=Js)
     H = heisenberg.hamil.to_matrix()
 
     # state is big endian, so we need to reverse the qubits of the Hamiltonian
@@ -69,7 +69,7 @@ def full_diag(n_qubits, Js, dim, beta):
     return expected_value
 
 
-def calculate_expected_value(L, Js, dim):
+def calculate_expected_value(L, Js):
     """
     L: int
         The number of sites
@@ -100,7 +100,7 @@ def calculate_expected_value(L, Js, dim):
     expected_value_tebd = imag_tebd(model_params, L, beta)
 
     if L <= L_diag_upper_bound:
-        expected_value_diag = full_diag(n_qubits=L, Js=Js, dim=dim, beta=beta)
+        expected_value_diag = full_diag(n_qubits=L, Js=Js, beta=beta)
         diff = abs(expected_value_tebd - expected_value_diag)
     else:
         expected_value_diag = None
