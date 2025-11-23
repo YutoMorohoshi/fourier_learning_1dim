@@ -1,0 +1,47 @@
+Preparing circuits for sample 0/55
+Sample 0, feature 0: generation and transpile took 0.03 sec
+Sample 0, feature 1: generation and transpile took 0.03 sec
+Sample 0, feature 2: generation and transpile took 0.04 sec
+Sample 0, feature 3: generation and transpile took 0.03 sec
+Sample 0, feature 4: generation and transpile took 0.03 sec
+Sample 0, feature 5: generation and transpile took 0.04 sec
+Sample 0, feature 6: generation and transpile took 0.04 sec
+Sample 0, feature 7: generation and transpile took 0.05 sec
+Sample 0, feature 8: generation and transpile took 0.05 sec
+Sample 0, feature 9: generation and transpile took 0.05 sec
+Sample 0, feature 10: generation and transpile took 0.06 sec
+Sample 0, feature 11: generation and transpile took 0.06 sec
+Sample 0: total circuit generation and transpile time 50.96 sec
+Preparing circuits for sample 1/55
+Sample 1, feature 0: generation and transpile took 0.02 sec
+Sample 1, feature 1: generation and transpile took 0.03 sec
+Sample 1, feature 2: generation and transpile took 0.03 sec
+Sample 1, feature 3: generation and transpile took 0.03 sec
+Sample 1, feature 4: generation and transpile took 0.03 sec
+Sample 1, feature 5: generation and transpile took 0.04 sec
+Sample 1, feature 6: generation and transpile took 0.04 sec
+Sample 1, feature 7: generation and transpile took 0.05 sec
+Sample 1, feature 8: generation and transpile took 0.05 sec
+Sample 1, feature 9: generation and transpile took 0.05 sec
+Sample 1, feature 10: generation and transpile took 0.06 sec
+Sample 1, feature 11: generation and transpile took 0.06 sec
+Sample 1: total circuit generation and transpile time 0.63 sec
+Preparing circuits for sample 2/55
+Sample 2, feature 0: generation and transpile took 0.02 sec
+Sample 2, feature 1: generation and transpile took 0.03 sec
+Sample 2, feature 2: generation and transpile took 0.04 sec
+Sample 2, feature 3: generation and transpile took 0.03 sec
+Sample 2, feature 4: generation and transpile took 0.03 sec
+Sample 2, feature 5: generation and transpile took 0.04 sec
+Sample 2, feature 6: generation and transpile took 0.04 sec
+Sample 2, feature 7: generation and transpile took 0.05 sec
+Sample 2, feature 8: generation and transpile took 0.05 sec
+Sample 2, feature 9: generation and transpile took 0.05 sec
+Sample 2, feature 10: generation and transpile took 0.06 sec
+Sample 2, feature 11: generation and transpile took 0.06 sec
+Sample 2: total circuit generation and transpile time 0.65 sec
+Preparing circuits for sample 3/55
+Sample 3, feature 0: generation and transpile took 0.02 sec
+Sample 3, feature 1: generation and transpile took 0.03 sec
+Sample 3, feature 2: generation and transpile took 0.03 sec
+Sample 3, feature 3: generation and transpile took 0.03 sec

@@ -168,15 +168,6 @@ if __name__ == "__main__":
     g_nx = nx.Graph()
     g_nx.add_edges_from(edges)
 
-    # paths = rx.all_pairs_all_simple_paths(
-    #     g,
-    #     min_depth=n_qubits,
-    #     cutoff=n_qubits,
-    # )
-    # paths = flatten(
-    #     paths, cutoff=25
-    # )  # If you have time, you could set a larger cutoff.
-
     # メモリ効率の良いDFS探索を使用
     # 40量子ビットの場合、all_pairs_all_simple_pathsはメモリ不足でkillされる可能性がある
     print(f"Searching for paths of length {n_qubits} using DFS...")

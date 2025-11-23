@@ -57,7 +57,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     n_qubits = args.n_qubits
 
-    n_samples = 55
+    n_samples = 300
 
     data = []
     rng = np.random.default_rng(42)

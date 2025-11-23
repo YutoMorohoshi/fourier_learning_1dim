@@ -61,66 +61,6 @@ def run_job(config, backend_qpu, backend, sim_type="noiseless", dt_now=None):
     results_path_phase2 = results_path + "/phase2/"
     results_path_phase3 = results_path + "/phase3/"
 
-    # initial_layout_52 = [
-    #     0,
-    #     1,
-    #     2,
-    #     3,
-    #     4,
-    #     5,
-    #     6,
-    #     7,
-    #     8,
-    #     9,
-    #     10,
-    #     11,
-    #     12,
-    #     13,
-    #     14,
-    #     15,
-    #     19,
-    #     35,
-    #     34,
-    #     33,
-    #     32,
-    #     31,
-    #     30,
-    #     29,
-    #     28,
-    #     27,
-    #     26,
-    #     25,
-    #     37,
-    #     45,
-    #     46,
-    #     47,
-    #     57,
-    #     67,
-    #     66,
-    #     65,
-    #     77,
-    #     85,
-    #     86,
-    #     87,
-    #     97,
-    #     107,
-    #     106,
-    #     105,
-    #     117,
-    #     125,
-    #     124,
-    #     123,
-    #     136,
-    #     143,
-    #     144,
-    #     145,
-    # ]
-    # if n_qubits <= 15:
-    #     initial_layout = list(
-    #         range(n_qubits)
-    #     )  # Use physical qubits [0, 1, ..., n_qubits-1]
-    # else:
-    #     initial_layout = initial_layout_52[:n_qubits]
     chain_path = f"results/dataset/{n_qubits}Q/best_qubit_chain.txt"
     with open(chain_path, "r") as f:
         best_qubit_chain = [int(line.strip()) for line in f.readlines()]
@@ -225,31 +165,31 @@ def run_job(config, backend_qpu, backend, sim_type="noiseless", dt_now=None):
             )
 
             # sample only the 5th feature of the 0th sample
-            if i == 0 and k == 5:
+            if i == 0:
                 # save the transpiled circuit layout as pdf
                 plot_circuit_layout(
                     exec_circuit_phase0,
                     backend_qpu,
                     view="virtual",  # logical qubits
-                ).savefig(results_path_phase0 + f"circuit_layout_virtual.pdf")
+                ).savefig(results_path_phase0 + f"{i}_{k}_circuit_layout_virtual.pdf")
                 plot_circuit_layout(
                     exec_circuit_phase0,
                     backend_qpu,
                     view="physical",  # physical qubits
-                ).savefig(results_path_phase0 + f"circuit_layout_physical.pdf")
+                ).savefig(results_path_phase0 + f"{i}_{k}_circuit_layout_physical.pdf")
 
                 # save the circuit as pdf
                 circuit_phase0.draw(
                     output="mpl",
                     idle_wires=False,
                     fold=-1,
-                    filename=results_path_phase0 + f"circuit.pdf",
+                    filename=results_path_phase0 + f"{i}_{k}_circuit.pdf",
                 )
                 exec_circuit_phase0.draw(
                     output="mpl",
                     idle_wires=False,
                     fold=-1,
-                    filename=results_path_phase0 + f"exec_circuit.pdf",
+                    filename=results_path_phase0 + f"{i}_{k}_exec_circuit.pdf",
                 )
 
         sample_end = time.time()
