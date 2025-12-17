@@ -2,6 +2,38 @@ import numpy as np
 import pandas as pd
 
 
+def get_n_samples():
+    return 300
+
+
+def get_chain_searched_at(n_qubits):
+    if n_qubits == 4:
+        return "2025-12-16T00:22:41.302902"
+    elif n_qubits == 8:
+        return "2025-12-01T10:56:11.931757"
+    elif n_qubits == 12:
+        return "2025-12-01T13:55:39.883417"
+    elif n_qubits == 32:
+        return None
+    elif n_qubits == 40:
+        return "2025-11-23T16:33:13.209497"
+    elif n_qubits == 72:
+        return None
+
+
+def get_p_error_list():
+    return [
+        0.5,
+        10 ** (-1),
+        10 ** (-1.5),
+        10 ** (-2),
+        10 ** (-2.5),
+        10 ** (-3),
+        10 ** (-3.5),
+        10 ** (-4),
+    ]
+
+
 def get_config(n_qubits):
     """
     Fourier feature計算用のconfigを生成する共通関数
@@ -13,19 +45,20 @@ def get_config(n_qubits):
     """
     # 定数設定
     C = 3
-    n_samples = 300
+    n_samples = get_n_samples()
     n_shots = 1000
     threshold = None
 
-    if n_qubits == 12:
-        threshold = 0.6
-        df_n_step = pd.read_json(
-            f"results/trotter_step/12Q/threshold{threshold:.2f}/optimal_n_step.json",
-            orient="records",
-        )
-        n_features = len(df_n_step)
-        times = df_n_step["t"].values
-        n_step_array = df_n_step["n_step"].values
+    if n_qubits == 4:
+        n_features = 12
+        times = np.linspace(0, np.pi / C * (n_features - 1), n_features)
+        n_step_array = np.linspace(1, 2, n_features)
+        n_step_array = [round(x) for x in n_step_array]
+    elif n_qubits <= 12:
+        n_features = 12
+        times = np.linspace(0, np.pi / C * (n_features - 1), n_features)
+        n_step_array = np.linspace(1, 3, n_features)
+        n_step_array = [round(x) for x in n_step_array]
     elif n_qubits == 32:
         n_features = 12
         times = np.linspace(0, np.pi / C * (n_features - 1), n_features)

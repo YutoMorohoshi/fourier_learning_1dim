@@ -30,12 +30,10 @@ if __name__ == "__main__":
     n_qubits = args.n_qubits
 
     # matrix product state simulator
-    backend_qpu, backend_mps_noiseless, _ = setup_backend(
-        qpu_name="ibm_kobe", method="matrix_product_state"
-    )
+    backend_qpu, backend_sim_noiseless = setup_backend(qpu_name="ibm_kobe")
 
     # Path for saving the features
-    results_path = f"results/fourier_feature_sim_noiseless/{n_qubits}Q/"
+    results_path = f"results/noiseless/{n_qubits}Q/"
 
     # Calculate Fourier feature
     config = get_config(n_qubits)
@@ -45,7 +43,7 @@ if __name__ == "__main__":
     _, jobs, _ = run_job(
         config,
         backend_qpu=backend_qpu,
-        backend=backend_mps_noiseless,
+        backend=backend_sim_noiseless,
         sim_type="noiseless",
     )
 

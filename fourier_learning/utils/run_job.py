@@ -14,7 +14,7 @@ import os
 warnings.filterwarnings("ignore")
 
 
-def run_job(config, backend_qpu, backend, sim_type="noiseless", dt_now=None):
+def run_job(config, backend_qpu, backend, sim_type="noiseless", chain_searched_at=None):
     """
     Run the job on the backend and return the job ids.
     Args:
@@ -22,7 +22,7 @@ def run_job(config, backend_qpu, backend, sim_type="noiseless", dt_now=None):
         backend_qpu: The backend to run the job on.
         backend: The backend to run the job on.
         sim_type: The type of simulation (noiseless, noisy, or qpu).
-        dt_now: The datetime object for the results path.
+        chain_searched_at: The datetime string for the results path.
     Returns:
         batch: The batch object for the job.
         jobs: A list of job objects for the simulator.
@@ -46,25 +46,28 @@ def run_job(config, backend_qpu, backend, sim_type="noiseless", dt_now=None):
     n_step_array = config["n_step_array"]
 
     if sim_type == "noiseless":
-        results_path = f"results/fourier_feature_sim_noiseless/{n_qubits}Q/"
+        results_path = f"results/noiseless/{n_qubits}Q/"
     elif sim_type == "noisy":
-        results_path = f"results/fourier_feature_sim_noisy/{n_qubits}Q/"
+        results_path = f"results/noisy/{n_qubits}Q/"
     elif sim_type == "qpu":
-        if dt_now is None:
-            raise ValueError("dt_now is required for qpu simulation.")
+        if chain_searched_at is None:
+            raise ValueError("chain_searched_at is required for qpu simulation.")
         else:
-            results_path = (
-                f"results/fourier_feature_qpu/{n_qubits}Q/{dt_now.isoformat()}"
-            )
+            results_path = f"results/qpu/{n_qubits}Q/{chain_searched_at}"
     results_path_phase0 = results_path + "/phase0/"
     results_path_phase1 = results_path + "/phase1/"
     results_path_phase2 = results_path + "/phase2/"
     results_path_phase3 = results_path + "/phase3/"
 
-    chain_path = f"results/dataset/{n_qubits}Q/best_qubit_chain.txt"
-    with open(chain_path, "r") as f:
-        best_qubit_chain = [int(line.strip()) for line in f.readlines()]
-    initial_layout = best_qubit_chain[:n_qubits]
+    if sim_type == "qpu":
+        chain_path = (
+            f"results/dataset/{n_qubits}Q/{chain_searched_at}/best_qubit_chain.txt"
+        )
+        with open(chain_path, "r") as f:
+            best_qubit_chain = [int(line.strip()) for line in f.readlines()]
+        initial_layout = best_qubit_chain[:n_qubits]
+    else:
+        initial_layout = range(n_qubits)
 
     # create directory if it doesn't exist
     os.makedirs(results_path_phase0, exist_ok=True)
@@ -116,22 +119,26 @@ def run_job(config, backend_qpu, backend, sim_type="noiseless", dt_now=None):
 
             exec_circuit_phase0 = transpile(
                 circuit_phase0,
-                backend_qpu,
+                # backend_qpu,
+                backend,
                 initial_layout=initial_layout,
             )
             exec_circuit_phase1 = transpile(
                 circuit_phase1,
-                backend_qpu,
+                # backend_qpu,
+                backend,
                 initial_layout=initial_layout,
             )
             exec_circuit_phase2 = transpile(
                 circuit_phase2,
-                backend_qpu,
+                # backend_qpu,
+                backend,
                 initial_layout=initial_layout,
             )
             exec_circuit_phase3 = transpile(
                 circuit_phase3,
-                backend_qpu,
+                # backend_qpu,
+                backend,
                 initial_layout=initial_layout,
             )
             circuits_phase0[f"sample{i}"][f"f_{k}"] = circuit_phase0

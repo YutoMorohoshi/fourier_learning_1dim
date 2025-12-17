@@ -70,8 +70,8 @@ if __name__ == "__main__":
         print(f"Sample {i}/{n_samples}")
 
         # Generate Js using a uniform distribution from -1 to 1. Then normalize so that sum(|Js|) = 1
-        Js = rng.uniform(-1, 1, size=n_qubits - 1)
-        Js /= np.sum(np.abs(Js))
+        original_Js = rng.uniform(-1, 1, size=n_qubits - 1)
+        Js = original_Js / np.sum(np.abs(original_Js))
 
         expected_value_tebd, expected_value_diag, diff = calculate_expected_value(
             n_qubits, Js
@@ -79,7 +79,10 @@ if __name__ == "__main__":
         data.append(
             {
                 "sample": i,
+                "original_Js": original_Js,
+                "sum_abs_original_Js": np.sum(np.abs(original_Js)),
                 "Js": Js,
+                "sum_abs_Js": np.sum(np.abs(Js)),
                 "expected_value": expected_value_tebd,
                 "expected_value_diag": expected_value_diag,
                 "diff": diff,

@@ -15,8 +15,7 @@ os.chdir(project_root)
 sys.path.insert(0, project_root)
 
 # 相対インポートを使用
-from utils.get_config import get_config
-from utils.run_job import run_job
+from utils.get_config import get_config, get_chain_searched_at
 from utils.get_features import get_features
 from utils.setup_backend import setup_backend
 import warnings
@@ -30,11 +29,11 @@ if __name__ == "__main__":
     n_qubits = args.n_qubits
 
     # Change this to the date and time of the features you want to fetch.
-    dt_now = "2025-11-23T16:33:13.209497"
+    chain_searched_at = get_chain_searched_at(n_qubits)
 
     # Use IBM Quantum backend.
     # matrix product state simulator
-    backend_qpu, _, _ = setup_backend(qpu_name="ibm_kobe")
+    backend_qpu, _ = setup_backend(qpu_name="ibm_kobe")
 
     # Save the account (for first time)
     # QiskitRuntimeService.save_account(
@@ -49,7 +48,7 @@ if __name__ == "__main__":
     service = QiskitRuntimeService(name="YutoMorohoshiOsakaU")
 
     # Load the job ids
-    job_ids_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dt_now}/job_ids.txt"
+    job_ids_path = f"results/qpu/{n_qubits}Q/{chain_searched_at}/job_ids.txt"
     with open(job_ids_path, "r") as f:
         job_ids = [line.strip() for line in f.readlines()]
 
@@ -61,7 +60,7 @@ if __name__ == "__main__":
             raise ValueError(f"Job {job_id} is {job.status()}, not DONE")
         jobs.append(job)
     # Load the features
-    results_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dt_now}"
+    results_path = f"results/qpu/{n_qubits}Q/{chain_searched_at}"
     config = get_config(n_qubits)
     features_df = get_features(config, jobs, save_path=results_path)
 

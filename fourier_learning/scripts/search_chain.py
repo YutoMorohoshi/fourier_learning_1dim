@@ -6,6 +6,7 @@ from qiskit.visualization import plot_gate_map
 from functools import partial
 import numpy as np
 import networkx as nx
+import datetime
 
 # プロジェクトのルートディレクトリを取得
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -208,7 +209,8 @@ if __name__ == "__main__":
             line_color.append("#888888")  # gray
 
     # 保存先のディレクトリを作成
-    results_path = f"results/dataset/{n_qubits}Q"
+    dt_now = datetime.datetime.now()
+    results_path = f"results/dataset/{n_qubits}Q/{dt_now.isoformat()}"
     os.makedirs(results_path, exist_ok=True)
     plot_gate_map(
         backend,

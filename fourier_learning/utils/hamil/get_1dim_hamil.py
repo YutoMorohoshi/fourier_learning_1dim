@@ -119,15 +119,3 @@ def get_1dim_hamil(n_qubits, Js):
     )
 
     return H
-
-    # first_half_pairs starts from 1 if n_qubits % 4 == 0, otherwise starts from 0
-    # if n_qubits % 4 == 0:
-    #     first_half_pairs = [(i, i + 1) for i in range(1, n_qubits - 1, 2)]
-    #     first_Js = [Js[i] for i in range(1, n_qubits - 1, 2)]
-    #     second_half_pairs = [(i, i + 1) for i in range(0, n_qubits - 1, 2)]
-    #     second_Js = [Js[i] for i in range(0, n_qubits - 1, 2)]
-    # else:
-    #     first_half_pairs = [(i, i + 1) for i in range(0, n_qubits - 1, 2)]
-    #     first_Js = [Js[i] for i in range(0, n_qubits - 1, 2)]
-    #     second_half_pairs = [(i, i + 1) for i in range(1, n_qubits - 1, 2)]
-    #     second_Js = [Js[i] for i in range(1, n_qubits - 1, 2)]

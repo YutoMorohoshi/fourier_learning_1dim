@@ -16,7 +16,7 @@ os.chdir(project_root)
 sys.path.insert(0, project_root)
 
 # 相対インポートを使用
-from utils.get_config import get_config
+from utils.get_config import get_config, get_chain_searched_at
 from utils.run_job import run_job
 from utils.setup_backend import setup_backend
 
@@ -32,11 +32,11 @@ if __name__ == "__main__":
 
     # Use IBM Quantum backend.
     # matrix product state simulator
-    backend_qpu, _, _ = setup_backend(qpu_name="ibm_kobe")
+    backend_qpu, _ = setup_backend(qpu_name="ibm_kobe")
 
     # Path for saving the features
-    dt_now = datetime.datetime.now()
-    results_path = f"results/fourier_feature_qpu/{n_qubits}Q/{dt_now.isoformat()}"
+    chain_searched_at = get_chain_searched_at(n_qubits)
+    results_path = f"results/qpu/{n_qubits}Q/{chain_searched_at}"
 
     # Calculate Fourier feature
     config = get_config(n_qubits)
@@ -52,7 +52,7 @@ if __name__ == "__main__":
         backend_qpu=backend_qpu,
         backend=backend_qpu,
         sim_type="qpu",
-        dt_now=dt_now,
+        chain_searched_at=chain_searched_at,
     )
 
     with open(f"{results_path}/job_ids.txt", "w", encoding="utf-8") as f:

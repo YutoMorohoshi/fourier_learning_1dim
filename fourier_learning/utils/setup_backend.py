@@ -1,27 +1,18 @@
-import numpy as np
-import scipy
-import matplotlib.pyplot as plt
-import pandas as pd
-import os
-from qiskit import transpile
-from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2 as Sampler, Batch
+from qiskit_ibm_runtime import QiskitRuntimeService
 from qiskit_aer import AerSimulator
-from qiskit_aer.noise import NoiseModel
-import pickle
-import networkx as nx
-from datetime import datetime, timezone
-import json
-import math
+from qiskit_aer.noise import NoiseModel, pauli_error, ReadoutError
 
 
 def setup_backend(
-    qpu_name: str = "ibm_kobe", device: str = "CPU", method: str = "statevector"
+    qpu_name: str = "ibm_kobe",
+    error_type: str = None,  # 2q or meas
+    p_error: float = 0.0,
 ):
     ########################################################
     # Option1: Use IBM Quantum backend.
     ########################################################
 
-    # Load saved credentials for first time.
+    # Save credentials in first time.
     # QiskitRuntimeService.save_account(
     #     token="YOUR_API_TOKEN",  # IBM Cloud API key.
     #     # Your token is confidential. Do not share your token in public code.
@@ -34,7 +25,7 @@ def setup_backend(
     #     overwrite=True,  # Optionally overwrite existing saved credentials with the same name.
     # )
 
-    # Load service instance.
+    # Load saved credentials in second time.
     service = QiskitRuntimeService(name="YutoMorohoshiOsakaU")
     backend_qpu = service.backend(qpu_name)
     print(f"Using backend QPU: {backend_qpu}\n")
@@ -42,47 +33,44 @@ def setup_backend(
     ########################################################
     # Option2: Use local AerSimulator as the backend.
     ########################################################
-
-    # Noise model
-    noise_backend = NoiseModel.from_backend(backend_qpu)
-    print(f"{noise_backend}\n")
-
-    # Set up the AerSimulator backend
-    if method == "matrix_product_state":
-        backend_sim_noiseless = AerSimulator(
-            method="matrix_product_state",
-            matrix_product_state_max_bond_dimension=100,
-            matrix_product_state_truncation_threshold=1e-8,
-            device=device,
-            blocking_enable=True,
-            blocking_qubits=20,
-            batched_shots_gpu=True,
-            batched_shots_gpu_max_qubits=32,
+    # Noisy
+    if error_type:
+        noise_model = NoiseModel()
+        # fourier_feature_sim.py の assert 文で、 error_type が与えられている場合、
+        # p_error が与えられていることを確認している。
+        # 2q error
+        if error_type == "2q":
+            # When applying a 2-qubit gate apply single-qubit errors to each qubit,
+            # where the single-qubit errors are flip errors with probability p_error.
+            error_gate1 = pauli_error([("X", p_error), ("I", 1 - p_error)])
+            error_gate2 = error_gate1.tensor(error_gate1)
+            # gate includes cz for QPU and cx for simulator
+            noise_model.add_all_qubit_quantum_error(error_gate2, ["cz", "cx"])
+        # meas error
+        elif error_type == "meas":
+            # When measuring a qubit, apply readout errors with probability p_error.
+            readout_errors = [[1 - p_error, p_error], [p_error, 1 - p_error]]
+            noise_model.add_all_qubit_readout_error(readout_errors)
+        print(f"Using noise model: {noise_model}")
+        backend = AerSimulator(
+            noise_model=noise_model,
+            # method="density_matrix",
         )
-        backend_sim_noisy = AerSimulator(
-            method="matrix_product_state",
-            matrix_product_state_max_bond_dimension=100,
-            matrix_product_state_truncation_threshold=1e-8,
-            noise_model=noise_backend,
-            device=device,
-            blocking_enable=True,
-            blocking_qubits=20,
-            batched_shots_gpu=True,
-            batched_shots_gpu_max_qubits=32,
-        )
+    # noiseless
     else:
-        backend_sim_noiseless = AerSimulator(device=device, method=method)
-        backend_sim_noisy = AerSimulator(
-            noise_model=noise_backend,
-            device=device,
-            method=method,
+        backend = AerSimulator(
+            method="matrix_product_state",
+            matrix_product_state_max_bond_dimension=100,
+            matrix_product_state_truncation_threshold=1e-8,
             blocking_enable=True,
             blocking_qubits=20,
             batched_shots_gpu=True,
             batched_shots_gpu_max_qubits=32,
-            cuStateVec_enable=True,
         )
-    print(f"Using backend noiseless simulator: {backend_sim_noiseless}\n")
-    print(f"Using backend noisy simulator: {backend_sim_noisy}\n")
 
-    return backend_qpu, backend_sim_noiseless, backend_sim_noisy
+    # noise_backend = NoiseModel.from_backend(backend_qpu)
+    # backend = AerSimulator(noise_model=noise_backend)
+    # print(f"Using noise model: {noise_backend}")
+    print(f"Using backend simulator: {backend}\n")
+
+    return backend_qpu, backend
