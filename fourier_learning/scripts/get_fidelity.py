@@ -3,12 +3,10 @@ import os
 import argparse
 import json
 import warnings
+import pandas as pd
+import numpy as np
 
 warnings.filterwarnings("ignore")
-
-# プロジェクトのルートディレクトリを取得
-project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-os.chdir(project_root)
 
 # プロジェクトのルートディレクトリを取得
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -56,8 +54,16 @@ if __name__ == "__main__":
         p_error=None,
     )
 
+    # load weights
+    weights_path = f"results/weights/weights.json"
+    with open(weights_path, "r") as f:
+        weights = json.load(f)
+    weights_df = pd.DataFrame(weights)
+    weights_df = weights_df[weights_df["n_qubits"] == n_qubits]
+    abs_weights_sum = weights_df["weight"].abs().sum()
+
     p_error_list = get_p_error_list()
-    fidelity_list = []
+    weighted_fidelity_list = []
     for p_error in p_error_list:
         print(f"Calculating fidelity for p_error: {p_error} ...")
 
@@ -67,30 +73,58 @@ if __name__ == "__main__":
             p_error=p_error,
         )
 
-        # Use the last step
-        n_step = n_step_array[-1]
-        circuit = get_circuit(n_qubits, times[-1], n_step, phase=0, G=G, Js=Js)
-        circuit.remove_final_measurements()
-        print(f"Before transpile: {circuit.count_ops()}")
-        noiseless_rho = DensityMatrix(circuit)
+        weighted_fidelity = 0
+        for i in range(n_features):
+            n_step = n_step_array[i]
+            time = times[i]
+            re_weight_series = weights_df[
+                (weights_df["feature_index"] == i) & (weights_df["complex"] == "Re")
+            ]["weight"]
+            im_weight_series = weights_df[
+                (weights_df["feature_index"] == i) & (weights_df["complex"] == "Im")
+            ]["weight"]
+            re_weight = re_weight_series.iloc[0]
+            # f_0 Im は必ず 0 なので、その場合は im_weight は 0 とする
+            im_weight = im_weight_series.iloc[0] if not im_weight_series.empty else 0
+            if im_weight_series.empty:
+                mean_weight = np.abs(re_weight) / abs_weights_sum
+            else:
+                mean_weight = (
+                    (np.abs(re_weight) + np.abs(im_weight)) / 2 / abs_weights_sum
+                )
 
-        exec_circuit = transpile(
-            circuit,
-            backend_sim_noisy,
-            optimization_level=1,
-            layout_method="trivial",
+            circuit = get_circuit(n_qubits, time, n_step, phase=0, G=G, Js=Js)
+            circuit.remove_final_measurements()
+            # print(f"Before transpile: {circuit.count_ops()}")
+            noiseless_rho = DensityMatrix(circuit)
+
+            exec_circuit = transpile(
+                circuit,
+                backend_sim_noisy,
+                optimization_level=1,
+                layout_method="trivial",
+            )
+            exec_circuit.save_density_matrix()
+            # print(f"After transpile: {exec_circuit.count_ops()}")
+
+            # Run on noisy simulator and get density matrix
+            result = backend_sim_noisy.run(exec_circuit, shots=n_shots).result()
+            noisy_rho = DensityMatrix(result.data()["density_matrix"])
+
+            # calculate fidelity
+            fidelity = state_fidelity(noiseless_rho, noisy_rho)
+            weighted_fidelity += fidelity * mean_weight
+            print(
+                f"fidelity: {fidelity}, mean_weight: {mean_weight}, weighted_fidelity: {weighted_fidelity}"
+            )
+
+        weighted_fidelity_list.append(
+            {"p_error": p_error, "weighted_fidelity": weighted_fidelity}
         )
-        exec_circuit.save_density_matrix()
-        print(f"After transpile: {exec_circuit.count_ops()}")
 
-        # Run on noisy simulator and get density matrix
-        result = backend_sim_noisy.run(exec_circuit, shots=n_shots).result()
-        noisy_rho = DensityMatrix(result.data()["density_matrix"])
-
-        fidelity = state_fidelity(noiseless_rho, noisy_rho)
-        fidelity_list.append({"p_error": p_error, "fidelity": fidelity})
-
-    fidelity_path = f"results/fidelity/{n_qubits}Q/{chain_searched_at}/{error_type}/"
-    os.makedirs(fidelity_path, exist_ok=True)
-    with open(fidelity_path + f"fidelity.json", "w") as f:
-        json.dump(fidelity_list, f, indent=4)
+    weighted_fidelity_path = (
+        f"results/weighted_fidelity/{n_qubits}Q/{chain_searched_at}/{error_type}/"
+    )
+    os.makedirs(weighted_fidelity_path, exist_ok=True)
+    with open(weighted_fidelity_path + f"weighted_fidelity.json", "w") as f:
+        json.dump(weighted_fidelity_list, f, indent=4)

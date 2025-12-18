@@ -1,0 +1,34 @@
+[
+    {
+        "p_error": 0.5,
+        "weighted_fidelity": 0.24741385628918186
+    },
+    {
+        "p_error": 0.1,
+        "weighted_fidelity": 0.24882700722980466
+    },
+    {
+        "p_error": 0.03162277660168379,
+        "weighted_fidelity": 0.2672769571172861
+    },
+    {
+        "p_error": 0.01,
+        "weighted_fidelity": 0.37381553271011153
+    },
+    {
+        "p_error": 0.0031622776601683794,
+        "weighted_fidelity": 0.5090682574361725
+    },
+    {
+        "p_error": 0.001,
+        "weighted_fidelity": 0.5818320433758457
+    },
+    {
+        "p_error": 0.00031622776601683794,
+        "weighted_fidelity": 0.6093786122440601
+    },
+    {
+        "p_error": 0.0001,
+        "weighted_fidelity": 0.61861160918716
+    }
+]
