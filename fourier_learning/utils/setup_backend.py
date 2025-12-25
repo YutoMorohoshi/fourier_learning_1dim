@@ -20,7 +20,7 @@ def setup_backend(
     #     # plans_preference="['open', 'premium']",  # Optionally set the types of plans to prioritize.  This is ignored if the instance is specified.
     #     # Additionally, instances of a certain plan type are excluded if the instance is specified.
     #     # region="us-east", # Optionally set the region to prioritize. Accepted values are 'us-east' or 'eu-de'. This is ignored if the instance is specified.
-    #     # name="ibm_kobe", # Optionally name this set of account credentials.
+    #     name="YutoMorohoshiOsakaU",  # Optionally name this set of account credentials.
     #     set_as_default=True,  # Optionally set these as your default credentials.
     #     overwrite=True,  # Optionally overwrite existing saved credentials with the same name.
     # )

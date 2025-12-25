@@ -14,7 +14,7 @@ def get_chain_searched_at(n_qubits):
     elif n_qubits == 12:
         return "2025-12-01T13:55:39.883417"
     elif n_qubits == 32:
-        return None
+        return "2025-12-24T08:43:36.665664"
     elif n_qubits == 40:
         return "2025-11-23T16:33:13.209497"
     elif n_qubits == 72:

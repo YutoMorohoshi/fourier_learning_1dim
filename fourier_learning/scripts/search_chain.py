@@ -19,6 +19,7 @@ os.chdir(project_root)
 # パッケージのルートディレクトリをパスに追加
 sys.path.insert(0, project_root)
 
+from utils.setup_backend import setup_backend
 import warnings
 
 warnings.filterwarnings("ignore")
@@ -50,16 +51,18 @@ def path_fidelity(
     """
     path_edges = to_edges(path, g_nx)
     # パス上の 2-qubit gate のうち、最も時間の長い gate duration を取得
-    max_duration = max(backend.target[twoq_gate][qs].duration for qs in path_edges)
+    max_duration = max(backend_qpu.target[twoq_gate][qs].duration for qs in path_edges)
 
     def gate_fidelity(qpair):
-        duration = backend.target[twoq_gate][qpair].duration
+        duration = backend_qpu.target[twoq_gate][qpair].duration
         scale = max_duration / duration if correct_by_duration else 1.0
         # 1.25 = (d+1)/d with d = 4
-        return max(0.25, 1 - (1.25 * backend.target[twoq_gate][qpair].error)) ** scale
+        return (
+            max(0.25, 1 - (1.25 * backend_qpu.target[twoq_gate][qpair].error)) ** scale
+        )
 
     def readout_fidelity(qubit):
-        return max(0.25, 1 - backend.target["measure"][(qubit,)].error)
+        return max(0.25, 1 - backend_qpu.target["measure"][(qubit,)].error)
 
     total_fidelity = np.prod(
         [gate_fidelity(qs) for qs in path_edges]
@@ -128,29 +131,28 @@ if __name__ == "__main__":
     args = parser.parse_args()
     n_qubits = args.n_qubits
 
-    service = QiskitRuntimeService(name="YutoMorohoshiOsakaU")
-    backend = service.backend("ibm_kobe")
+    backend_qpu, _ = setup_backend(qpu_name="ibm_kobe")
     twoq_gate = "cz"
-    print(f"Device {backend.name} Loaded with {backend.num_qubits} qubits")
+    print(f"Device {backend_qpu.name} Loaded with {backend_qpu.num_qubits} qubits")
     # print(f"Two Qubit Gate: {twoq_gate}")
 
     BAD_READOUT_ERROR_THRESHOLD = 0.1
     BAD_TWOQ_GATE_ERROR_THRESHOLD = 0.1
     bad_readout_qubits = [
         q
-        for q in range(backend.num_qubits)
-        if backend.target["measure"][(q,)].error > BAD_READOUT_ERROR_THRESHOLD
+        for q in range(backend_qpu.num_qubits)
+        if backend_qpu.target["measure"][(q,)].error > BAD_READOUT_ERROR_THRESHOLD
     ]
     bad_twoqgate_edges = [
         qpair
-        for qpair in backend.target["cz"]
-        if backend.target["cz"][qpair].error > BAD_TWOQ_GATE_ERROR_THRESHOLD
+        for qpair in backend_qpu.target["cz"]
+        if backend_qpu.target["cz"][qpair].error > BAD_TWOQ_GATE_ERROR_THRESHOLD
     ]
     print("Bad readout qubits:", bad_readout_qubits)
     print("Bad CZ gates:", bad_twoqgate_edges)
 
     # coupling_mapからエッジリストを取得してNetworkXグラフを作成
-    coupling_map = backend.coupling_map
+    coupling_map = backend_qpu.coupling_map
     edges = list(coupling_map.get_edges())
     # 悪いエッジを除外
     edges = [
@@ -177,7 +179,7 @@ if __name__ == "__main__":
 
     if not paths:
         raise Exception(
-            f"No qubit chain with length={n_qubits} exists in {backend.name}. Try smaller n_qubits."
+            f"No qubit chain with length={n_qubits} exists in {backend_qpu.name}. Try smaller n_qubits."
         )
 
     print(f"Selecting the best from {len(paths)} candidate paths")
@@ -194,7 +196,7 @@ if __name__ == "__main__":
     )
     print(f"Best qubit chain: {best_qubit_chain}")
     qubit_color = []
-    for i in range(backend.num_qubits):
+    for i in range(backend_qpu.num_qubits):
         if i in best_qubit_chain:
             qubit_color.append("#ff00dd")  # pink
         elif i in bad_readout_qubits:
@@ -202,7 +204,7 @@ if __name__ == "__main__":
         else:
             qubit_color.append("#8c00ff")  # purple
     line_color = []
-    for e in backend.target.build_coupling_map().get_edges():
+    for e in backend_qpu.target.build_coupling_map().get_edges():
         if e in bad_twoqgate_edges:
             line_color.append("#ffffff")  # white
         else:
@@ -213,7 +215,7 @@ if __name__ == "__main__":
     results_path = f"results/dataset/{n_qubits}Q/{dt_now.isoformat()}"
     os.makedirs(results_path, exist_ok=True)
     plot_gate_map(
-        backend,
+        backend_qpu,
         qubit_color=qubit_color,
         line_color=line_color,
         qubit_size=60,

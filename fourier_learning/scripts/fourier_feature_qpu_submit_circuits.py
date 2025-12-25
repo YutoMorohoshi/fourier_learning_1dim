@@ -2,7 +2,6 @@ import sys
 import os
 import argparse
 import pickle
-import datetime
 
 # プロジェクトのルートディレクトリを取得
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
