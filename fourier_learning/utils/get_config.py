@@ -8,7 +8,7 @@ def get_n_samples():
 
 def get_chain_searched_at(n_qubits):
     if n_qubits == 4:
-        return "2025-12-16T00:22:41.302902"
+        return "2025-12-25T17:31:23.113588"
     elif n_qubits == 8:
         return "2025-12-01T10:56:11.931757"
     elif n_qubits == 12:
@@ -52,7 +52,8 @@ def get_config(n_qubits):
     if n_qubits == 4:
         n_features = 12
         times = np.linspace(0, np.pi / C * (n_features - 1), n_features)
-        n_step_array = np.linspace(1, 2, n_features)
+        # n_step_array = np.linspace(1, 2, n_features)
+        n_step_array = np.linspace(1, 6, n_features)
         n_step_array = [round(x) for x in n_step_array]
     elif n_qubits <= 12:
         n_features = 12

@@ -55,6 +55,8 @@ def get_probs(n_qubits, sim_type, error_type=None, p_error=None, is_DataFrame=Fa
         results_path = f"results/noiseless/{n_qubits}Q/"
     elif sim_type == "qpu":
         results_path = f"results/qpu/{n_qubits}Q/{chain_searched_at}/"
+    elif sim_type == "exact":
+        results_path = f"results/exact/{n_qubits}Q/"
     else:
         raise ValueError(f"Invalid sim_type: {sim_type}")
 

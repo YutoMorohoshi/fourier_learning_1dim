@@ -13,6 +13,7 @@ from .get_config import (
 )
 from .calculate_R2 import calculate_R2, calculate_R2_list
 from .mean_diff import get_mean_diff
+from .circuit.get_1dim_ghz_circuit import get_1dim_ghz_circuit
 
 __all__ = [
     "setup_backend",
@@ -34,4 +35,5 @@ __all__ = [
     "calculate_R2",
     "calculate_R2_list",
     "get_mean_diff",
+    "get_1dim_ghz_circuit",
 ]
