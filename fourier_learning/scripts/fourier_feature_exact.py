@@ -12,7 +12,8 @@ import json
 import time
 import pandas as pd
 
-# from multiprocessing import Pool, cpu_count  # Parallel processing is not used
+from multiprocessing import Pool, cpu_count
+from concurrent.futures import ProcessPoolExecutor, as_completed
 import argparse
 from qiskit.quantum_info import Statevector, Operator
 
@@ -140,6 +141,79 @@ def compute_fourier_feature_for_time(
     )
 
 
+def process_sample(args):
+    """
+    単一サンプルの処理を実行する関数（並列化用）
+    Args:
+        args: tuple (i, n_qubits, Js, times, n_features, all_expected_values, results_path)
+    Returns:
+        tuple: (i, features_exact, probs_dict, elapsed_time)
+    """
+    (
+        i,
+        n_qubits,
+        Js,
+        times,
+        n_features,
+        expected_value,
+        results_path,
+    ) = args
+
+    start = time.time()
+
+    # ハミルトニアンの構築
+    heisenberg = HeisenbergModel(n_qubits=n_qubits, Js=Js)
+    H = heisenberg.hamil
+    G = get_1dim_graph(n_qubits, Js)
+
+    lambda_ref = np.sum(Js)  # Reference eigenvalue.
+    features_exact = []
+
+    probs_dict = {
+        "phase0": {},
+        "phase1": {},
+        "phase2": {},
+        "phase3": {},
+    }
+
+    # シーケンシャル処理でFourier featuresを計算
+    # メモリ効率のため、各時間に対して必要な時に行列指数を計算
+    results = []
+    for k in range(n_features):
+        time_val = times[k]
+        # 必要な時に行列指数を計算（キャッシュしない）
+        result = compute_fourier_feature_for_time(
+            k, time_val, H, n_qubits, lambda_ref, G
+        )
+        results.append(result)
+
+    # 結果をソートして処理（kの順序で）
+    results.sort(key=lambda x: x[0])
+
+    # 結果を処理してfeatures_exactとprobabilitiesを構築
+    for (
+        k,
+        prob_phase0,
+        prob_phase1,
+        prob_phase2,
+        prob_phase3,
+        inner_product,
+        _,
+    ) in results:
+        probs_dict["phase0"][f"f_{k}"] = prob_phase0
+        probs_dict["phase1"][f"f_{k}"] = prob_phase1
+        probs_dict["phase2"][f"f_{k}"] = prob_phase2
+        probs_dict["phase3"][f"f_{k}"] = prob_phase3
+
+        features_exact.append(inner_product.real)
+        if k != 0:
+            features_exact.append(inner_product.imag)
+
+    elapsed_time = time.time() - start
+
+    return (i, features_exact, probs_dict, expected_value, elapsed_time)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--n_qubits", type=int, default=12, required=True)
@@ -174,82 +248,82 @@ if __name__ == "__main__":
     ) as f:
         f.write("")  # clear the file
 
+    # 並列処理のための引数を準備
+    process_args = [
+        (
+            i,
+            n_qubits,
+            all_Js[i],
+            times,
+            n_features,
+            all_expected_values[i],
+            results_path,
+        )
+        for i in range(n_samples)
+    ]
+
+    # 並列処理でサンプルを処理
+    n_workers = min(cpu_count(), n_samples)
+    print(f"Processing {n_samples} samples in parallel using {n_workers} workers...")
+
+    # 結果を格納する辞書（順序を保持するため）
+    sample_results = {}
+
+    with ProcessPoolExecutor(max_workers=n_workers) as executor:
+        # 全てのタスクを送信
+        future_to_sample = {
+            executor.submit(process_sample, args): args[0]
+            for args in process_args
+        }
+
+        # 完了したタスクから順に処理
+        completed = 0
+        for future in as_completed(future_to_sample):
+            sample_id = future_to_sample[future]
+            try:
+                i, features_exact, probs_dict, expected_value, elapsed_time = (
+                    future.result()
+                )
+                sample_results[i] = (
+                    features_exact,
+                    probs_dict,
+                    expected_value,
+                    elapsed_time,
+                )
+                completed += 1
+
+                # プログレスレポート
+                progress_report = (
+                    f"Completed sample {i}/{n_samples} "
+                    f"({completed}/{n_samples} total, "
+                    f"elapsed: {elapsed_time:.2f}[s])"
+                )
+                print(progress_report)
+                with open(
+                    f"{results_path}/temp_progress.txt",
+                    "a",
+                    encoding="utf-8",
+                ) as f:
+                    f.write(progress_report + "\n")
+            except Exception as exc:
+                print(f"Sample {sample_id} generated an exception: {exc}")
+                with open(
+                    f"{results_path}/temp_progress.txt",
+                    "a",
+                    encoding="utf-8",
+                ) as f:
+                    f.write(f"Sample {sample_id} generated an exception: {exc}\n")
+
+    # 結果を順序通りに整理
     for i in range(n_samples):
-        start = time.time()
+        features_exact, probs_dict, expected_value, _ = sample_results[i]
 
-        # Show progress and save file
-        progress_report = f"Calculating features for sample {i}/{n_samples}"
-        print(progress_report)
-        with open(
-            f"{results_path}/temp_progress.txt",
-            "a",
-            encoding="utf-8",
-        ) as f:
-            f.write(progress_report + "\n")
+        probs_phase0_exact[f"sample{i}"] = probs_dict["phase0"]
+        probs_phase1_exact[f"sample{i}"] = probs_dict["phase1"]
+        probs_phase2_exact[f"sample{i}"] = probs_dict["phase2"]
+        probs_phase3_exact[f"sample{i}"] = probs_dict["phase3"]
 
-        Js = all_Js[i]
-        heisenberg = HeisenbergModel(n_qubits=n_qubits, Js=Js)
-        H = heisenberg.hamil
-        G = get_1dim_graph(n_qubits, Js)
-
-        lambda_ref = np.sum(Js)  # Reference eigenvalue.
-        features_exact = []
-
-        probs_phase0_exact[f"sample{i}"] = {}
-        probs_phase1_exact[f"sample{i}"] = {}
-        probs_phase2_exact[f"sample{i}"] = {}
-        probs_phase3_exact[f"sample{i}"] = {}
-
-        # シーケンシャル処理でFourier featuresを計算
-        # メモリ効率のため、各時間に対して必要な時に行列指数を計算
-        print("Computing Fourier features sequentially...")
-        results = []
-        for k in range(n_features):
-            time_val = times[k]
-            print(f"Processing feature {k+1}/{n_features} (k={k}, t={time_val:.3f})")
-            # 必要な時に行列指数を計算（キャッシュしない）
-            result = compute_fourier_feature_for_time(
-                k, time_val, H, n_qubits, lambda_ref, G
-            )
-            results.append(result)
-
-        # 結果をソートして処理（kの順序で）
-        results.sort(key=lambda x: x[0])
-
-        # 結果を処理してfeatures_exactとprobabilitiesを構築
-        for (
-            k,
-            prob_phase0,
-            prob_phase1,
-            prob_phase2,
-            prob_phase3,
-            inner_product,
-            elapsed_time,
-        ) in results:
-            probs_phase0_exact[f"sample{i}"][f"f_{k}"] = prob_phase0
-            probs_phase1_exact[f"sample{i}"][f"f_{k}"] = prob_phase1
-            probs_phase2_exact[f"sample{i}"][f"f_{k}"] = prob_phase2
-            probs_phase3_exact[f"sample{i}"][f"f_{k}"] = prob_phase3
-
-            features_exact.append(inner_product.real)
-            if k != 0:
-                features_exact.append(inner_product.imag)
-
-            # Show progress and save file
-            progress_report = f"Time: {times[k]:.3f}, Feature: {k}, Elapsed time: {elapsed_time:.2f}[s]"
-            print(progress_report)
-            with open(
-                f"{results_path}/temp_progress.txt",
-                "a",
-                encoding="utf-8",
-            ) as f:
-                f.write(progress_report + "\n")
-        data.append([i, *features_exact, all_expected_values[i]])
-        print()
-
-        end = time.time()
-        elapsed_time = end - start
-        print(f"Total elapsed time: {elapsed_time:.2f}[s]")
+        data.append([i, *features_exact, expected_value])
 
     # Create column names for the DataFrame
     columns = []
