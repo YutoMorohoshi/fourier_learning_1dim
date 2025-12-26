@@ -263,7 +263,8 @@ if __name__ == "__main__":
     ]
 
     # 並列処理でサンプルを処理
-    n_workers = min(cpu_count(), n_samples)
+    # n_workers = min(cpu_count(), n_samples)
+    n_workers = 5
     print(f"Processing {n_samples} samples in parallel using {n_workers} workers...")
 
     # 結果を格納する辞書（順序を保持するため）
