@@ -3,483 +3,483 @@
         "n_qubits":4,
         "feature_index":0,
         "complex":"Re",
-        "weight":3.3077743053,
-        "r2":0.9692158854
+        "weight":3.2660119534,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":1,
         "complex":"Re",
-        "weight":-3.0514206886,
-        "r2":0.9692158854
+        "weight":-3.1105394363,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":1,
         "complex":"Im",
-        "weight":3.0797376633,
-        "r2":0.9692158854
+        "weight":3.3243689537,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":2,
         "complex":"Re",
-        "weight":1.1477468014,
-        "r2":0.9692158854
+        "weight":1.1572312117,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":2,
         "complex":"Im",
-        "weight":-2.4661824703,
-        "r2":0.9692158854
+        "weight":-2.4452955723,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":3,
         "complex":"Re",
-        "weight":-0.6115104556,
-        "r2":0.9692158854
+        "weight":-0.6436400414,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":3,
         "complex":"Im",
-        "weight":1.7170956135,
-        "r2":0.9692158854
+        "weight":1.66984725,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":4,
         "complex":"Re",
-        "weight":0.3497723639,
-        "r2":0.9692158854
+        "weight":0.2904122472,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":4,
         "complex":"Im",
-        "weight":-1.1397386789,
-        "r2":0.9692158854
+        "weight":-1.3657729626,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":5,
         "complex":"Re",
-        "weight":-0.1610999554,
-        "r2":0.9692158854
+        "weight":-0.1806737781,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":5,
         "complex":"Im",
-        "weight":0.9314482808,
-        "r2":0.9692158854
+        "weight":1.1315031052,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":6,
         "complex":"Re",
-        "weight":0.0572933555,
-        "r2":0.9692158854
+        "weight":0.3298076987,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":6,
         "complex":"Im",
-        "weight":-0.6162841916,
-        "r2":0.9692158854
+        "weight":-0.9472090006,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":7,
         "complex":"Re",
-        "weight":-0.1099935696,
-        "r2":0.9692158854
+        "weight":-0.1834989041,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":7,
         "complex":"Im",
-        "weight":0.9624657631,
-        "r2":0.9692158854
+        "weight":0.8059388399,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":8,
         "complex":"Re",
-        "weight":-0.0082335211,
-        "r2":0.9692158854
+        "weight":0.0395559072,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":8,
         "complex":"Im",
-        "weight":-0.9367251396,
-        "r2":0.9692158854
+        "weight":-0.8601781726,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":9,
         "complex":"Re",
-        "weight":0.087956883,
-        "r2":0.9692158854
+        "weight":0.066192627,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":9,
         "complex":"Im",
-        "weight":0.6030004025,
-        "r2":0.9692158854
+        "weight":0.5762419701,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":10,
         "complex":"Re",
-        "weight":0.0393706001,
-        "r2":0.9692158854
+        "weight":0.1244108081,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":10,
         "complex":"Im",
-        "weight":-0.4587626457,
-        "r2":0.9692158854
+        "weight":-0.3624551892,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":11,
         "complex":"Re",
-        "weight":-0.1139515564,
-        "r2":0.9692158854
+        "weight":-0.1314772964,
+        "r2":0.984670075
     },
     {
         "n_qubits":4,
         "feature_index":11,
         "complex":"Im",
-        "weight":0.3996386826,
-        "r2":0.9692158854
+        "weight":0.2238288969,
+        "r2":0.984670075
     },
     {
         "n_qubits":8,
         "feature_index":0,
         "complex":"Re",
-        "weight":1.9078881741,
-        "r2":0.9935989208
+        "weight":1.9078903198,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":1,
         "complex":"Re",
-        "weight":-0.7505275011,
-        "r2":0.9935989208
+        "weight":-0.750530839,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":1,
         "complex":"Im",
-        "weight":1.5257298946,
-        "r2":0.9935989208
+        "weight":1.5257283449,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":2,
         "complex":"Re",
-        "weight":-0.1646338552,
-        "r2":0.9935989208
+        "weight":-0.164631933,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":2,
         "complex":"Im",
-        "weight":0.1432438046,
-        "r2":0.9935989208
+        "weight":0.1432454139,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":3,
         "complex":"Re",
-        "weight":-0.2071047127,
-        "r2":0.9935989208
+        "weight":-0.2071049362,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":3,
         "complex":"Im",
-        "weight":-0.680537641,
-        "r2":0.9935989208
+        "weight":-0.6805403233,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":4,
         "complex":"Re",
-        "weight":0.442502439,
-        "r2":0.9935989208
+        "weight":0.4425019026,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":4,
         "complex":"Im",
-        "weight":0.3240576088,
-        "r2":0.9935989208
+        "weight":0.3240588009,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":5,
         "complex":"Re",
-        "weight":-0.3303499222,
-        "r2":0.9935989208
+        "weight":-0.3303509057,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":5,
         "complex":"Im",
-        "weight":0.1752919108,
-        "r2":0.9935989208
+        "weight":0.1752924472,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":6,
         "complex":"Re",
-        "weight":0.1240919605,
-        "r2":0.9935989208
+        "weight":0.1240933016,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":6,
         "complex":"Im",
-        "weight":-0.3226508498,
-        "r2":0.9935989208
+        "weight":-0.3226538897,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":7,
         "complex":"Re",
-        "weight":-0.0338510685,
-        "r2":0.9935989208
+        "weight":-0.0338529199,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":7,
         "complex":"Im",
-        "weight":0.1844708323,
-        "r2":0.9935989208
+        "weight":0.1844741851,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":8,
         "complex":"Re",
-        "weight":0.0001729255,
-        "r2":0.9935989208
+        "weight":0.0001731291,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":8,
         "complex":"Im",
-        "weight":-0.0469885468,
-        "r2":0.9935989208
+        "weight":-0.0469900407,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":9,
         "complex":"Re",
-        "weight":0.111907348,
-        "r2":0.9935989208
+        "weight":0.1119075865,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":9,
         "complex":"Im",
-        "weight":0.0036549908,
-        "r2":0.9935989208
+        "weight":0.0036553293,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":10,
         "complex":"Re",
-        "weight":-0.1609870195,
-        "r2":0.9935989208
+        "weight":-0.1609873325,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":10,
         "complex":"Im",
-        "weight":0.0262487605,
-        "r2":0.9935989208
+        "weight":0.0262479316,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":11,
         "complex":"Re",
-        "weight":0.0651430413,
-        "r2":0.9935989208
+        "weight":0.0651432797,
+        "r2":0.9935989627
     },
     {
         "n_qubits":8,
         "feature_index":11,
         "complex":"Im",
-        "weight":-0.0254662707,
-        "r2":0.9935989208
+        "weight":-0.0254656244,
+        "r2":0.9935989627
     },
     {
         "n_qubits":12,
         "feature_index":0,
         "complex":"Re",
-        "weight":1.6327154636,
-        "r2":0.9954071206
+        "weight":1.6327199936,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":1,
         "complex":"Re",
-        "weight":-0.3862859607,
-        "r2":0.9954071206
+        "weight":-0.3862926066,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":1,
         "complex":"Im",
-        "weight":0.8467241526,
-        "r2":0.9954071206
+        "weight":0.8467229605,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":2,
         "complex":"Re",
-        "weight":-0.2259284109,
-        "r2":0.9954071206
+        "weight":-0.2259270102,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":2,
         "complex":"Im",
-        "weight":0.4076084793,
-        "r2":0.9954071206
+        "weight":0.4076094031,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":3,
         "complex":"Re",
-        "weight":-0.1775862277,
-        "r2":0.9954071206
+        "weight":-0.1775856018,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":3,
         "complex":"Im",
-        "weight":-0.0212719124,
-        "r2":0.9954071206
+        "weight":-0.0212716293,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":4,
         "complex":"Re",
-        "weight":0.1485694498,
-        "r2":0.9954071206
+        "weight":0.1485695392,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":4,
         "complex":"Im",
-        "weight":-0.358803153,
-        "r2":0.9954071206
+        "weight":-0.3588035405,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":5,
         "complex":"Re",
-        "weight":0.1338989586,
-        "r2":0.9954071206
+        "weight":0.1338986456,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":5,
         "complex":"Im",
-        "weight":0.0932143107,
-        "r2":0.9954071206
+        "weight":0.0932135805,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":6,
         "complex":"Re",
-        "weight":-0.1504163891,
-        "r2":0.9954071206
+        "weight":-0.1504167169,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":6,
         "complex":"Im",
-        "weight":0.1132771373,
-        "r2":0.9954071206
+        "weight":0.1132782102,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":7,
         "complex":"Re",
-        "weight":-0.0525491871,
-        "r2":0.9954071206
+        "weight":-0.0525480919,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":7,
         "complex":"Im",
-        "weight":0.0462217405,
-        "r2":0.9954071206
+        "weight":0.0462204143,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":8,
         "complex":"Re",
-        "weight":0.0576788411,
-        "r2":0.9954071206
+        "weight":0.0576783307,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":8,
         "complex":"Im",
-        "weight":-0.102000393,
-        "r2":0.9954071206
+        "weight":-0.1019997746,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":9,
         "complex":"Re",
-        "weight":0.0883638933,
-        "r2":0.9954071206
+        "weight":0.0883641392,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":9,
         "complex":"Im",
-        "weight":-0.0552663542,
-        "r2":0.9954071206
+        "weight":-0.055266358,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":10,
         "complex":"Re",
-        "weight":-0.1065371558,
-        "r2":0.9954071206
+        "weight":-0.1065381765,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":10,
         "complex":"Im",
-        "weight":0.1126037836,
-        "r2":0.9954071206
+        "weight":0.1126030013,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":11,
         "complex":"Re",
-        "weight":0.0235732868,
-        "r2":0.9954071206
+        "weight":0.0235737115,
+        "r2":0.9954071286
     },
     {
         "n_qubits":12,
         "feature_index":11,
         "complex":"Im",
-        "weight":-0.0467000827,
-        "r2":0.9954071206
+        "weight":-0.0466994308,
+        "r2":0.9954071286
     }
 ]

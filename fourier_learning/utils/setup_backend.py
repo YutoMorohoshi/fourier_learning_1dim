@@ -13,17 +13,17 @@ def setup_backend(
     ########################################################
 
     # Save credentials in first time.
-    QiskitRuntimeService.save_account(
-        token="bKLGasu5ATyZ-lXPY5Rcsf-PGDIV_2PjWzZltLSLbiG1",  # IBM Cloud API key.
-        # Your token is confidential. Do not share your token in public code.
-        instance="crn:v1:bluemix:public:quantum-computing:us-east:a/fc93289da39b4de6b7c94ee611ed4500:a4a7ca41-ac9c-427d-9dfe-48bb8bb3a88a::",  # Optionally specify the instance to use.
-        # plans_preference="['open', 'premium']",  # Optionally set the types of plans to prioritize.  This is ignored if the instance is specified.
-        # Additionally, instances of a certain plan type are excluded if the instance is specified.
-        # region="us-east", # Optionally set the region to prioritize. Accepted values are 'us-east' or 'eu-de'. This is ignored if the instance is specified.
-        name="YutoMorohoshiOsakaU",  # Optionally name this set of account credentials.
-        set_as_default=True,  # Optionally set these as your default credentials.
-        overwrite=True,  # Optionally overwrite existing saved credentials with the same name.
-    )
+    # QiskitRuntimeService.save_account(
+    #     token="YOUR_TOKEN",  # IBM Cloud API key.
+    #     # Your token is confidential. Do not share your token in public code.
+    #     instance="YOUR_INSTANCE",  # Optionally specify the instance to use.
+    #     # plans_preference="['open', 'premium']",  # Optionally set the types of plans to prioritize.  This is ignored if the instance is specified.
+    #     # Additionally, instances of a certain plan type are excluded if the instance is specified.
+    #     # region="us-east", # Optionally set the region to prioritize. Accepted values are 'us-east' or 'eu-de'. This is ignored if the instance is specified.
+    #     name="YutoMorohoshiOsakaU",  # Optionally name this set of account credentials.
+    #     set_as_default=True,  # Optionally set these as your default credentials.
+    #     overwrite=True,  # Optionally overwrite existing saved credentials with the same name.
+    # )
 
     # Load saved credentials in second time.
     service = QiskitRuntimeService(name="YutoMorohoshiOsakaU")
