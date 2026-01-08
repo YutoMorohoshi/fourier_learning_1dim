@@ -3,6 +3,8 @@ import os
 import argparse
 import json
 import warnings
+
+from networkx import house_graph
 import pandas as pd
 import numpy as np
 
@@ -28,8 +30,12 @@ if __name__ == "__main__":
     parser.add_argument(
         "--error_type", type=str, default=None, choices=["2q", "meas"], required=True
     )
+    parser.add_argument(
+        "--fidelities_dummy", type=float, default=0.5, required=False
+    )
     args = parser.parse_args()
     n_qubits = args.n_qubits
+    fidelities_dummy = args.fidelities_dummy
     chain_searched_at = get_chain_searched_at(n_qubits)
     print(f"Using dataset created at: {chain_searched_at}")
 
@@ -74,6 +80,7 @@ if __name__ == "__main__":
         )
 
         weighted_fidelity = 0
+        fidelities_dummy_list = [fidelities_dummy] * n_features
         for i in range(n_features):
             n_step = n_step_array[i]
             time = times[i]
@@ -92,27 +99,29 @@ if __name__ == "__main__":
                 mean_weight = (
                     (np.abs(re_weight) + np.abs(im_weight)) / 2 / abs_weights_sum
                 )
+            if n_qubits == 72:
+                fidelity = fidelities_dummy_list[i]
+            else:
+                circuit = get_circuit(n_qubits, time, n_step, phase=0, G=G, Js=Js)
+                circuit.remove_final_measurements()
+                # print(f"Before transpile: {circuit.count_ops()}")
+                noiseless_rho = DensityMatrix(circuit)
 
-            circuit = get_circuit(n_qubits, time, n_step, phase=0, G=G, Js=Js)
-            circuit.remove_final_measurements()
-            # print(f"Before transpile: {circuit.count_ops()}")
-            noiseless_rho = DensityMatrix(circuit)
+                exec_circuit = transpile(
+                    circuit,
+                    backend_sim_noisy,
+                    optimization_level=1,
+                    layout_method="trivial",
+                )
+                exec_circuit.save_density_matrix()
+                # print(f"After transpile: {exec_circuit.count_ops()}")
 
-            exec_circuit = transpile(
-                circuit,
-                backend_sim_noisy,
-                optimization_level=1,
-                layout_method="trivial",
-            )
-            exec_circuit.save_density_matrix()
-            # print(f"After transpile: {exec_circuit.count_ops()}")
+                # Run on noisy simulator and get density matrix
+                result = backend_sim_noisy.run(exec_circuit, shots=n_shots).result()
+                noisy_rho = DensityMatrix(result.data()["density_matrix"])
 
-            # Run on noisy simulator and get density matrix
-            result = backend_sim_noisy.run(exec_circuit, shots=n_shots).result()
-            noisy_rho = DensityMatrix(result.data()["density_matrix"])
-
-            # calculate fidelity
-            fidelity = state_fidelity(noiseless_rho, noisy_rho)
+                # calculate fidelity
+                fidelity = state_fidelity(noiseless_rho, noisy_rho)
             weighted_fidelity += fidelity * mean_weight
             print(
                 f"fidelity: {fidelity}, mean_weight: {mean_weight}, weighted_fidelity: {weighted_fidelity}"
@@ -125,6 +134,8 @@ if __name__ == "__main__":
     weighted_fidelity_path = (
         f"results/weighted_fidelity/{n_qubits}Q/{chain_searched_at}/{error_type}/"
     )
+    if n_qubits == 72:
+        weighted_fidelity_path = weighted_fidelity_path + f"fidelities_dummy_{fidelities_dummy}/"
     os.makedirs(weighted_fidelity_path, exist_ok=True)
     with open(weighted_fidelity_path + f"weighted_fidelity.json", "w") as f:
         json.dump(weighted_fidelity_list, f, indent=4)

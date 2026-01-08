@@ -18,7 +18,7 @@ def get_chain_searched_at(n_qubits):
     elif n_qubits == 40:
         return "2025-11-23T16:33:13.209497"
     elif n_qubits == 72:
-        return None
+        return "2026-01-08T10:00:00.000000"
 
 
 def get_p_error_list():
